@@ -37,6 +37,9 @@ export default function HomeHero({ n, initial, types, industries }: { n: number;
   return (
     <section className="hero">
       <div className="hero-words">
+        <p className="kicker">
+          Are you negotiating a new, material commercial agreement? Use this tool to review &lsquo;what&rsquo;s market&rsquo;.
+        </p>
         <h1>Know what&rsquo;s normal before you sign a material commercial agreement.</h1>
         <p className="lede">
           <Link href="/about" className="dotted">See how {n.toLocaleString()} real commercial agreements</Link> handled each
@@ -69,9 +72,6 @@ export default function HomeHero({ n, initial, types, industries }: { n: number;
             <div className="small">
               What {sheet.n.toLocaleString()} {sheet.stage ? "first agreements with a new supplier" : "agreements"} usually say
               {sheet.widened.length ? " (too few first agreements, so every stage)" : ""}
-            </div>
-            <div className="legend">
-              {sheet.sections.map((s) => <span key={s.key}><i style={{ background: INK[s.key] }} />{s.label}</span>)}
             </div>
           </header>
 

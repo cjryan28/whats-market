@@ -339,3 +339,5 @@ footer { max-width: 1320px; }
   .about-body p, .about-body li { font-size: 17px; }
   .about-head .lede { font-size: 19px; }
 }
+.kicker { font-size: 17px; line-height: 1.45; color: var(--muted); max-width: 26em; margin: 0 0 18px; padding-left: 12px; border-left: 2px solid var(--ink); }
+.paper-head .small { margin-bottom: 10px; }

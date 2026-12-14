@@ -47,13 +47,23 @@ export default function About() {
 
       <Sec id="who" title="Who it’s for">
         <p>
-          It&rsquo;s for anyone about to sign with a new supplier who wants to know which terms are standard and which are worth
-          pushing back on. Maybe you run a business or buy for one, and the supplier has just sent you a contract. Lawyers and big
-          buyers know what&rsquo;s normal because they see many contracts. This site lets you see them too.
+          It&rsquo;s for the person at a growing company who has to negotiate a material commercial agreement with a new supplier,
+          usually without a lawyer reading every draft. That might be an operations or procurement lead, a founder, or the only
+          lawyer at a small company. The supplier has sent its draft of a supply, manufacturing, services, licensing or distribution
+          agreement. Before you mark it up, you want to know what&rsquo;s normal for that kind of deal in your industry: how long the
+          first term runs, how many days you get to pay, who can walk away and when, and whose law applies. Lawyers at large firms
+          and big buyers know this because they see hundreds of these contracts. This site lets you see them too.
         </p>
       </Sec>
 
       <Sec id="use" title="How to use it">
+        <p>
+          Say you make medical devices and a new contract manufacturer has sent you its draft. Pick &ldquo;Supply and
+          manufacturing&rdquo; and &ldquo;Medical devices and diagnostics&rdquo;, and the sheet draws on 59 first agreements like yours.
+          Most set a 3-year first term, give 30 days to pay an invoice and 30 days to fix a breach, and renew automatically. If the
+          draft gives you 15 days to pay, or locks you in for 7 years, you know it&rsquo;s worth a question, and you can read how
+          other agreements worded the same term.
+        </p>
         <ol>
           <li><b>Pick your agreement.</b> On the <Link href="/">home page</Link>, choose the kind of agreement and the industry, then press Draft.</li>
           <li><b>Read the term sheet.</b> It lists the most common terms in four groups: scope and supply, term and exit, economics, and rights and protections. Each line shows what most agreements like yours say.</li>
