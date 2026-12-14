@@ -1,0 +1,13 @@
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+data/raw/
+data/corpus.db*
+data/extract_verified.jsonl
+web/node_modules/
+web/.next/
+web/.vercel/

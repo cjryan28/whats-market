@@ -1,0 +1,81 @@
+{
+ "matches": [
+  {
+   "a_index": 1,
+   "b_index": 1,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Convenience termination rights are more often one-sided in favor of the buyer/customer than mutual, at somewhat over half of the rights reviewed.",
+   "note": "A ~44 vs 36 (55% one-sided); B 13 vs 7 (65%). The weaker proportion from A is used. A adds that mutual rights cluster in TSAs and master services agreements."
+  },
+  {
+   "a_index": 2,
+   "b_index": 0,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Where committed volumes, capacity or exclusivity are involved, convenience-exit notice is much longer (months rather than weeks) than in ordinary service agreements, which exit on roughly 30-90 days.",
+   "note": "A also links longer commitments to larger exit payments. B covers only notice, with ranges of 15-90 days vs 6-24 months."
+  },
+  {
+   "a_index": 0,
+   "b_index": 2,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Exit payments are not a default feature of termination, and many convenience exits carry no fee.",
+   "note": "The magnitudes differ. A finds fees in only ~1 in 5 exits (18 of 96), while B finds exit payments in 9 of 17 contracts. B's broader 'exit payments' include order cancellation charges, which A partly excludes. B also ties payments to exclusivity, reserved capacity or prepayment, which overlaps A's finding 2."
+  },
+  {
+   "a_index": 4,
+   "b_index": 5,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Transition assistance after exit is common in manufacturing and outsourced/transition-services operations, typically lasting from about 90 days up to six months or more and priced separately or at the customer's cost.",
+   "note": "A ~17 vs 13 (57%); B 9 vs 4 (69%). The weaker proportion from A is used. Ranges are similar: A gives 30-180 days and up to 6-12 months, B gives 90 days to 6 months and up to 270 days."
+  },
+  {
+   "a_index": 5,
+   "b_index": 3,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "In manufacturing and supply agreements, the buyer usually must purchase remaining inventory, work-in-progress or committed materials on termination (roughly three-quarters or more of those reviewed).",
+   "note": "A 16 vs 4 (80%); B 14 of 18 (78%). A adds the contrast with distribution agreements, where supplier buyback is optional, capped or absent. B contrasts with ordinary services instead."
+  },
+  {
+   "a_index": 7,
+   "b_index": 6,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Post-term restrictive covenants appear in about half of the agreements compared and, when present, run a year or longer.",
+   "note": "A 20 vs 15 (57%); B 4 of 8 (50%). The weaker figure from B is used. A adds confidentiality survival periods. B adds that manufacturing relies on confidentiality or license survival instead."
+  },
+  {
+   "a_index": 13,
+   "b_index": 7,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Termination agreements resolve the exit through negotiated payments, including amounts paid over time, rather than a simple walk-away.",
+   "note": "A covers 3 termination agreements: lump sums, inventory purchases, releases, and liquidated damages for missed installments. B covers 1 agreement with upfront plus installment plus continuing commission payments, and adds a side amendment terminated without payment."
+  }
+ ],
+ "a_only": [
+  3,
+  6,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "b_only": [
+  4
+ ],
+ "null_matches": [
+  {
+   "a_looked_for": "A standard termination fee as the market default",
+   "b_looked_for": "A standard termination fee across contract types",
+   "merged": "No standard termination fee exists. Fees are deal-specific, the exception rather than the rule, and many exits carry no fee at all."
+  }
+ ],
+ "contradicted_by_null": [],
+ "summary": "The core termination findings replicate in direction across both samples: buyer-favored one-sided convenience rights, longer notice where capacity or commitments are involved, buyer purchase of residual inventory in manufacturing, common transition assistance, post-term covenants in about half the agreements, and negotiated payments in termination agreements. Both samples also agree there is no standard termination fee. The main difference is magnitude: A finds fees in about one exit in five, while B finds exit payments (more broadly defined) in about half. A's findings on cure periods, force-majeure thresholds, renewal notice, extension pricing, exit sequencing, supplier protections and amendment-driven extensions do not appear in B. B's tooling true-up finding has no direct counterpart in A, though it is consistent with A's null result on supplier tooling buyback."
+}

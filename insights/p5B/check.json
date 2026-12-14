@@ -1,0 +1,13 @@
+{
+ "name": "p5B",
+ "findings": 8,
+ "findings_kept": 8,
+ "null_results": 3,
+ "new_terms": 4,
+ "ids": 97,
+ "ids_bad": 0,
+ "quotes": 20,
+ "quotes_ok": 18,
+ "quotes_not_found": 1,
+ "quotes_reattributed": 1
+}

@@ -1,0 +1,288 @@
+{
+ "name": "L1",
+ "transaction_types": 13,
+ "fields": 73,
+ "fields_by_section": {
+  "scope": 17,
+  "term_and_cancellation": 14,
+  "unit_economics": 14,
+  "strategic_rights_and_protections": 28
+ },
+ "filters": 14,
+ "templates": 13,
+ "co_occurrence": 8,
+ "gaps_and_biases": 9,
+ "examples_total": 83,
+ "examples_verified": 52,
+ "examples_bad_id": 0,
+ "examples_quote_in_other_contract": 29,
+ "examples_quote_not_found_anywhere": 2,
+ "fields_with_amended_count_gt0": 10,
+ "quote_misses": [
+  {
+   "field": "territory_definition",
+   "contract_id": "C273",
+   "found_in": [
+    "C276"
+   ],
+   "quote": "\u201cTerritory\u201d means the United States of America, its territories, and possessions."
+  },
+  {
+   "field": "field_of_use",
+   "contract_id": "C273",
+   "found_in": [
+    "C276"
+   ],
+   "quote": "\u201cField\u201d means any of the following inherited rare metabolic diseases: (i) Phenylketonuria; (ii) Tyrosinemia; (iii) Homoc"
+  },
+  {
+   "field": "minimum_purchase_commitment",
+   "contract_id": "C268",
+   "found_in": [
+    "C144",
+    "C145"
+   ],
+   "quote": "the Seller shall sell and deliver to the Buyer, and the Buyer shall purchase and take delivery of, a minimum quantity of"
+  },
+  {
+   "field": "minimum_purchase_commitment",
+   "contract_id": "C021",
+   "found_in": [],
+   "quote": "Company shall purchase from Supplier, and Supplier shall supply to Company, 100% of Company\u2019s requirements for the Produ"
+  },
+  {
+   "field": "capacity_commitment",
+   "contract_id": "C021",
+   "found_in": [
+    "C052",
+    "C053",
+    "C198"
+   ],
+   "quote": "Producer shall use commercially reasonable efforts to devote adequate manufacturing capacity to be capable of manufactur"
+  },
+  {
+   "field": "safety_stock_requirement",
+   "contract_id": "C091",
+   "found_in": [
+    "C016"
+   ],
+   "quote": "The Manufacturer agrees to maintain a local safety stock of Materials (\u201cSafety Stock\u201d) as set forth on Addendum 1"
+  },
+  {
+   "field": "quality_agreement_required",
+   "contract_id": "C273",
+   "found_in": [
+    "C276"
+   ],
+   "quote": "Within forty-five (45) calendar days from the Effective Date, the Parties shall execute the Technical and Quality Agreem"
+  },
+  {
+   "field": "technology_transfer_assistance",
+   "contract_id": "C091",
+   "found_in": [
+    "C138"
+   ],
+   "quote": "At any time or from time to time during, or after the term of this Agreement, and upon request by CLIENT, LONZA shall, a"
+  },
+  {
+   "field": "recall_responsibility",
+   "contract_id": "C273",
+   "found_in": [
+    "C249"
+   ],
+   "quote": "If any government agency or tribunal recommends or requires the recall or withdrawal of any Licensed Products or packagi"
+  },
+  {
+   "field": "initial_term_length",
+   "contract_id": "C102",
+   "found_in": [
+    "C124",
+    "C126",
+    "C271"
+   ],
+   "quote": "The initial fixed duration is three (3) years for the supply of Products, unless terminated earlier in accordance with S"
+  },
+  {
+   "field": "renewal_option",
+   "contract_id": "C021",
+   "found_in": [],
+   "quote": "This Agreement may only be extended with respect to any Supplied Product if and to the extent expressly set forth on Exh"
+  },
+  {
+   "field": "termination_for_convenience_notice",
+   "contract_id": "C213",
+   "found_in": [
+    "C255"
+   ],
+   "quote": "Owner may terminate this Agreement at any time and for any reason by giving prior written notice to EPCM."
+  },
+  {
+   "field": "transition_assistance_on_termination",
+   "contract_id": "C021",
+   "found_in": [
+    "C052",
+    "C053",
+    "C198"
+   ],
+   "quote": "Upon or within a mutually agreed time period prior to the expiration or termination of the Term (or such earlier time as"
+  },
+  {
+   "field": "suspension_for_nonpayment",
+   "contract_id": "C069",
+   "found_in": [
+    "C036",
+    "C064"
+   ],
+   "quote": "Without limiting other available remedies, Supplier reserves the right to suspend the performance of Contract Manufactur"
+  },
+  {
+   "field": "pricing_mechanism",
+   "contract_id": "C091",
+   "found_in": [
+    "C036",
+    "C064"
+   ],
+   "quote": "For all TDSA Products, the Price of each Product shall be COGS recorded in Supplier\u2019s or its relevant Subsidiary\u2019s finan"
+  },
+  {
+   "field": "price_escalation_index",
+   "contract_id": "C102",
+   "found_in": [
+    "C087"
+   ],
+   "quote": "All amounts due under Section 1 of this Agreement shall be increased on their respective payment date to reflect an annu"
+  },
+  {
+   "field": "royalty_rate",
+   "contract_id": "C273",
+   "found_in": [
+    "C276"
+   ],
+   "quote": "During the Royalty Term, the Licensee shall pay APR a continuing royalty related to the Commercialization of the Product"
+  },
+  {
+   "field": "upfront_fee",
+   "contract_id": "C091",
+   "found_in": [
+    "C122"
+   ],
+   "quote": "In consideration of the rights and licenses granted by Qorvo to Zomedica under this Agreement, Zomedica shall pay to Qor"
+  },
+  {
+   "field": "late_payment_interest",
+   "contract_id": "C021",
+   "found_in": [
+    "C052",
+    "C053",
+    "C198"
+   ],
+   "quote": "If any amounts due hereunder have not been received by the Due Date, such overdue amounts shall bear interest from the D"
+  },
+  {
+   "field": "currency",
+   "contract_id": "C021",
+   "found_in": [
+    "C052",
+    "C053",
+    "C198"
+   ],
+   "quote": "All invoices issued pursuant to this Agreement shall be expressed in terms of, and payments made pursuant to this Agreem"
+  },
+  {
+   "field": "invoice_dispute_mechanism",
+   "contract_id": "C091",
+   "found_in": [
+    "C036",
+    "C064"
+   ],
+   "quote": "If Customer disputes, pursuant to Section 4.5(a), any amount reflected in a Settlement Statement or Local Statement (if "
+  },
+  {
+   "field": "minimum_order_quantity",
+   "contract_id": "C091",
+   "found_in": [
+    "C052",
+    "C053",
+    "C198"
+   ],
+   "quote": "Without limiting Section 2.2, minimum per order quantities for each Supplied Product, if any, shall be set forth in Exhi"
+  },
+  {
+   "field": "cost_of_cover",
+   "contract_id": "C268",
+   "found_in": [
+    "C194"
+   ],
+   "quote": "Seller shall pay to Buyer promptly, the difference between the price that Buyer would have paid to Seller for the Annual"
+  },
+  {
+   "field": "nonconforming_product_remedy",
+   "contract_id": "C154",
+   "found_in": [
+    "C146"
+   ],
+   "quote": "If Buyer rejects any Nonconforming Products pursuant to this Section 2.4, Supplier shall, in its discretion, and as Buye"
+  },
+  {
+   "field": "supplier_indemnity",
+   "contract_id": "C199",
+   "found_in": [
+    "C052",
+    "C053",
+    "C198"
+   ],
+   "quote": "Producer agrees to indemnify and hold harmless Purchaser\u2019s Indemnitees from and against, and in respect of, any and all "
+  },
+  {
+   "field": "ip_license_grant",
+   "contract_id": "C091",
+   "found_in": [
+    "C050",
+    "C051"
+   ],
+   "quote": "Indegene hereby grants Cingulate a perpetual, irrevocable, royalty-free, paid-up, transferable, worldwide, nonexclusive "
+  },
+  {
+   "field": "audit_rights",
+   "contract_id": "C148",
+   "found_in": [
+    "C008"
+   ],
+   "quote": "Client or its representatives shall have the right, upon two (2) business days written notice to Manager, to examine, du"
+  },
+  {
+   "field": "insurance_requirement",
+   "contract_id": "C102",
+   "found_in": [
+    "C124",
+    "C126",
+    "C271"
+   ],
+   "quote": "Each Party will maintain at least the following insurance coverages to the extent applicable within the statutory obliga"
+  },
+  {
+   "field": "non_compete_restriction",
+   "contract_id": "C030",
+   "found_in": [
+    "C101"
+   ],
+   "quote": "During the Term, Supplier shall not manufacture or sell to any Person other than Buyer, or enter into any agreement with"
+  },
+  {
+   "field": "jury_trial_waiver",
+   "contract_id": "C102",
+   "found_in": [
+    "C087"
+   ],
+   "quote": "EACH PARTY VOLUNTARILY AND IRREVOCABLY WAIVES ANY AND ALL RIGHT TO TRIAL BY JURY IN ANY ACTION ARISING OUT OF OR IN ANY "
+  },
+  {
+   "field": "security_interest",
+   "contract_id": "C150",
+   "found_in": [
+    "C177"
+   ],
+   "quote": "To secure any fees due and DKTS\u2019 performance of its obligations under this Agreement, DKTS hereby grants to Delek-Big Sa"
+  }
+ ]
+}

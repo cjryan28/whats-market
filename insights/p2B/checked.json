@@ -1,0 +1,479 @@
+{
+ "findings": [
+  {
+   "caveats": "Verified subset only; many agreements have no express convenience clause. Holder coding is from the text, not from the extracted fields. Filer-role is a heuristic. Redactions hide notice periods and fees in several contracts.",
+   "claim": "Among the agreements with an express convenience termination right that I verified, 13 gave it only to the customer/buyer, 16 gave it to both sides, and none gave it only to the supplier.",
+   "counter_contract_ids": [
+    "C017",
+    "C038",
+    "C046",
+    "C068",
+    "C069",
+    "C074",
+    "C076",
+    "C093",
+    "C103",
+    "C107",
+    "C122",
+    "C133",
+    "C134",
+    "C140",
+    "C151",
+    "C152"
+   ],
+   "counter_count": 16,
+   "explanation": "The customer is the party with the demand-side exit in these distribution, supply, services and license agreements; suppliers usually get only cause-based termination. Even where both sides can terminate, the customer often has a shorter notice period (C010: 180 days vs 12 months; C017: 30 vs 60 days; C073: 30 vs 180 days). This is an inference from the clauses.",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Do not assume \u201cmutual\u201d means symmetric: negotiate a supplier exit or a termination fee, and check the notice period by holder.",
+   "quotes": [
+    {
+     "contract_id": "C019",
+     "quote": "The Buyer shall have absolute right to terminate this Contract for its convenience, for any reason or no reason at any time prior to delivery upon written notice.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C106",
+     "quote": "Notwithstanding the above, Distributor may only terminate this Agreement upon ninety (90) days\u2019 notice to the other Party. Supplier cannot terminate this without Cause",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C145",
+     "quote": "The BIS may terminate the Agreement for convenience without cause.",
+     "check": "reattributed from C112"
+    }
+   ],
+   "segment": "verified subset of agreements with an express convenience clause; mixed types and filer roles",
+   "supporting_contract_ids": [
+    "C019",
+    "C024",
+    "C031",
+    "C035",
+    "C061",
+    "C072",
+    "C100",
+    "C101",
+    "C106",
+    "C112",
+    "C132",
+    "C137",
+    "C154"
+   ],
+   "supporting_count": 13,
+   "test": "Count holder of termination_for_convenience where present, separately for buyer-filed and supplier-filed contracts, and compare termination_notice_days by holder.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 13
+   }
+  },
+  {
+   "caveats": "The 16-contract subset is the express audit clauses I verified. Some contracts have quality-audit rights in a separate Quality Agreement; some redactions hide audit scope. \u201cOnly one side\u201d is based on the express audit clause, not on inspection rights that may sit elsewhere.",
+   "claim": "In 13 of 16 verified express audit clauses, only one side held the audit/inspection right (usually the buyer/customer, or the licensor/royalty recipient); only 3 provided reciprocal audit rights.",
+   "counter_contract_ids": [
+    "C057",
+    "C097",
+    "C100"
+   ],
+   "counter_count": 3,
+   "explanation": "Audit rights track who pays or who carries the regulatory pen: buyers audit suppliers\u2019 quality and inventory records, and licensors/royalty recipients audit sales records. Reciprocal audits appear, but are less common in this subset.",
+   "fields": [
+    "audit_right",
+    "audit_notice_days"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "If you are the audited side, seek a reciprocal audit right or a narrower scope, notice and cost-sharing; if you are the auditor, lock in access to records you actually need.",
+   "quotes": [
+    {
+     "contract_id": "C022",
+     "quote": "Once per calendar year during the Term DaVita shall have the right to conduct an audit of Nuwellis\u2019s books, documents, and records",
+     "check": "verified"
+    }
+   ],
+   "segment": "verified subset of agreements with express audit rights",
+   "supporting_contract_ids": [
+    "C010",
+    "C022",
+    "C028",
+    "C035",
+    "C042",
+    "C060",
+    "C063",
+    "C067",
+    "C069",
+    "C089",
+    "C112",
+    "C145",
+    "C153"
+   ],
+   "supporting_count": 13,
+   "test": "Count audit_right holder where present (buyer, supplier, mutual) and compare by filer_role and by document type.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 13
+   }
+  },
+  {
+   "caveats": "Warranty periods, caps and remedies are often redacted. The subset covers contracts with an express product warranty, not every services warranty.",
+   "claim": "In all 18 verified product-warranty clauses, the warranty ran from supplier to buyer only; none imposed a reciprocal product warranty on the buyer, and each stated remedy was repair, replacement, credit or refund.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The product flows from supplier to buyer, so the warranty follows that direction. The commercial point is that the remedy is usually the supplier\u2019s choice, not the buyer\u2019s, and is often exclusive.",
+   "fields": [
+    "warranty_scope",
+    "warranty_remedy",
+    "warranty_remedy_exclusive",
+    "implied_warranties_disclaimed"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Treat the warranty as a supplier remedy, not a risk allocation: negotiate duration, remedy choice and an express carve-out for consequential loss you cannot otherwise recover.",
+   "quotes": [
+    {
+     "contract_id": "C001",
+     "quote": "THE REMEDY SET FORTH IN THIS SECTION SHALL CONSTITUTE USS\u2019 SOLE AND EXCLUSIVE REMEDY FOR A BREACH OF THE WARRANTY MADE BY BASANITE HEREIN.",
+     "check": "reattributed from C010"
+    },
+    {
+     "contract_id": "C042",
+     "quote": "The remedies in this Clause are exclusive and CUSTOMER may not seek any other rights or remedy.",
+     "check": "reattributed from C020"
+    }
+   ],
+   "segment": "verified subset of agreements with an express product warranty",
+   "supporting_contract_ids": [
+    "C010",
+    "C020",
+    "C041",
+    "C042",
+    "C063",
+    "C065",
+    "C083",
+    "C089",
+    "C108",
+    "C110",
+    "C123",
+    "C124",
+    "C125",
+    "C128",
+    "C131",
+    "C144",
+    "C150",
+    "C156"
+   ],
+   "supporting_count": 18,
+   "test": "Among contracts with warranty_remedy present, count whether warranty_remedy_exclusive is true, whether implied_warranties_disclaimed is true, and whether any buyer-side product warranty exists.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 18
+   }
+  },
+  {
+   "caveats": "This measures ownership of foreground IP, not the full license bundle. A party can own less IP but get a broad license, or own more IP but be heavily restricted in field or territory.",
+   "claim": "In all 8 verified development/manufacturing agreements, foreground IP was split by domain rather than assigned wholesale: the buyer/customer took product-specific, AI/data or customer-design IP; the supplier kept platform, process, background or generally applicable manufacturing IP, often with a narrow license back.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Each side keeps what it brings or what it can reuse: suppliers retain platform and process rights, while customers get the product-specific work product. The split is asymmetric but not one-directional; the risk is in the definition of the boundary.",
+   "fields": [
+    "ip_ownership",
+    "ip_license_grant",
+    "sublicensing_permitted"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Negotiate the IP schedule, not just the ownership sentence: define what is product-specific, what is platform, and what license survives.",
+   "quotes": [
+    {
+     "contract_id": "C083",
+     "quote": "Product Design IP Customer owns all Product Design IP",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C150",
+     "quote": "Customer Party shall own and have all right, title and interest in and to the Developed Customer Software and Developed Work Product.",
+     "check": "reattributed from C144"
+    }
+   ],
+   "segment": "verified subset of development or manufacturing agreements with express foreground-IP allocation",
+   "supporting_contract_ids": [
+    "C052",
+    "C078",
+    "C083",
+    "C108",
+    "C123",
+    "C134",
+    "C144",
+    "C150"
+   ],
+   "supporting_count": 8,
+   "test": "For each contract with ip_ownership present, classify ownership as customer-only, supplier-only, split-by-domain or joint, and compare against the ip_license_grant.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 8
+   }
+  },
+  {
+   "caveats": "Only five appointments expressly described themselves as exclusive. Other contracts use \u201cprimary distributor,\u201d \u201cnon-exclusive,\u201d or field-limited rights that are not classified here as exclusivity.",
+   "claim": "In all 5 verified \u201cexclusive\u201d distribution/license appointments, the supplier expressly reserved a direct-sale or channel carve-out (outside the territory, government/military/automotive, non-branded product, non-government verticals, or homeowner/residential sales); none was absolute.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Suppliers protect existing channels and direct accounts even when granting exclusivity. The label \u201cexclusive\u201d therefore describes a core channel, not the whole market.",
+   "fields": [
+    "exclusivity",
+    "territory",
+    "field_of_use"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Ask for the exclusivity carve-out list in writing; the label alone does not tell you where the supplier may still sell.",
+   "quotes": [
+    {
+     "contract_id": "C045",
+     "quote": "Kopin may, directly or indirectly, in its sole discretion: (i) sell the Products to any Person (including resellers, retailers and End Users) outside the scope of StableX\u2019s exclusivity under this Agreement",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C012",
+     "quote": "the manufacturer has the right to sell non-Volcon branded products of the same model specified in this agreement to other customers, provided that Manufacturer shall pay 5% of the order price to Distributor",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C106",
+     "quote": "Notwithstanding the above, nothing herein shall prevent Distributor from selling the Product in the homeowner and residential market, but Distributor understands that Supplier is currently selling the Product into homeowner and residential markets.",
+     "check": "verified"
+    }
+   ],
+   "segment": "verified subset of agreements expressly describing an appointment as exclusive",
+   "supporting_contract_ids": [
+    "C001",
+    "C012",
+    "C045",
+    "C080",
+    "C106"
+   ],
+   "supporting_count": 5,
+   "test": "Among contracts with exclusivity = exclusive, list field_of_use and territory exceptions and any express reserved supplier sales rights.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 5
+   }
+  },
+  {
+   "caveats": "Small verified subset. \u201cUpward\u201d is based on the operative direction of the clause, not on whether prices actually rose. Some clauses are redacted and some apply only to specific cost categories.",
+   "claim": "Among 10 verified price-adjustment clauses, 7 gave the supplier an upward adjustment (CPI/PPI, raw-material, utility or renewal fee) without a matching buyer right to reduce, while 3 expressly passed material-cost changes in both directions.",
+   "counter_contract_ids": [
+    "C031",
+    "C052",
+    "C054"
+   ],
+   "counter_count": 3,
+   "explanation": "Inflation and input-cost clauses are typically drafted from the supplier\u2019s cost side. Two-way clauses exist, but often only for named material costs or currency, not for the supplier\u2019s labor or overhead.",
+   "fields": [
+    "price_adjustment_mechanism",
+    "price_increase_cap",
+    "price_change_notice_period",
+    "cost_reduction_commitment"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Check whether the clause is one-way, what index or cost category it uses, and whether decreases are passed back; ask for a symmetric or capped adjustment.",
+   "quotes": [
+    {
+     "contract_id": "C020",
+     "quote": "The Base Fee will be adjusted on [**] to reflect any increase in the UK RPIJ: All Items Index published by the Office for National Statistics",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C128",
+     "quote": "Service Provider shall pass through half of any of such amounts to CTG.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C008",
+     "quote": "The Contract Price shall be decreased if the average cost per pound of Structural Steel is less than that price, or shall be increased if the average cost per pound for Structural Steel exceeds that price",
+     "check": "reattributed from C052"
+    }
+   ],
+   "segment": "verified subset of agreements with an express price-adjustment clause",
+   "supporting_contract_ids": [
+    "C010",
+    "C020",
+    "C026",
+    "C084",
+    "C123",
+    "C128",
+    "C150"
+   ],
+   "supporting_count": 7,
+   "test": "For contracts with price_adjustment_mechanism present, classify direction as upward-only, downward-only, two-way or index-neutral, and compare price_increase_cap and price_change_notice_period.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "Only seven change-of-control clauses were verified. The direction reflects which party\u2019s change was expressly addressed, not which party would realistically change. Other contracts address assignment without a termination right.",
+   "claim": "In all 7 verified change-of-control termination clauses, only one side\u2019s change of control was addressed; 4 protected the supplier (buyer change) and 3 protected the buyer (supplier change), so the right is one-sided per contract even though no single side always holds it.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Change-of-control clauses are drafted from the party at risk of losing its counterparty. The drafting is often one-way because only one party is expected to undergo a transaction, which leaves the other without a reciprocal trigger or a fee.",
+   "fields": [
+    "change_of_control",
+    "assignment_restriction",
+    "termination_for_convenience"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "Ask for reciprocity: if your change of control gives the other side an exit, their change should give you one, or the exit should carry a fee.",
+   "quotes": [
+    {
+     "contract_id": "C003",
+     "quote": "In the event of any Change of Control of Rani, Chugai shall have the right, in its sole and absolute discretion, by written notice delivered to Rani",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C004",
+     "quote": "the effective control of the Distributor shall change",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C056",
+     "quote": "In the event that HD terminates this Agreement upon a Change of Control Event of LiveWire",
+     "check": "verified"
+    }
+   ],
+   "segment": "verified subset of agreements with an express change-of-control termination right",
+   "supporting_contract_ids": [
+    "C003",
+    "C004",
+    "C014",
+    "C022",
+    "C027",
+    "C056",
+    "C150"
+   ],
+   "supporting_count": 7,
+   "test": "For contracts with change_of_control present, record the holder (buyer or supplier) and whether the clause covers one side or both.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "\u201cMutual\u201d means the agreement contains indemnities running both ways, not that the scope is equal. Several indemnities are heavily redacted or tied to other agreements. The 21-contract subset is the express indemnity clauses I verified.",
+   "claim": "Mutual indemnity was the norm: 19 of 21 verified agreements had indemnities running both ways; the 2 one-way examples were contracts with public or cooperative counterparties.",
+   "counter_contract_ids": [
+    "C035",
+    "C149"
+   ],
+   "counter_count": 2,
+   "explanation": "Even in mutual contracts, the scopes are allocated by function: supplier covers product/defect/IP; buyer covers misuse, regulatory and commercialization. The existence of mutuality therefore does not tell you whether the exposure is balanced.",
+   "fields": [
+    "indemnification",
+    "liability_cap",
+    "liability_limitation_carve_outs"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Do not stop at \u201cmutual\u201d: compare the indemnified categories and whether indemnities sit outside the liability cap.",
+   "quotes": [
+    {
+     "contract_id": "C035",
+     "quote": "Contractor agrees to indemnify, defend, and hold harmless the City of Indianapolis, Marion County",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C149",
+     "quote": "CUSTOMER (\u201cINDEMNITOR\u201d) SHALL INDEMNIFY, DEFEND, AND HOLD HARMLESS COOPERATIVE AND GSEC",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C003",
+     "quote": "Chugai shall defend, indemnify, and hold harmless Rani, its Affiliates",
+     "check": "verified"
+    }
+   ],
+   "segment": "verified subset of agreements with an express indemnification clause",
+   "supporting_contract_ids": [
+    "C003",
+    "C010",
+    "C020",
+    "C032",
+    "C042",
+    "C052",
+    "C063",
+    "C065",
+    "C084",
+    "C089",
+    "C096",
+    "C100",
+    "C123",
+    "C128",
+    "C130",
+    "C150",
+    "C153",
+    "C154",
+    "C156"
+   ],
+   "supporting_count": 19,
+   "test": "Count whether indemnification holder is mutual, buyer or supplier; then compare the indemnified categories and whether indemnities are carved out of liability_cap.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 19
+   }
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C150"
+   ],
+   "definition": "A contractual right to benchmark the Fees against comparable market services, with a price-reduction mechanism or a required plan if the benchmark shows the Fees above a target.",
+   "term": "Price benchmarking right"
+  },
+  {
+   "contract_ids": [
+    "C156"
+   ],
+   "definition": "A right to have source code, technical manufacturing information and related materials deposited with an escrow agent and released on specified events such as insolvency, uncured breach or supply failure.",
+   "term": "Source-code / technical materials escrow"
+  },
+  {
+   "contract_ids": [
+    "C150"
+   ],
+   "definition": "A formula allocating regulatory fines between the parties by reference to the fee percentage or the supplier\u2019s reporting discrepancy, rather than a general indemnity.",
+   "term": "Regulatory fine cost-sharing formula"
+  },
+  {
+   "contract_ids": [
+    "C143"
+   ],
+   "definition": "A right of the technology seller to borrow against shares received as consideration, using those shares as collateral, often on below-prime terms when the buyer is the lender.",
+   "term": "Share-collateral loan right"
+  }
+ ],
+ "notes": "This is a best-efforts contract review, not legal advice. Counts are only for the verified subsets named in each finding, not for all 156 contracts. I did not run a line-by-line extraction across every contract; several patterns would need the extracted fields to confirm at full scale. Many key values are redacted with [***] or [**]. filer_role is a name-matching heuristic and is not always the drafter. The sample mixes base agreements, amendments, SOWs, government contracts and forms, so document structure varies widely.",
+ "null_results": [
+  {
+   "looked_for": "supplier-only convenience termination",
+   "what_was_found": "No verified agreement gave the supplier a unilateral convenience termination right while denying it to the customer. The verified cases were either customer-only or bilateral."
+  },
+  {
+   "looked_for": "uniform supplier-only liability cap",
+   "what_was_found": "No uniform direction. Caps are mutual in C003, C032, C044, C052, C063, C084, C096, C123, C128, C131 and C150, but supplier-only in C010, C020, C041, C042, C065 and C154. Most caps in both groups exclude indemnities, confidentiality, IP and/or amounts owed."
+  },
+  {
+   "looked_for": "absolute exclusivity",
+   "what_was_found": "No verified exclusive appointment was absolute; each had a channel, territory, field or direct-sale carve-out."
+  },
+  {
+   "looked_for": "filer-role direction in IP ownership",
+   "what_was_found": "No consistent buyer-filed vs supplier-filed direction. Both sides file agreements that split IP by domain, with the supplier keeping platform/process IP and the buyer keeping product-specific IP."
+  }
+ ]
+}

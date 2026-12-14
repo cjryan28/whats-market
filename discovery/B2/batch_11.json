@@ -1,0 +1,2950 @@
+{
+ "batch": 11,
+ "contract_ids": [
+  "C201",
+  "C202",
+  "C203",
+  "C204",
+  "C205",
+  "C206",
+  "C207",
+  "C208",
+  "C209",
+  "C210",
+  "C211",
+  "C212",
+  "C213",
+  "C214",
+  "C215",
+  "C216",
+  "C217",
+  "C218",
+  "C219",
+  "C220"
+ ],
+ "call": {
+  "label": "B2-batch11",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjm7dd5_9n0zhm",
+  "started": "2026-12-11T15:17:28",
+  "seconds": 531.3,
+  "prompt_tokens": 154030,
+  "completion_tokens": 46390,
+  "reasoning_tokens": 28338,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.0386,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B2",
+  "batch": 11,
+  "contracts": 20
+ },
+ "result": {
+  "co_occurrence": [
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C209",
+     "C214"
+    ],
+    "field_names": [
+     "minimum_purchase_or_take_or_pay",
+     "term_duration"
+    ],
+    "pattern": "Long-duration supply deals (10 years or more) tend to carry a firm take-or-pay or minimum-quantity obligation, while short service deals do not."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C202",
+     "C206"
+    ],
+    "field_names": [
+     "exclusivity_grant",
+     "territory"
+    ],
+    "pattern": "An exclusivity grant is almost always paired with a defined territory or channel and a set of carve-outs; exclusivity without a territory boundary does not appear."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C207",
+     "C213"
+    ],
+    "field_names": [
+     "price_adjustment_mechanism",
+     "pricing_mechanism"
+    ],
+    "pattern": "Cost-plus or cost-based construction pricing comes with a change-order or extra-work mechanism that adjusts both price and schedule."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C204",
+     "C217",
+     "C219",
+     "C220"
+    ],
+    "field_names": [
+     "indemnity",
+     "liability_cap"
+    ],
+    "pattern": "Mutual indemnities and an express liability cap appear together; where the cap is capped at amounts paid, the indemnity carve-out is the main route around it."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C219",
+     "C220"
+    ],
+    "field_names": [
+     "ip_ownership",
+     "non_compete",
+     "patent_allocation"
+    ],
+    "pattern": "Technology collaboration deals combine an IP ownership allocation, a non-compete during the collaboration, and a patent-filing/allocation procedure in the same instrument."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C205",
+     "C217",
+     "C219"
+    ],
+    "field_names": [
+     "auto_renewal",
+     "renewal_notice_period"
+    ],
+    "pattern": "Automatic renewal is always qualified by a notice period (30, 60 or 90 days) after which renewal occurs by default."
+   },
+   {
+    "contract_count": 1,
+    "example_contract_ids": [
+     "C218"
+    ],
+    "field_names": [
+     "prepayment_or_advance",
+     "pricing_mechanism"
+    ],
+    "pattern": "A fixed unit price paid largely in advance (10% + 50% before manufacture) appears where the supplier builds to order and the price is non-refundable."
+   },
+   {
+    "contract_count": 1,
+    "example_contract_ids": [
+     "C202"
+    ],
+    "field_names": [
+     "termination_for_convenience",
+     "termination_payment_or_buyout"
+    ],
+    "pattern": "A termination-for-convenience right is paired with a buy-out formula calculated on the terminated distributor's gross profits."
+   },
+   {
+    "contract_count": 5,
+    "example_contract_ids": [
+     "C202",
+     "C204",
+     "C217",
+     "C219",
+     "C220"
+    ],
+    "field_names": [
+     "price_or_fee_amount",
+     "redaction"
+    ],
+    "pattern": "Price, fee, volume and rate amounts are the fields most often redacted, so the existence of a pricing term is visible but its value is not."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C204",
+     "C206",
+     "C210",
+     "C217"
+    ],
+    "field_names": [
+     "term_duration",
+     "termination_for_convenience"
+    ],
+    "pattern": "Services and distribution arrangements without a fixed long term pair an open-ended or short term with a convenience-termination right and a notice period."
+   }
+  ],
+  "fields": [
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "logistics_or_transportation",
+     "equipment_purchase"
+    ],
+    "definition": "The legal names and roles (buyer/seller, customer/supplier, owner/contractor, distributor/company, licensor/licensee) of the entities that are parties, plus any successor by novation.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C209",
+      "quote": "NEH MIDSTREAM, LLC., a limited liability company organized and existing under the laws of the State of Texas"
+     },
+     {
+      "contract_id": "C203",
+      "quote": "New Customer shall assume and have and enjoy the benefit of all rights, title, and interest of Original Customer under the Agreements"
+     },
+     {
+      "contract_id": "C216",
+      "quote": "Buyer: [ ] Seller: [ ]"
+     }
+    ],
+    "name": "party_identity",
+    "observed_in_count": 20,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "logistics_or_transportation",
+     "equipment_purchase"
+    ],
+    "definition": "A plain-language statement of the goods, services or rights that are the subject of the agreement (product category, service activity, licensed technology or construction scope).",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C206",
+      "quote": "the exclusive distributor of certain SOWG products as set forth herein"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "Client desires Contractor to perform such Services on Client\u2019s electric vehicle products"
+     },
+     {
+      "contract_id": "C209",
+      "quote": "Seller desires to sell and Buyer desires to buy a portion of the gaseous helium produced by Seller\u2019s helium purification plant"
+     }
+    ],
+    "name": "subject_matter_description",
+    "observed_in_count": 20,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "fixed_period",
+     "indefinite",
+     "until_completion",
+     "per_order"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "equipment_purchase"
+    ],
+    "definition": "The stated length of the agreement (a fixed number of months or years, indefinite, or tied to completion of work), measured from the effective or commencement date.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C201",
+      "quote": "begin on the Commencement Date and end five (5) years from the Commencement Date"
+     },
+     {
+      "contract_id": "C202",
+      "quote": "will continue for an unlimited period"
+     },
+     {
+      "contract_id": "C220",
+      "quote": "continues until the tenth anniversary of the Effective Date"
+     }
+    ],
+    "name": "term_duration",
+    "observed_in_count": 12,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "exclusive",
+     "non_exclusive",
+     "exclusive_with_carve_outs",
+     "not_addressed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Whether one party is granted the exclusive right to sell, distribute, install or manufacture the subject in a territory or channel, including express carve-outs and excluded accounts.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "This Agreement grants Distributor the right to exclusively distribute the Licensed Products within the Territory"
+     },
+     {
+      "contract_id": "C206",
+      "quote": "Distribution under this Agreement shall be exclusive within the Territory during the Term"
+     },
+     {
+      "contract_id": "C204",
+      "quote": "Installer shall have the exclusive right to install Systems, pursuant to the associated Work Orders"
+     }
+    ],
+    "name": "exclusivity_grant",
+    "observed_in_count": 4,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution"
+    ],
+    "definition": "The geographic area, customer channel or market in which the granted rights may be exercised.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "the United States and its territories and possessions, excluding"
+     },
+     {
+      "contract_id": "C206",
+      "quote": "shall be all territories worldwide, or as mutually agreed upon by the Parties"
+     }
+    ],
+    "name": "territory",
+    "observed_in_count": 2,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 2,
+    "applies_to": [
+     "product_supply",
+     "contract_manufacturing_or_assembly",
+     "equipment_purchase",
+     "logistics_or_transportation"
+    ],
+    "definition": "A stated minimum, target or share of production that one party commits to buy or supply, recorded with the contract's own unit (kg per year, SCF per month, barrels per day, tonnes, units).",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C201",
+      "quote": "Dried cannabis flower minimum of 6,500 kilograms per year"
+     },
+     {
+      "contract_id": "C209",
+      "quote": "fifty percent (50%) of the total production generated by the Plant"
+     },
+     {
+      "contract_id": "C214",
+      "quote": "Greater than or equal to 1,000 Barrels per day."
+     }
+    ],
+    "name": "committed_quantity_or_capacity",
+    "observed_in_count": 6,
+    "redaction": "often",
+    "section": "scope",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "binding",
+     "non_binding",
+     "not_required"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "logistics_or_transportation"
+    ],
+    "definition": "Whether the contract requires periodic forecasts or nominations and whether those forecasts bind the parties or merely assist planning.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C209",
+      "quote": "Seller\u2019s forecasts will be non-binding"
+     },
+     {
+      "contract_id": "C216",
+      "quote": "Party A shall notify Party B in written form of the transportation plan more than one week in advance"
+     }
+    ],
+    "name": "forecast_process",
+    "observed_in_count": 4,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "The technical, quality or regulatory standard the goods or services must meet, and which party defines or updates it.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C209",
+      "quote": "Gaseous Helium delivered hereunder shall adhere to the Gaseous Helium Specification in Exhibit II."
+     },
+     {
+      "contract_id": "C217",
+      "quote": "Quality Requirements: Defected parts will be quarantined and reported to GLV."
+     },
+     {
+      "contract_id": "C204",
+      "quote": "System Design Standards"
+     }
+    ],
+    "name": "specifications_or_quality_standard",
+    "observed_in_count": 6,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "at_seller_facility",
+     "at_buyer_facility",
+     "exw",
+     "fob",
+     "other"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "equipment_purchase"
+    ],
+    "definition": "The place at which delivery occurs and the moment at which title and risk of loss pass from seller to buyer.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C209",
+      "quote": "Title to and risk of loss of the Gaseous Helium delivered hereunder shall pass to the Buyer when Buyer\u2019s tractor is connected to Buyer\u2019s Trailer"
+     },
+     {
+      "contract_id": "C214",
+      "quote": "Delivery, title and risk of loss shall pass to Buyer from Seller at the Delivery Point."
+     },
+     {
+      "contract_id": "C218",
+      "quote": "Tomball, TX, Texas, 77377, USA, EXW Incoterms 2010 terms"
+     }
+    ],
+    "name": "delivery_point_and_title_transfer",
+    "observed_in_count": 7,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing",
+     "equipment_purchase"
+    ],
+    "definition": "Whether individual jobs or projects are ordered under work orders, purchase orders or statements of work that incorporate a master agreement.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C204",
+      "quote": "means a document generated by the Platform which is in substantially the form attached hereto as Exhibit B"
+     },
+     {
+      "contract_id": "C219",
+      "quote": "The parties will describe the collaborative projects in one or more mutually agreed statements of work"
+     }
+    ],
+    "name": "work_order_or_sow_mechanism",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution"
+    ],
+    "definition": "A right for the existing counterparty to match or bid before the other party sells additional product, territory or channels to a third party.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C201",
+      "quote": "Humboldt will have a right of first refusal to purchase such Additional Production"
+     },
+     {
+      "contract_id": "C202",
+      "quote": "Distributor shall have the right of first offer to submit a proposal"
+     }
+    ],
+    "name": "right_of_first_refusal_or_offer",
+    "observed_in_count": 2,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "permitted",
+     "permitted_with_conditions",
+     "prohibited",
+     "not_addressed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Whether and on what conditions a party may use subcontractors to perform its obligations.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C204",
+      "quote": "Installer may use and engage Subcontractors (including engineers) to perform some or all of the Work."
+     },
+     {
+      "contract_id": "C220",
+      "quote": "Mobileye may not subcontract or otherwise outsource the design or manufacturing of the BVL2 PIC"
+     }
+    ],
+    "name": "subcontracting_right",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "technology_development_and_licensing"
+    ],
+    "definition": "A restriction on one party selling, distributing or developing competing products during the term, including its stated scope and duration.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "neither Distributor nor any of its Affiliates will sell or distribute within the [***] an Energy Drink that contains all three (3) of the following elements"
+     },
+     {
+      "contract_id": "C220",
+      "quote": "During the LiDAR Non-Compete Term, Intel will not: (a) sell to a customer other than Mobileye and its Affiliates a PIC that implements the specific BVL2 PIC layout design"
+     }
+    ],
+    "name": "non_compete",
+    "observed_in_count": 3,
+    "redaction": "often",
+    "section": "scope",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "services",
+     "technology_development_and_licensing"
+    ],
+    "definition": "An express license of intellectual property (trademark, platform, background technology) and its scope: exclusive or non-exclusive, sublicensable, field or territory limited.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C206",
+      "quote": "SOWG grants Distributor a non-exclusive, royalty-free license to use SOWG trademarks solely for distribution and marketing of the Products"
+     },
+     {
+      "contract_id": "C202",
+      "quote": "right to use the Intellectual Property in the Transitioned Territory"
+     },
+     {
+      "contract_id": "C204",
+      "quote": "royalty-free, nonexclusive license to access and use the Platform"
+     }
+    ],
+    "name": "ip_license_grant",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "logistics_or_transportation",
+     "equipment_purchase"
+    ],
+    "definition": "The date the agreement is signed or becomes effective, or the defined commencement date if later.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C206",
+      "quote": "entered into as of December 31, 2025"
+     },
+     {
+      "contract_id": "C214",
+      "quote": "dated January 1, 2021"
+     },
+     {
+      "contract_id": "C209",
+      "quote": "Gaseous Helium Sales Agreement dated September 1, 2023"
+     }
+    ],
+    "name": "effective_date",
+    "observed_in_count": 19,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "date"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 1,
+    "applies_to": [
+     "product_supply",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Whether the term renews automatically and for how long, absent notice from a party.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C201",
+      "quote": "The Agreement shall automatically renew for consecutive five (5) year terms"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "shall automatically renew for successive 90 day period unless either Party provides written notice"
+     }
+    ],
+    "name": "auto_renewal",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 1,
+    "applies_to": [
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "The number of days of notice required to prevent automatic renewal or to terminate at the end of a term.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C205",
+      "quote": "upon sixty (60) days prior written notice from Customer"
+     },
+     {
+      "contract_id": "C219",
+      "quote": "by giving notice of non-renewal no later than 90 days before the end of the then-current one-year period"
+     }
+    ],
+    "name": "renewal_notice_period",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "services",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "distribution"
+    ],
+    "definition": "Whether a party may terminate without cause, and the notice period required.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C220",
+      "quote": "Either party may terminate the Agreement at any time for any reason by giving no less than 24 months\u2019 prior written notice."
+     },
+     {
+      "contract_id": "C204",
+      "quote": "Following the 30th month anniversary of the Effective Date, either Party may terminate this Agreement upon sixty (60) days prior Notice to the other Party."
+     },
+     {
+      "contract_id": "C208",
+      "quote": "Owner and/or Contractor can Terminate contact at any time with 30 Days\u2019 Notice."
+     }
+    ],
+    "name": "termination_for_convenience",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "construction_or_installation",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Whether a party may terminate on the other's uncured material breach, bankruptcy or insolvency.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "fails to cure any such breach or failure to perform or observe such material representations, warranties, covenants or obligations within 30 days after receiving written notice"
+     },
+     {
+      "contract_id": "C209",
+      "quote": "if such failure is not remedied within ten Business Days after receipt of Notice"
+     }
+    ],
+    "name": "termination_for_cause",
+    "observed_in_count": 10,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "construction_or_installation",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "The number of days the breaching party has to cure a default before the other party may terminate.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C217",
+      "quote": "not cured by the breaching Party within five (5) business days after the breaching Party\u2019s receipt of written notice of such breach"
+     },
+     {
+      "contract_id": "C213",
+      "quote": "not cured within fifteen (15) days after written notice from Owner to Contractor"
+     },
+     {
+      "contract_id": "C220",
+      "quote": "Except for payment breaches, which must be cured within 30 Days of notice"
+     }
+    ],
+    "name": "cure_period_days",
+    "observed_in_count": 9,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "construction_or_installation",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Whether events beyond a party's control excuse performance, and any termination right if the event continues.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "Neither Party will be in default or breach of this Agreement for any failure or delay in performing any obligation hereunder"
+     },
+     {
+      "contract_id": "C213",
+      "quote": "Owner and Contractor shall each be excused for the period of any delay in the performance of any obligations hereunder when prevented from doing so by a cause or causes beyond such party\u2019s reasonable control"
+     },
+     {
+      "contract_id": "C219",
+      "quote": "A party is not liable for its delay in performing, or its failure to perform, any obligations under this Agreement to the extent that the delay or failure to perform is caused by a Force Majeure Event."
+     }
+    ],
+    "name": "force_majeure",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "What must happen after termination: sell-off period, return or destruction of IP and data, payment of accrued amounts, survival of warranties and indemnities.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "Distributor shall have the right to sell through the Licensed Products in its possession for a reasonable period of time following the effective date of such termination, not to exceed [***] days"
+     },
+     {
+      "contract_id": "C220",
+      "quote": "the license in Section 13.2 immediately terminates and Mobileye will not have any further right to use any LiDAR Background Technology"
+     },
+     {
+      "contract_id": "C201",
+      "quote": "All payment, confidentiality and indemnification obligations and obligations under this Agreement shall survive for the time periods specified herein."
+     }
+    ],
+    "name": "effects_of_termination",
+    "observed_in_count": 7,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "buy_out_formula",
+     "wind_down_costs",
+     "early_termination_fee",
+     "none"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "contract_manufacturing_or_assembly"
+    ],
+    "definition": "A payment owed on termination, such as a buy-out, early-termination fee or reimbursement of committed costs.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "the Buy-Out shall be an amount equal to [***] Distributor\u2019s Gross Profits"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "GLV shall promptly pay to Contractor for all committed, non-cancellable costs"
+     }
+    ],
+    "name": "termination_payment_or_buyout",
+    "observed_in_count": 2,
+    "redaction": "often",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "services",
+     "technology_development_and_licensing"
+    ],
+    "definition": "A right to suspend performance (deliveries, services, access) for non-payment or another cause.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C209",
+      "quote": "Seller may, in addition to all other remedies, elect to suspend deliveries of Gaseous Helium"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "Contractor may suspend the Services"
+     },
+     {
+      "contract_id": "C220",
+      "quote": "if Mobileye intends to suspend the development of the Initial Product or any Subsequent Product for at least 6 months"
+     }
+    ],
+    "name": "suspension_right",
+    "observed_in_count": 4,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "fixed_unit_price",
+     "index_linked",
+     "cost_plus",
+     "margin_or_profit_share",
+     "fixed_fee",
+     "formula"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "logistics_or_transportation",
+     "equipment_purchase"
+    ],
+    "definition": "The method by which price is set: a fixed unit price, an index, cost plus a margin, a profit share, or a fixed fee.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C201",
+      "quote": "equal to ninety percent (90%) of the Cannabis Benchmarks"
+     },
+     {
+      "contract_id": "C213",
+      "quote": "Owner agrees to pay Contractor for completion of its Work the following sum: Five percent (5.0%)"
+     },
+     {
+      "contract_id": "C214",
+      "quote": "the positive difference, if any, of (A) the sale price of natural gas liquids to third party purchaser from SFD, less (B) the Seller Cost plus five dollars ($5)"
+     }
+    ],
+    "name": "pricing_mechanism",
+    "observed_in_count": 17,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 5,
+    "applies_to": [
+     "product_supply",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "equipment_purchase",
+     "distribution"
+    ],
+    "definition": "The stated price, fee or rate, per unit or in total, in the contract's currency.",
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C210",
+      "quote": "base fee of $14,500"
+     },
+     {
+      "contract_id": "C218",
+      "quote": "The total price of the Equipment shall be US$35,438,400"
+     },
+     {
+      "contract_id": "C207",
+      "quote": "The Contract Sum will be increased by this Change Order in the amount of $ 136,400.00"
+     }
+    ],
+    "name": "price_or_fee_amount",
+    "observed_in_count": 14,
+    "redaction": "often",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 3,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "construction_or_installation",
+     "equipment_purchase"
+    ],
+    "definition": "How price may change during the term: index reset, renegotiation, arbitration, change order, annual review or unilateral notice.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C201",
+      "quote": "submit to binding arbitration to determine the Purchase Price"
+     },
+     {
+      "contract_id": "C213",
+      "quote": "Changes will be made on an agreed upon lump sum or based upon daily work sheets"
+     },
+     {
+      "contract_id": "C205",
+      "quote": "A [***] pricing decrease shall apply as of the date hereof to the 54 full-time Chucks physically present at LULEAS."
+     }
+    ],
+    "name": "price_adjustment_mechanism",
+    "observed_in_count": 7,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "equipment_purchase"
+    ],
+    "definition": "The number of days after invoice or delivery within which payment must be made.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C219",
+      "quote": "all amounts invoiced by Intel are due paid at Intel\u2019s bank within 30 days from the date of invoice"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "Client must make payment within thirty (30) days of the date of each invoice."
+     },
+     {
+      "contract_id": "C213",
+      "quote": "Owner will remit payment within twenty (20) days after receipt of the Application"
+     }
+    ],
+    "name": "payment_terms_days",
+    "observed_in_count": 10,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "monthly",
+     "biweekly",
+     "milestone",
+     "upon_execution",
+     "other"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing"
+    ],
+    "definition": "How often invoices are issued (monthly, biweekly, by milestone, or on execution).",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C201",
+      "quote": "Company will send invoices to Humboldt for Purchased Product every two weeks"
+     },
+     {
+      "contract_id": "C214",
+      "quote": "by the twentieth (20th) day of the month following the month of delivery of the Crude Petroleum"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "Contractor shall invoice Client monthly in arrears for all Services performed"
+     }
+    ],
+    "name": "invoicing_frequency",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 1,
+    "applies_to": [
+     "product_supply",
+     "contract_manufacturing_or_assembly",
+     "equipment_purchase"
+    ],
+    "definition": "A firm obligation to buy a minimum quantity, or to pay for it if not taken.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C209",
+      "quote": "the quantity of Gaseous Helium that Buyer is obligated to take delivery of and pay for, or pay for if made available"
+     },
+     {
+      "contract_id": "C201",
+      "quote": "Dried cannabis flower minimum of 6,500 kilograms per year"
+     },
+     {
+      "contract_id": "C218",
+      "quote": "180 units of BBACs"
+     }
+    ],
+    "name": "minimum_purchase_or_take_or_pay",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 1,
+    "applies_to": [
+     "product_supply",
+     "logistics_or_transportation"
+    ],
+    "definition": "The payment or price adjustment if committed volumes are not taken or delivered.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C215",
+      "quote": "White Claw will pay SFD $5.00 per barrel of the deficient quantity multiplied by the number of days in the respective month"
+     },
+     {
+      "contract_id": "C209",
+      "quote": "no penalties shall apply unless i) deliveries to Buyer have fallen short of Buyer\u2019s Purchase Obligation by at least two and one half percent (2.5%)"
+     },
+     {
+      "contract_id": "C216",
+      "quote": "Party B shall compensate for the excess of [ ] according to the unit price of the goods loaded by Party A"
+     }
+    ],
+    "name": "shortfall_penalty_or_true_up",
+    "observed_in_count": 3,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "contract_manufacturing_or_assembly"
+    ],
+    "definition": "The interest rate applied to overdue amounts.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C214",
+      "quote": "prime rate of interest as published in the current edition of The Wall Street Journal plus five percent (5%)"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "interest in the amount of one point five percent (1.5%) per month or the applicable lawful rate, whichever is higher"
+     },
+     {
+      "contract_id": "C209",
+      "quote": "interest on the unpaid balance shall accrue at the prime commercial rate charged by Citibank, N.A., New York, New York plus 2% per annum"
+     }
+    ],
+    "name": "late_payment_interest",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "equipment_purchase",
+     "services"
+    ],
+    "definition": "Payment required before delivery or performance, or a deposit/advance against fees.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C218",
+      "quote": "shall be paid in advance within 3 (three) business days following execution of this Purchase Order"
+     },
+     {
+      "contract_id": "C210",
+      "quote": "requires that the signed contract and this base fee be received by our office upon execution of this agreement"
+     },
+     {
+      "contract_id": "C212",
+      "quote": "return to Tempest the deposit made to Factor under the Work Order in the amount of $150,000"
+     }
+    ],
+    "name": "prepayment_or_advance",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 1,
+    "applies_to": [
+     "product_supply",
+     "services",
+     "distribution"
+    ],
+    "definition": "Payments contingent on resale margin, performance milestones, overage sharing or credits.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C215",
+      "quote": "SFD will pay White Claw a profit sharing payment in the amount equal to 10% of the SFD Margin minus $5.00 per barrel"
+     },
+     {
+      "contract_id": "C201",
+      "quote": "Humboldt will receive a credit for the difference between the price paid by Humboldt for product purchased after delivery of the Purchase Price Notice and the purchase price as established by agreement or arbitration"
+     },
+     {
+      "contract_id": "C204",
+      "quote": "EverBright shall pay to Installer the Ramp Incentive Payment for all such Systems that achieved System Activation during such seven (7) month period."
+     }
+    ],
+    "name": "profit_share_rebate_or_incentive",
+    "observed_in_count": 5,
+    "redaction": "often",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "RMB",
+     "EUR",
+     "other"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "equipment_purchase",
+     "logistics_or_transportation"
+    ],
+    "definition": "The currency in which payment is made.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C216",
+      "quote": "Bidding(yuan/wet ton, tax included)"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "All payments must be made in US Dollars."
+     },
+     {
+      "contract_id": "C209",
+      "quote": "Buyer shall make payment in U.S. Dollars to Seller."
+     }
+    ],
+    "name": "currency",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "buyer_bears",
+     "seller_bears",
+     "each_own",
+     "not_addressed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Which party bears sales, use, VAT and other transaction taxes on the goods or services.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C209",
+      "quote": "Prices under this Agreement are exclusive of any applicable sales or valued added taxes."
+     },
+     {
+      "contract_id": "C219",
+      "quote": "will pay all applicable transaction taxes, Including sales and use taxes"
+     },
+     {
+      "contract_id": "C213",
+      "quote": "The Contract Sum includes all taxes applicable under tax Laws"
+     }
+    ],
+    "name": "tax_allocation",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Express warranties of quality, title, conformance or performance, and which party gives them.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C204",
+      "quote": "all goods, services, equipment, parts and materials furnished by or on behalf of Installer in connection with the Work are (i) free from any Defects"
+     },
+     {
+      "contract_id": "C218",
+      "quote": "Bitfury warrants to the Customer that the BBAC, is free from defects of workmanship and materials"
+     },
+     {
+      "contract_id": "C202",
+      "quote": "the Licensed Products will be merchantable, of good quality and fit for the purpose intended"
+     }
+    ],
+    "name": "warranty_given",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "services",
+     "contract_manufacturing_or_assembly",
+     "equipment_purchase",
+     "construction_or_installation"
+    ],
+    "definition": "How long the express warranty lasts.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C204",
+      "quote": "during the ten (10) years after the System Activation Date"
+     },
+     {
+      "contract_id": "C213",
+      "quote": "If within one (1) year after the date of Substantial Completion"
+     },
+     {
+      "contract_id": "C218",
+      "quote": "for a period of one (1) year following delivery"
+     }
+    ],
+    "name": "warranty_period",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "capped_at_amount_paid",
+     "capped_at_purchase_price",
+     "uncapped",
+     "only_excludes_consequential",
+     "not_addressed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing",
+     "product_supply"
+    ],
+    "definition": "The maximum aggregate liability, whether capped, uncapped, and which damages are excluded.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C204",
+      "quote": "shall not exceed an amount equal to the Purchase Price applicable to such Work Order"
+     },
+     {
+      "contract_id": "C219",
+      "quote": "will not exceed the aggregate amounts paid or payable by Mobileye to Intel under this Agreement for any development services"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "IN NO EVENT SHALL CONTRACTOR BE LIABLE FOR ANY DAMAGES IN EXCESS OF THE PRICE OF THE SERVICES PAID BY CLIENT"
+     }
+    ],
+    "name": "liability_cap",
+    "observed_in_count": 7,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "mutual",
+     "supplier_indemnifies_customer_only",
+     "customer_indemnifies_supplier_only",
+     "not_addressed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation"
+    ],
+    "definition": "Who must indemnify whom for third-party claims, and for what (breach, negligence, IP, product liability).",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C201",
+      "quote": "Humboldt shall defend, indemnify and hold harmless the Company"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "Client agrees to indemnify, defend, and hold harmless Contractor"
+     },
+     {
+      "contract_id": "C214",
+      "quote": "White Claw shall indemnify, defend and hold harmless SFD Group from and against any and all Claims"
+     }
+    ],
+    "name": "indemnity",
+    "observed_in_count": 9,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "customer_owns_foreground",
+     "supplier_owns_foreground",
+     "joint",
+     "allocation_by_category",
+     "not_addressed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "services",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Who owns intellectual property created under the agreement (foreground IP), as distinct from background IP.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "Company or its Affiliate(s), as applicable, owns and shall retain all right, title and interest in the Marks and the Intellectual Property."
+     },
+     {
+      "contract_id": "C219",
+      "quote": "Intel solely owns all Project IPR to Intel Core Technology"
+     },
+     {
+      "contract_id": "C206",
+      "quote": "All intellectual property related to the Products shall remain the exclusive property of SOWG"
+     }
+    ],
+    "name": "ip_ownership",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "services"
+    ],
+    "definition": "A right of a party to audit the other's books, records or compliance.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "Each Party shall have the right not more than [***] during each calendar year"
+     },
+     {
+      "contract_id": "C204",
+      "quote": "shall be open to inspection, audit and reproduction, during customary working hours, by EverBright or its authorized representative"
+     },
+     {
+      "contract_id": "C210",
+      "quote": "allow the Client Affiliates, at their expense, the right to audit EQ Fund Solutions\u2019 compliance"
+     }
+    ],
+    "name": "audit_right",
+    "observed_in_count": 4,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "contract_manufacturing_or_assembly"
+    ],
+    "definition": "Whether a change of control triggers termination, buy-out or consent rights.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "Company shall have the right to terminate this Agreement in connection with Company\u2019s execution of a binding written agreement to consummate a Change of Control"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "each Party shall have the right to assign this Agreement to (i) an affiliate or (ii) in connection with any sale, merger, consolidation, reorganization, restructuring or similar change in control transaction"
+     }
+    ],
+    "name": "change_of_control",
+    "observed_in_count": 2,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "consent_required",
+     "consent_not_unreasonably_withheld",
+     "permitted_to_affiliates",
+     "not_addressed"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "Whether assignment requires consent or is permitted to affiliates, lenders or on a change of control.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C209",
+      "quote": "no assignment of the Agreement shall be made by Buyer or Seller without the prior written consent of Seller or Buyer"
+     },
+     {
+      "contract_id": "C219",
+      "quote": "neither party may assign any rights or delegate any duties under this Agreement"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "Without the prior written approval of the other Party"
+     }
+    ],
+    "name": "assignment_restriction",
+    "observed_in_count": 7,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "technology_development_and_licensing"
+    ],
+    "definition": "A duty to keep the terms and business information confidential, including how long the duty lasts.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C214",
+      "quote": "Neither Party will disclose, directly or indirectly, without the prior written consent of the other Party, the existence of this Agreement"
+     },
+     {
+      "contract_id": "C201",
+      "quote": "The Parties agree that the specific terms and conditions of this Agreement"
+     }
+    ],
+    "name": "confidentiality",
+    "observed_in_count": 11,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "services",
+     "construction_or_installation",
+     "contract_manufacturing_or_assembly"
+    ],
+    "definition": "Whether the contract requires insurance and the minimum coverages and limits.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C204",
+      "quote": "Installer shall procure and maintain the insurances specified as the obligation of Installer in Exhibit H"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "Commercial General Liability (premises, operations, independent contractors, products, personal/business injury) $2,000,000 each occurrence and $5,000,000 aggregate"
+     },
+     {
+      "contract_id": "C213",
+      "quote": "Contractor, at its expense, shall obtain and maintain in force, on all operations, insurance in accordance with the requirements listed below."
+     }
+    ],
+    "name": "insurance_required",
+    "observed_in_count": 4,
+    "redaction": "often",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "Delaware",
+     "New York",
+     "Texas",
+     "Arizona",
+     "California",
+     "Mississippi",
+     "British Columbia",
+     "People's Republic of China",
+     "other"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "logistics_or_transportation",
+     "equipment_purchase",
+     "amendment_or_novation"
+    ],
+    "definition": "The law that governs the agreement.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C204",
+      "quote": "governed by, interpreted, and enforced in accordance with, the laws of the State of New York"
+     },
+     {
+      "contract_id": "C217",
+      "quote": "governed by and construed, interpreted, and enforced in accordance with the laws of the State of Arizona"
+     },
+     {
+      "contract_id": "C201",
+      "quote": "for all purposes this Agreement will be governed exclusively by and construed and enforced in accordance with the laws prevailing in the Province of British Columbia, Canada"
+     }
+    ],
+    "name": "governing_law",
+    "observed_in_count": 14,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "litigation",
+     "binding_arbitration",
+     "mediation_then_arbitration",
+     "mediation_then_litigation",
+     "not_addressed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing"
+    ],
+    "definition": "The forum and process for resolving disputes (litigation, arbitration, mediation first) and the seat or court.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C202",
+      "quote": "settled by arbitration before the American Arbitration Association"
+     },
+     {
+      "contract_id": "C214",
+      "quote": "exclusively resolved by binding arbitration upon a Party\u2019s submission of the dispute to arbitration"
+     },
+     {
+      "contract_id": "C219",
+      "quote": "The parties will then try to resolve the dispute with a mediator."
+     }
+    ],
+    "name": "dispute_resolution",
+    "observed_in_count": 9,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "contract_manufacturing_or_assembly"
+    ],
+    "definition": "A lien or security interest granted to secure payment or performance.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C217",
+      "quote": "Client hereby grants Contractor a first-priority security interest, in all Products supplied under this Agreement"
+     }
+    ],
+    "name": "security_interest",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "product_supply"
+    ],
+    "definition": "A restriction on one party bypassing the other in dealings with third parties introduced by it.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C215",
+      "quote": "SFD acknowledges and agrees that it shall not, directly or indirectly, engage in any action the effect of which would be to avoid, reduce, or circumvent White Claw"
+     }
+    ],
+    "name": "non_circumvention",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "technology_development_and_licensing"
+    ],
+    "definition": "How patent rights in jointly conceived inventions are selected, allocated and filed.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C219",
+      "quote": "The parties will meet as necessary to allocate ownership of Patent Rights to Jointly-Conceived Project Inventions"
+     },
+     {
+      "contract_id": "C220",
+      "quote": "The parties will meet as necessary to allocate ownership of Patent Rights to Jointly-Conceived Project Inventions that are General Project Technology"
+     }
+    ],
+    "name": "patent_allocation",
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "services"
+    ],
+    "definition": "A restriction on making disparaging public statements about the other party.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C204",
+      "quote": "The Parties agree that its officers and directors will not make any disparaging remarks"
+     }
+    ],
+    "name": "non_disparagement",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   }
+  ],
+  "filters": [
+   {
+    "allowed_values": [
+     "product_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing_or_assembly",
+     "construction_or_installation",
+     "technology_development_and_licensing",
+     "logistics_or_transportation",
+     "equipment_purchase",
+     "amendment_or_novation"
+    ],
+    "definition": "The deal type assigned by the transaction_types rules.",
+    "how_to_read": "Read the title, recitals and operative grant: a grant of distribution rights is distribution; a purchase and sale of product is product supply; a scope of work for a fee is services; work on a site to plans is construction; IP allocation is technology licensing.",
+    "name": "transaction_type"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the document is an amendment, change order, novation or restatement rather than a stand-alone agreement.",
+    "how_to_read": "Look for Amendment, Change Order, Novation or Amended and Restated in the title, and language ratifying an earlier agreement.",
+    "name": "is_amendment"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the document transfers one party's rights and obligations to a new entity.",
+    "how_to_read": "Look for novation language or a new customer/supplier assuming obligations of an original party.",
+    "name": "is_novation"
+   },
+   {
+    "allowed_values": [
+     "cannabis",
+     "beverage",
+     "solar_and_energy_storage",
+     "mining",
+     "helium_or_industrial_gas",
+     "crude_oil",
+     "financial_services",
+     "biotechnology",
+     "electric_vehicle",
+     "semiconductor",
+     "construction",
+     "logistics",
+     "other"
+    ],
+    "definition": "The industry of the goods or services exchanged.",
+    "how_to_read": "Read the product or service descriptions and the regulatory references in the recitals.",
+    "name": "industry"
+   },
+   {
+    "allowed_values": [
+     "supplier",
+     "customer",
+     "distributor",
+     "contractor",
+     "owner",
+     "licensor",
+     "licensee",
+     "agent"
+    ],
+    "definition": "The role the named party plays in the deal.",
+    "how_to_read": "Read the party labels in the preamble and who grants rights or performs work.",
+    "name": "party_role"
+   },
+   {
+    "allowed_values": [
+     "Delaware",
+     "New York",
+     "Texas",
+     "Arizona",
+     "California",
+     "Mississippi",
+     "British Columbia",
+     "People's Republic of China",
+     "other"
+    ],
+    "definition": "The governing law stated in the contract.",
+    "how_to_read": "Find the governing law or choice of law clause.",
+    "name": "governing_law"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "RMB",
+     "EUR",
+     "other"
+    ],
+    "definition": "The payment currency.",
+    "how_to_read": "Find the currency stated in the payment clause or the price table.",
+    "name": "currency"
+   },
+   {
+    "allowed_values": [
+     "fixed_unit_price",
+     "index_linked",
+     "cost_plus",
+     "margin_or_profit_share",
+     "fixed_fee",
+     "formula"
+    ],
+    "definition": "The pricing method.",
+    "how_to_read": "Read the price clause and identify whether it is a number, a benchmark, a cost build-up or a share.",
+    "name": "pricing_mechanism"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the filed contract contains [***] redactions.",
+    "how_to_read": "Scan for bracketed asterisks or the redaction legend.",
+    "name": "has_redactions"
+   },
+   {
+    "allowed_values": [
+     "English",
+     "translated_Chinese"
+    ],
+    "definition": "The language or drafting style of the contract.",
+    "how_to_read": "Read the text; a Chinese-law logistics template translated into English reads differently from a US-drafted agreement.",
+    "name": "language"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether schedules or exhibits are physically attached to the filed document.",
+    "how_to_read": "Check whether referenced Exhibits and Schedules appear after the signature page.",
+    "name": "has_attached_schedules"
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "example_contract_ids": [
+     "C202",
+     "C219",
+     "C218"
+    ],
+    "explanation": "Several documents involve a small company contracting with a much larger counterparty (PepsiCo, Intel, Dell), so the terms reflect the larger party's negotiating leverage rather than a neutral market.",
+    "issue": "Large-counterparty leverage",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C203",
+     "C205",
+     "C215",
+     "C207",
+     "C208",
+     "C212"
+    ],
+    "explanation": "A large share of this set are amendments, change orders or letter agreements; the base agreements they modify are not present, so full terms cannot be reconstructed.",
+    "issue": "Amendments without their base agreements",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C214",
+     "C215",
+     "C210",
+     "C211",
+     "C219",
+     "C220"
+    ],
+    "explanation": "Only three relationships have more than one document, so durability ratings rest on very few observations and many fields are not_enough_evidence.",
+    "issue": "Few matched relationship pairs",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C204",
+     "C217",
+     "C219",
+     "C220"
+    ],
+    "explanation": "The set is heavy on solar installation, semiconductors, energy and construction, and light on food, pharma manufacturing, consumer packaged goods and small supplier deals.",
+    "issue": "Sector concentration",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C216"
+    ],
+    "explanation": "One contract is an unfilled template with every commercial value bracketed, so it contributes structure but no market values.",
+    "issue": "Unfilled template",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C202",
+     "C204",
+     "C217",
+     "C219",
+     "C220"
+    ],
+    "explanation": "Price, fee, volume and rate values are the most frequently redacted, exactly the terms a principal most wants to benchmark.",
+    "issue": "Price and volume redaction",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C202",
+     "C204",
+     "C220",
+     "C219"
+    ],
+    "explanation": "SKU lists, pricing schedules, insurance limits, SOWs and patent schedules are referenced but omitted or redacted, so some fields can only be recorded as present.",
+    "issue": "Terms living in schedules not filed",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C204",
+     "C214",
+     "C218",
+     "C206"
+    ],
+    "explanation": "Key terms are incorporated by reference to a Platform, Conoco general terms, an MSSA or an asset purchase agreement that the reader cannot see.",
+    "issue": "Incorporation by reference",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C207",
+     "C208",
+     "C215",
+     "C212"
+    ],
+    "explanation": "Post-signing changes arrive in inconsistent forms (Change Order, Contract Change, First Amendment, Letter Agreement) and each changes different terms, making durability hard to compare across deals.",
+    "issue": "Inconsistent amendment forms",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C209",
+     "C203",
+     "C216"
+    ],
+    "explanation": "Party names are sometimes redacted, multiple related entities appear, or the party fields are blank, which complicates filters and relationship grouping.",
+    "issue": "Unclear party identity",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C202",
+     "C204",
+     "C217"
+    ],
+    "explanation": "A principal will see that a price exists but not what it is, so the tool can show structure and frequency but not price levels for many deals.",
+    "issue": "Redacted terms are the ones you need",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C202",
+     "C204"
+    ],
+    "explanation": "Exclusivity, non-compete and termination terms in these documents are shaped by a large distributor or platform owner and should not be assumed typical for a small supplier relationship.",
+    "issue": "Leverage shapes the terms",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C209",
+     "C214",
+     "C219"
+    ],
+    "explanation": "SEC filings include only contracts a public company deems material, so ordinary small-dollar supply agreements are absent and the sample overstates complexity and formality.",
+    "issue": "Only material contracts are filed",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C215",
+     "C205",
+     "C212"
+    ],
+    "explanation": "Amendments show renegotiation outcomes (price cuts, profit-share additions, payment waivers) rather than the terms a new relationship would start with.",
+    "issue": "Amendments are renegotiations, not market terms",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C201",
+     "C213",
+     "C216",
+     "C219"
+    ],
+    "explanation": "Governing law ranges from British Columbia to Mississippi to the People's Republic of China to Delaware, so a term from one contract may not be enforceable or customary in another jurisdiction.",
+    "issue": "Different legal systems",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C210",
+     "C211"
+    ],
+    "explanation": "The same agent's fee is unchanged on renewal, which may suggest durable pricing but really reflects a repeated standard price for the same service.",
+    "issue": "Renewal survivorship bias",
+    "level": "user"
+   }
+  ],
+  "notes": "Notes for the schema designer:\n- observed_in_count values are counts over the 20 documents supplied and should be treated as indicative; several contracts are amendments or partial documents.\n- Redaction markers [***] and [****] are treated as unknown values; fields are still recorded as present when the clause exists.\n- Where a contract defines a concept only by cross-reference (Platform documents in C204, MSSA in C218, Conoco GTCs in C214, Asset Purchase Agreement in C206), the term is recorded but the value cannot be filled.\n- Amendments tend to change price, quantity and term (C205, C215, C207, C208); they rarely change governing law, indemnity or IP allocation.\n- Several fields are hard to read consistently: exclusivity (carve-outs and excluded accounts), pricing_mechanism (hybrid formulas such as C214's cost plus margin), and liability_cap (carve-outs can make the cap meaningless).\n- Some parties are redacted or named only indirectly (C209 Buyer, C216 template), so filters on party role may not be reliable for those documents.",
+  "templates": [
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description",
+       "committed_quantity_or_capacity",
+       "forecast_process",
+       "specifications_or_quality_standard",
+       "delivery_point_and_title_transfer"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "termination_for_cause",
+       "cure_period_days",
+       "force_majeure",
+       "effects_of_termination"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "price_or_fee_amount",
+       "price_adjustment_mechanism",
+       "payment_terms_days",
+       "invoicing_frequency",
+       "minimum_purchase_or_take_or_pay",
+       "shortfall_penalty_or_true_up",
+       "currency",
+       "tax_allocation"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_given",
+       "liability_cap",
+       "indemnity",
+       "confidentiality",
+       "assignment_restriction",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "product_supply"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description",
+       "exclusivity_grant",
+       "territory",
+       "non_compete",
+       "ip_license_grant",
+       "delivery_point_and_title_transfer"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "auto_renewal",
+       "renewal_notice_period",
+       "termination_for_convenience",
+       "termination_for_cause",
+       "cure_period_days",
+       "termination_payment_or_buyout",
+       "effects_of_termination"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "price_or_fee_amount",
+       "payment_terms_days",
+       "invoicing_frequency",
+       "profit_share_rebate_or_incentive"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_given",
+       "liability_cap",
+       "indemnity",
+       "ip_ownership",
+       "audit_right",
+       "change_of_control",
+       "assignment_restriction",
+       "confidentiality",
+       "insurance_required",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "distribution"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description",
+       "work_order_or_sow_mechanism",
+       "specifications_or_quality_standard",
+       "subcontracting_right"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "auto_renewal",
+       "renewal_notice_period",
+       "termination_for_convenience",
+       "termination_for_cause",
+       "cure_period_days",
+       "force_majeure",
+       "suspension_right",
+       "effects_of_termination"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "price_or_fee_amount",
+       "payment_terms_days",
+       "invoicing_frequency",
+       "late_payment_interest",
+       "prepayment_or_advance",
+       "tax_allocation"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_given",
+       "warranty_period",
+       "liability_cap",
+       "indemnity",
+       "ip_ownership",
+       "audit_right",
+       "non_disparagement",
+       "confidentiality",
+       "insurance_required",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description",
+       "committed_quantity_or_capacity",
+       "specifications_or_quality_standard",
+       "delivery_point_and_title_transfer",
+       "subcontracting_right"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "auto_renewal",
+       "termination_for_convenience",
+       "termination_for_cause",
+       "cure_period_days",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "price_or_fee_amount",
+       "payment_terms_days",
+       "invoicing_frequency",
+       "prepayment_or_advance",
+       "minimum_purchase_or_take_or_pay"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_given",
+       "warranty_period",
+       "liability_cap",
+       "indemnity",
+       "security_interest",
+       "assignment_restriction",
+       "confidentiality",
+       "insurance_required",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "contract_manufacturing_or_assembly"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description",
+       "specifications_or_quality_standard",
+       "work_order_or_sow_mechanism",
+       "subcontracting_right"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "termination_for_convenience",
+       "termination_for_cause",
+       "cure_period_days",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "price_or_fee_amount",
+       "price_adjustment_mechanism",
+       "payment_terms_days",
+       "invoicing_frequency",
+       "currency",
+       "tax_allocation"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_given",
+       "warranty_period",
+       "indemnity",
+       "insurance_required",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "construction_or_installation"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description",
+       "specifications_or_quality_standard",
+       "work_order_or_sow_mechanism",
+       "subcontracting_right",
+       "non_compete",
+       "ip_license_grant"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "auto_renewal",
+       "renewal_notice_period",
+       "termination_for_convenience",
+       "termination_for_cause",
+       "cure_period_days",
+       "force_majeure",
+       "effects_of_termination"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "price_or_fee_amount",
+       "payment_terms_days",
+       "invoicing_frequency",
+       "profit_share_rebate_or_incentive",
+       "tax_allocation"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_given",
+       "liability_cap",
+       "indemnity",
+       "ip_ownership",
+       "patent_allocation",
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "technology_development_and_licensing"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description",
+       "committed_quantity_or_capacity",
+       "forecast_process",
+       "delivery_point_and_title_transfer"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "termination_for_cause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "price_or_fee_amount",
+       "payment_terms_days",
+       "invoicing_frequency",
+       "shortfall_penalty_or_true_up",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "indemnity",
+       "insurance_required",
+       "liability_cap",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "logistics_or_transportation"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description",
+       "committed_quantity_or_capacity",
+       "specifications_or_quality_standard",
+       "delivery_point_and_title_transfer"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "termination_for_cause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "price_or_fee_amount",
+       "payment_terms_days",
+       "prepayment_or_advance",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_given",
+       "warranty_period",
+       "liability_cap",
+       "assignment_restriction",
+       "governing_law"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "equipment_purchase"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "party_identity",
+       "subject_matter_description"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "effective_date",
+       "term_duration",
+       "effects_of_termination"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "price_or_fee_amount",
+       "price_adjustment_mechanism",
+       "minimum_purchase_or_take_or_pay",
+       "shortfall_penalty_or_true_up"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "amendment_or_novation"
+   }
+  ],
+  "transaction_types": [
+   {
+    "definition": "One party sells and delivers physical goods (product, commodity or equipment) to another, with quantity, quality, delivery and price terms. Includes offtake and crude/helium supply.",
+    "example_contract_ids": [
+     "C201",
+     "C209",
+     "C214"
+    ],
+    "name": "product_supply"
+   },
+   {
+    "definition": "A supplier appoints a distributor to sell or distribute its products, usually in a defined territory or channel and often exclusively.",
+    "example_contract_ids": [
+     "C202",
+     "C206"
+    ],
+    "name": "distribution"
+   },
+   {
+    "definition": "One party performs an ongoing service (installation management, information agent, development support) for a fee under a master agreement and work orders.",
+    "example_contract_ids": [
+     "C204",
+     "C210",
+     "C219"
+    ],
+    "name": "services"
+   },
+   {
+    "definition": "A contractor assembles or manufactures products for a client at its facility, using the client's materials, under an order-based arrangement.",
+    "example_contract_ids": [
+     "C217"
+    ],
+    "name": "contract_manufacturing_or_assembly"
+   },
+   {
+    "definition": "A contractor performs construction, installation or mining work at a site for an owner, priced by lump sum, cost plus, or change order.",
+    "example_contract_ids": [
+     "C207",
+     "C208",
+     "C213"
+    ],
+    "name": "construction_or_installation"
+   },
+   {
+    "definition": "Parties collaborate on technology development and allocate ownership, licenses and patent rights in the resulting IP.",
+    "example_contract_ids": [
+     "C219",
+     "C220"
+    ],
+    "name": "technology_development_and_licensing"
+   },
+   {
+    "definition": "A carrier transports goods for a shipper under volumes, routes and rates.",
+    "example_contract_ids": [
+     "C216"
+    ],
+    "name": "logistics_or_transportation"
+   },
+   {
+    "definition": "A buyer purchases equipment from a supplier under a purchase order, with delivery schedule and payment milestones.",
+    "example_contract_ids": [
+     "C218",
+     "C203"
+    ],
+    "name": "equipment_purchase"
+   },
+   {
+    "definition": "A document that amends, restates or novates an existing agreement, changing terms or transferring a party's rights and obligations.",
+    "example_contract_ids": [
+     "C203",
+     "C205",
+     "C215"
+    ],
+    "name": "amendment_or_novation"
+   }
+  ]
+ }
+}

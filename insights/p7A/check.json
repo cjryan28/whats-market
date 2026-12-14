@@ -1,0 +1,11 @@
+{
+ "name": "p7A",
+ "findings": 9,
+ "findings_kept": 9,
+ "null_results": 5,
+ "new_terms": 6,
+ "ids": 83,
+ "ids_bad": 1,
+ "quotes": 23,
+ "quotes_ok": 23
+}

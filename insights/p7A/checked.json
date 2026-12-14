@@ -1,0 +1,519 @@
+{
+ "findings": [
+  {
+   "caveats": "Relationship grouping is imperfect; many amendments are redacted; the 11-relationship set is a hand-checked sample, not all 3,600 contracts.",
+   "claim": "Among 11 relationships with a visible later commercial document that I read closely, 7 showed relief or restructuring of a hard minimum, take-or-pay, or firm forecast; 4 showed only expansion or neutral updates.",
+   "counter_contract_ids": [
+    "C001",
+    "C002",
+    "C024",
+    "C025",
+    "C152",
+    "C153",
+    "C320",
+    "C321"
+   ],
+   "counter_count": 8,
+   "explanation": "Hard floors create a payment obligation even when demand or production falls; the later documents in these 7 relationships convert part of that obligation into a waiver, credit, shorter binding window, or settlement. The 4 counterexamples mostly add products, territory, or term.",
+   "fields": [
+    "minimum_commitment_amount",
+    "shortfall_consequence",
+    "forecast_binding_type",
+    "binding_forecast_period",
+    "termination_payment_basis"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Before signing a hard minimum or take-or-pay, negotiate the relief mechanics in advance: carry-forward, credit against future purchases, and a shorter binding window.",
+   "quotes": [
+    {
+     "contract_id": "C162",
+     "quote": "ALOM agrees to continue to waive the Monthly Minimum Payment of $25,000 per month, through the month of June, 2024.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C174",
+     "quote": "being the total of the existing payments made by the Purchaser pursuant to the Sales Contract for Target Products which have not been delivered",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C309",
+     "quote": "As of the Effective Date, the 2024 MSA is terminated, together with all other claims, performances, and obligations arising out of the 2024 MSA.",
+     "check": "verified"
+    }
+   ],
+   "segment": "relationships with a visible base-plus-later document in this sample",
+   "supporting_contract_ids": [
+    "C161",
+    "C162",
+    "C173",
+    "C174",
+    "C185",
+    "C186",
+    "C079",
+    "C080",
+    "C306",
+    "C307",
+    "C308",
+    "C309",
+    "C051",
+    "C052",
+    "C139",
+    "C140"
+   ],
+   "supporting_count": 16,
+   "test": "For each relationship with a later amendment, compare base vs amendment on presence of minimum_commitment_amount, binding forecast period, and shortfall_consequence; classify later document as relief/credit/waiver vs expansion/neutral.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 16
+   }
+  },
+  {
+   "caveats": "The relief set is small and redacted; some consideration may be in omitted schedules.",
+   "claim": "In 6 of the 7 relief cases, the relieved party gave something non-cash back: a term extension, a release, a security interest, warrants, or new purchase agreements.",
+   "counter_contract_ids": [
+    "C080"
+   ],
+   "counter_count": 1,
+   "explanation": "Relief is not usually unilateral. Suppliers use the moment of strain to extend the relationship, obtain security, or lock future volumes; buyers sometimes accept those terms to get the waiver.",
+   "fields": [
+    "termination_payment_basis",
+    "performance_security",
+    "equity_consideration",
+    "initial_term_length",
+    "minimum_commitment_amount"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "When you ask for relief, expect the other side to price it in term length, security, or future volume; decide which of those you can give before the negotiation.",
+   "quotes": [
+    {
+     "contract_id": "C162",
+     "quote": "is extended by this Amendment through December 31, 2024",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C174",
+     "quote": "The Purchaser shall be entitled to an aggregate reduction in the total purchase price of the New Equipment to be purchased under the 2023 Agreements",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C309",
+     "quote": "SunPower shall take all the necessary actions to issue to Maxeon in a private placement warrants exercisable for 1,700,000 shares of SunPower\u2019s common stock",
+     "check": "verified"
+    }
+   ],
+   "segment": "strained relationships in this sample",
+   "supporting_contract_ids": [
+    "C162",
+    "C174",
+    "C309",
+    "C196",
+    "C052",
+    "C140"
+   ],
+   "supporting_count": 6,
+   "test": "For relationships with a relief amendment, check whether the later document also contains term extension, security interest, equity issuance, or new purchase agreement.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Redactions hide many fee figures; direction is inferred from visible changes.",
+   "claim": "Price or fee relief was less common than payment-term or minimum-fee relief: 4 relationships showed discounts, credits, or waivers, while 3 showed renegotiation in the opposite direction (higher fees, higher reservation charges, or a longer purchase commitment).",
+   "counter_contract_ids": [
+    "C196",
+    "C315",
+    "C321"
+   ],
+   "counter_count": 3,
+   "explanation": "Suppliers protect margin by adjusting fees or extending commitments; buyers more often obtain temporary waivers or credits than permanent unit-price cuts.",
+   "fields": [
+    "unit_price_or_rate",
+    "rebate_discount_or_credit",
+    "minimum_commitment_amount",
+    "price_adjustment_mechanism"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "Do not assume strain produces a price cut; negotiate the form of relief (credit, temporary waiver, shorter term) rather than only unit price.",
+   "quotes": [
+    {
+     "contract_id": "C186",
+     "quote": "However, for the quarter effective April 1, 2021 to June 30, 2021, Company shall provide an overall *** of ***, thereby *** the Minimum Fees payable for this quarter to ***",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C196",
+     "quote": "Buyer shall pay 5% of the order price to Supplier",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C321",
+     "quote": "Section 1 of the Agreement is hereby amended by replacing the words \u201cthree (3) years\u201d with the words \u201cten (10) years,\u201d",
+     "check": "verified"
+    }
+   ],
+   "segment": "renegotiated commercial relationships",
+   "supporting_contract_ids": [
+    "C080",
+    "C186",
+    "C174",
+    "C162"
+   ],
+   "supporting_count": 4,
+   "test": "Count relationships with later price/fee changes by direction: decrease/waiver/credit vs increase/extended commitment.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 4
+   }
+  },
+  {
+   "caveats": "Only a few exclusivity amendments are visible; several are redacted.",
+   "claim": "In 3 of 5 relationships where exclusivity was addressed in a later document, the party carrying the purchase/distribution obligation obtained narrower exclusivity; in 2, the distributor\u2019s exclusivity was expanded instead.",
+   "counter_contract_ids": [
+    "C004",
+    "C027",
+    "C028"
+   ],
+   "counter_count": 3,
+   "explanation": "Exclusivity is two-sided: it protects the supplier from competing channels but also traps the buyer if demand falls. Renegotiations tend to release the trapped buyer, unless the relationship is being expanded.",
+   "fields": [
+    "exclusivity",
+    "field_of_use",
+    "territory"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "If you are the buyer, seek a defined exclusivity sunset or performance-based conversion to non-exclusive; if you are the supplier, tie exclusivity to a minimum.",
+   "quotes": [
+    {
+     "contract_id": "C309",
+     "quote": "As of March 31, 2024, the exclusivity obligations of Sections 3(c) and 3(d) of the 2022 MSA shall terminate",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C080",
+     "quote": "Buyer may (i) continue to maintain alternate suppliers that can manufacture the Products in the event of any delays or disruptions",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C004",
+     "quote": "Swivel appoints the Distributor and the Distributor agrees to serve Swivel as its exclusive distributor of the Products within the Territory.",
+     "check": "verified"
+    }
+   ],
+   "segment": "distribution and supply relationships",
+   "supporting_contract_ids": [
+    "C309",
+    "C080",
+    "C140"
+   ],
+   "supporting_count": 3,
+   "test": "Compare exclusivity in base vs later document: exclusive vs non_exclusive, holder, and field/territory.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 3
+   }
+  },
+  {
+   "caveats": "Some extensions are filed as separate exhibits and may be missing.",
+   "claim": "Term extensions are weak evidence of strain: they appeared in 6 relationships, but 3 of those had no other visible relief.",
+   "counter_contract_ids": [
+    "C321"
+   ],
+   "counter_count": 2,
+   "explanation": "Extensions often support expansion or an orderly transition rather than distress; they should be read with the commercial changes in the same document.",
+   "fields": [
+    "initial_term_length",
+    "renewal_mechanism",
+    "renewal_term_length"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Do not treat a term extension alone as a distress signal; ask what else changed in the same amendment.",
+   "quotes": [
+    {
+     "contract_id": "C301",
+     "quote": "The term of the Distribution Agreement is extended by twelve (12) months.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C162",
+     "quote": "is extended by this Amendment through December 31, 2024",
+     "check": "verified"
+    }
+   ],
+   "segment": "relationships with later documents",
+   "supporting_contract_ids": [
+    "C162",
+    "C178",
+    "C181",
+    "C230",
+    "C301",
+    "C313"
+   ],
+   "supporting_count": 6,
+   "test": "Count relationships with term extension in later document and classify whether another relief term (waiver, credit, exclusivity change) is present.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Dates are often redacted, so classification relies on the clause\u2019s subject.",
+   "claim": "Financing, regulatory, and research milestones are frequent extension points: 4 of 6 visible deadline extensions involved a financing condition, a research term, or an SOW deadline rather than a product delivery date.",
+   "counter_contract_ids": [
+    "C178",
+    "C301"
+   ],
+   "counter_count": 2,
+   "explanation": "These deadlines sit upstream of supply; extending them can signal that the commercial relationship is still waiting on capital or approvals, not that product demand has fallen.",
+   "fields": [
+    "conditions_precedent",
+    "initial_term_length",
+    "term_end_trigger",
+    "regulatory_responsibility"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Ask why a deadline is moving: a financing or regulatory extension has a different risk profile from a delivery extension.",
+   "quotes": [
+    {
+     "contract_id": "C063",
+     "quote": "The parties wish to extend the Agreement through [***].",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C181",
+     "quote": "This SOW 1.2.1 is effective beginning on March 06th, 2023 (\u201cEffective Date\u201d) and will remain in effect until [***]",
+     "check": "verified"
+    }
+   ],
+   "segment": "relationships with visible deadline amendments",
+   "supporting_contract_ids": [
+    "C033",
+    "C062",
+    "C063",
+    "C181"
+   ],
+   "supporting_count": 4,
+   "test": "Classify deadline extensions by subject: financing condition, research term, SOW/regulatory, product delivery.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 4
+   }
+  },
+  {
+   "caveats": "Classification is based on visible text; some expansions may also contain relief.",
+   "claim": "Expansion, not strain, is the dominant reason for amendments in this sample: 7 relationships had later documents adding products, territories, product lines, or years.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Commercial relationships often grow by amendment; a later document is not evidence of distress unless it reduces a commitment or grants relief.",
+   "fields": [
+    "products_and_services_scope",
+    "territory",
+    "initial_term_length"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Screen amendments for direction of change before treating them as distress; most are growth or housekeeping.",
+   "quotes": [
+    {
+     "contract_id": "C025",
+     "quote": "Supplier now desires to authorize Medline (i) as a distributor of additional Products [______________________] in the United States, and (ii) as a distributor of the Products [__________________________] in Canada",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C321",
+     "quote": "Section 1 of the Agreement is hereby amended by replacing the words \u201cthree (3) years\u201d with the words \u201cten (10) years,\u201d",
+     "check": "verified"
+    }
+   ],
+   "segment": "all relationship amendments in this sample",
+   "supporting_contract_ids": [
+    "C024",
+    "C025",
+    "C026",
+    "C027",
+    "C028",
+    "C029",
+    "C152",
+    "C153",
+    "C179",
+    "C180",
+    "C181",
+    "C182",
+    "C183",
+    "C184",
+    "C320",
+    "C321"
+   ],
+   "supporting_count": 16,
+   "test": "For each later document, classify as expansion (new product/territory/term) vs relief (waiver/credit/shortened commitment) vs neutral.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 16
+   }
+  },
+  {
+   "caveats": "Single relationship; may reflect the parties\u2019 specific bargaining power, not a general trend.",
+   "claim": "Supplier-protective renegotiations exist: in 1 relationship the supplier cut the buyer\u2019s purchase limit from $3,000,000 to $2,000,000, removed the share-issuance incentive, raised its fee from 3% to 5%, and took a security interest in the buyer\u2019s products.",
+   "counter_contract_ids": [
+    "C162",
+    "C080"
+   ],
+   "counter_count": 2,
+   "explanation": "When the supplier has leverage, \u201cstrain\u201d can produce tighter buyer terms rather than relief. This is a counterexample to a simple buyer-gets-relief story.",
+   "fields": [
+    "contracted_quantity_or_capacity",
+    "performance_security",
+    "equity_consideration",
+    "unit_price_or_rate"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "If you are the buyer, expect that a renegotiation under strain may increase your cost and collateral before it reduces your obligation.",
+   "quotes": [
+    {
+     "contract_id": "C196",
+     "quote": "\u201cPurchase Limit\u201d means up to $2,000,000 of open purchase orders submitted by Buyer.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C195",
+     "quote": "\u201cPurchase Limit\u201d means up to $3,000,000 of open purchase orders submitted by Buyer.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C196",
+     "quote": "Buyer shall pay 5% of the order price to Supplier",
+     "check": "verified"
+    }
+   ],
+   "segment": "supplier-favorable amendments",
+   "supporting_contract_ids": [
+    "C195",
+    "C196"
+   ],
+   "supporting_count": 2,
+   "test": "Compare purchase limit, fee percentage, equity issuance, and security interest in base vs amended agreement.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 2
+   }
+  },
+  {
+   "caveats": "Few visible examples; redactions hide capacity and minimum figures.",
+   "claim": "Dedicated capacity and safety-stock commitments are usually coupled with minimum charges; relief amendments often target the minimum payment rather than the capacity reservation itself.",
+   "counter_contract_ids": [
+    "C196"
+   ],
+   "counter_count": 1,
+   "explanation": "The capacity remains reserved for the buyer, so the supplier resists releasing it; the negotiable item becomes the monthly minimum or the fee.",
+   "fields": [
+    "safety_stock",
+    "minimum_commitment_amount",
+    "contracted_quantity_or_capacity"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you need relief, ask for it on the minimum payment first; capacity release is harder to get.",
+   "quotes": [
+    {
+     "contract_id": "C162",
+     "quote": "ALOM agrees to continue to waive the Monthly Minimum Payment of $25,000 per month, through the month of June, 2024.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C309",
+     "quote": "Maxeon agrees to supply, and SunPower agrees to purchase, certain Products in accordance with the table below",
+     "check": "verified"
+    }
+   ],
+   "segment": "manufacturing and hosting agreements",
+   "supporting_contract_ids": [
+    "C161",
+    "C162",
+    "C306",
+    "C309"
+   ],
+   "supporting_count": 4,
+   "test": "For relationships with safety_stock or capacity reservation, check whether later amendment reduces minimum_commitment_amount vs contracted_quantity_or_capacity.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 4
+   }
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C312",
+    "C313"
+   ],
+   "definition": "Deferred purchase consideration that becomes payable when specified sales thresholds are met, and that can be settled early or rescheduled by amendment.",
+   "term": "Earnout Amount"
+  },
+  {
+   "contract_ids": [
+    "C174"
+   ],
+   "definition": "A credit equal to prepayments already made for undelivered products, which can be applied to future equipment purchases instead of being refunded.",
+   "term": "Credit Amount"
+  },
+  {
+   "contract_ids": [
+    "C309"
+   ],
+   "definition": "A payment bond or other security posted for the buyer\u2019s payment obligations, drawable if payment is not made and not cured.",
+   "term": "Payment Security"
+  },
+  {
+   "contract_ids": [
+    "C195",
+    "C196"
+   ],
+   "definition": "A cap on the amount of open purchase orders or credit exposure the supplier will carry for the buyer.",
+   "term": "Purchase Limit"
+  },
+  {
+   "contract_ids": [
+    "C310"
+   ],
+   "definition": "A fee paid for transferring a manufacturing process, documents, and related technical assistance from the supplier to the buyer or a third party.",
+   "term": "Technology Transfer Fee"
+  },
+  {
+   "contract_ids": [
+    "C306"
+   ],
+   "definition": "A prepayment made to cover excess inventory above an inventory allowance, credited against future obligations.",
+   "term": "Inventory Deposit"
+  }
+ ],
+ "notes": "This sample is limited to SEC-filed contracts. Many exhibits are heavily redacted, so amounts, parties, and shortfall calculations are often unknown. Relationship ids are a filing/party grouping and sometimes contain different counterparties, duplicate agreements, or multiple agreements in the same relationship. I treated near-duplicate filings as the same content. Counts are from a hand-checked subset, not automated extraction across all 3,600 contracts. Base agreements may be missing, so \u201copening terms\u201d can only be assessed from what is in this corpus. Filer-role labels are heuristic and may misclassify buyer/supplier. Nothing here is legal advice.",
+ "null_results": [
+  {
+   "looked_for": "High minimum purchase commitments alone predicting renegotiation",
+   "what_was_found": "Not observed. Several high-commitment supply agreements in the sample show no visible relief amendment, so a minimum is not by itself a strain signal."
+  },
+  {
+   "looked_for": "Exclusivity consistently leading to renegotiation",
+   "what_was_found": "Not observed. Some later documents expanded exclusivity, while others narrowed it; exclusivity alone is a weak predictor."
+  },
+  {
+   "looked_for": "Mid-term unit-price cuts as a common strain remedy",
+   "what_was_found": "Not observed. Visible price changes were more often increases, indexed adjustments, credits, or temporary waivers than permanent unit-price cuts."
+  },
+  {
+   "looked_for": "Force majeure being invoked in a later amendment",
+   "what_was_found": "Not observed in the visible text. Force majeure clauses are common, but no amendment in this sample clearly attributes the relief to a force majeure event."
+  },
+  {
+   "looked_for": "Suppliers always granting relief",
+   "what_was_found": "Not observed. C196 is a clear counterexample where the supplier obtained tighter buyer terms and security."
+  }
+ ]
+}

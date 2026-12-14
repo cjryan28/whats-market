@@ -1,0 +1,1366 @@
+{
+ "generated": "2026-12-14",
+ "items": [
+  {
+   "id": "p1-0-0",
+   "pass": 1,
+   "topic": "trade-offs",
+   "claim": "Exclusive deals often come without a minimum purchase commitment; ask for the floor separately.",
+   "tier": "Measured",
+   "measured": {
+    "n": 483,
+    "value": "32%",
+    "text": "32% of 483 exclusive agreements also carry a minimum purchase, spend or sales commitment (vs 22% of 301 non-exclusive ones)."
+   },
+   "segment": "agreements with an exclusivity clause",
+   "replicated": "contradicted",
+   "fields": [
+    "exclusivity",
+    "minimum_commitment_amount",
+    "volume_commitment_type",
+    "minimum_order_quantity",
+    "shortfall_consequence"
+   ],
+   "takeaway": "If you ask for exclusivity, do not assume a volume floor comes with it; negotiate the minimum, forecast binding, and shortfall remedy separately.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1730463/000173046325000019/exhibit1021-cardinalheal.htm",
+     "company": "Autolus Therapeutics plc",
+     "quote": "During the Term of this Agreement, Client hereby appoints Cardinal Health to act as Client’s sole and exclusive distributor of Products within the Territory."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1898795/000119312522255710/d378827dex1014.htm",
+     "company": "LiveWire Group, Inc.",
+     "quote": "LiveWire hereby appoints KYMCO as LiveWire’s exclusive manufacturer for the Covered Products"
+    }
+   ]
+  },
+  {
+   "id": "p1-3-2",
+   "pass": 1,
+   "topic": "trade-offs",
+   "claim": "Liability caps are usually set as a multiple of fees paid or contract value, not a fixed dollar figure.",
+   "tier": "Measured",
+   "measured": {
+    "n": 570,
+    "value": "82%",
+    "text": "82% of 570 liability caps with a stated basis are tied to fees paid or contract value; 18% are a fixed dollar figure."
+   },
+   "segment": "contracts with a stated liability-cap basis",
+   "replicated": "both samples",
+   "fields": [
+    "liability_cap",
+    "liability_cap_basis",
+    "total_contract_value",
+    "consequential_damages_exclusion"
+   ],
+   "takeaway": "If you ask for a higher cap, expect the other side to propose a multiple of fees or contract value, not a fixed dollar number; negotiate the multiple and the look-back period.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/2096120/000149315226002095/ex10-13.htm",
+     "company": "Boost Run Holdings, LLC",
+     "quote": "EXCEED THE AMOUNTS ACTUALLY PAID BY CUSTOMER UNDER THIS AGREEMENT DURING THE TWELVE (12) MONTHS PRIOR TO THE DATE ON WHICH THE FIRST CLAIM OR CAUSE OF ACTION GIVING RISE TO LIABILITY UNDER THIS AGREEMENT AROSE."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1496690/000149315224026882/ex10-6.htm",
+     "company": "BlueOne Card, Inc.",
+     "quote": "IN NO EVENT WILL THE TOTAL COMBINED LIABILITY (WHETHER IN CONTRACT, TORT OR OTHERWISE) OF EXPANSEFT EXCEED $100,000."
+    }
+   ]
+  },
+  {
+   "id": "p2-1-7",
+   "pass": 2,
+   "topic": "drafting bias",
+   "claim": "Indemnities usually sit outside the liability cap.",
+   "tier": "Measured",
+   "measured": {
+    "n": 449,
+    "value": "59%",
+    "text": "In 59% of 449 contracts with both an indemnity and a liability cap whose carve-outs were extracted, indemnity obligations are carved out of the cap."
+   },
+   "segment": "contracts with an indemnity and a liability cap",
+   "replicated": "contradicted",
+   "fields": [
+    "indemnification",
+    "consequential_damages_exclusion",
+    "liability_limitation_carve_outs",
+    "liability_cap"
+   ],
+   "takeaway": "Do not treat a mutual lost-profits waiver as neutral: check whether lost downstream sales are carved back in for you, or whether your only remedy is the fee-based cap plus a refund.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1959348/000119312523249064/d697691dex102.htm",
+     "company": "WK Kellogg Co",
+     "quote": "any lost sales by Buyer (to the extent documented by credits issued to retailers, wholesalers, distributors, etc. or firm orders that had to be cancelled or cut) resulting from any breach of this Agreement by Manufacturer will be deemed direct damages"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/2090646/000149315226025672/ex10-1.htm",
+     "company": "Boost Run Inc.",
+     "quote": "IN NO EVENT SHALL EITHER PARTY HAVE ANY LIABILITY TO THE OTHER PARTY OR TO ANY THIRD PARTY FOR ANY LOST PROFITS, LOST REVENUE, LOSS OF USE, COSTS OF PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES, OR INDIRECT, SPECIAL, EXEMPLARY, INCIDENTAL, PUNITIVE, OR CONSEQUENTIAL DAMAGES"
+    }
+   ]
+  },
+  {
+   "id": "p2-2-2",
+   "pass": 2,
+   "topic": "drafting bias",
+   "claim": "Product warranties run from supplier to buyer, and the remedy is usually limited to repair, replacement, credit or refund.",
+   "tier": "Measured",
+   "measured": {
+    "n": 413,
+    "value": "90%",
+    "text": "Where the contract says whether the warranty remedy is exclusive, 90% of 413 make the stated remedy (repair, replace, credit or refund) the only one."
+   },
+   "segment": "contracts with an express warranty remedy",
+   "replicated": "both samples",
+   "fields": [
+    "warranty_scope",
+    "warranty_remedy",
+    "warranty_remedy_exclusive",
+    "implied_warranties_disclaimed"
+   ],
+   "takeaway": "If the product matters to you beyond its purchase price, you need a negotiated performance guarantee or liquidated damages outside the warranty, because the warranty will be refund-only.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1437402/000162828024036749/exhibit101-xardelyxcatalen.htm",
+     "company": "ARDELYX, INC.",
+     "quote": "THE OBLIGATIONS OF CATALENT SET FORTH IN THIS ARTICLE 5 (TESTING AND RELEASE), AND, AS MAY BE APPLICABLE, SECTION 3.1E (MATERIALS), SECTION 4.1B (SUSPENSION), SECTION 6.3 (SUPPLY FAILURE) AND SECTION 9.8 (RECALL) SHALL BE CLIENT'S SOLE AND EXCLUSIVE REMEDIES UNDER THIS AGREEMENT FOR DEFECTIVE PRODUCT"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/805928/000080592824000028/exhibit1051hanerveprotec.htm",
+     "company": "Axogen, Inc.",
+     "quote": "THE FOREGOING WARRANTIES ARE EXCLUSIVE AND IN LIEU OF AND SHALL SUPERSEDE ALL OTHER WARRANTIES OF ANY KIND, WHETHER WRITTEN, ORAL."
+    }
+   ]
+  },
+  {
+   "id": "p2-4-1",
+   "pass": 2,
+   "topic": "drafting bias",
+   "claim": "About four in five audit clauses give the right to one side only, usually the buyer.",
+   "tier": "Measured",
+   "measured": {
+    "n": 1054,
+    "value": "85%",
+    "text": "85% of 1054 audit clauses give the right to one side only (buyer 70%, supplier 15%); 15% are reciprocal."
+   },
+   "segment": "contracts with an audit right",
+   "replicated": "both samples",
+   "fields": [
+    "audit_right",
+    "audit_notice_days"
+   ],
+   "takeaway": "If you are the supplier, expect to be audited and budget for it (access logs, retention); if you are the buyer, ask for for-cause audits and a pass-through of any audit cost to the supplier when discrepancies exceed a threshold.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1506492/000114036123030566/brhc20054628_ex10-1.htm",
+     "company": "Nuwellis, Inc.",
+     "quote": "Once per calendar year during the Term DaVita shall have the right to conduct an audit of Nuwellis’s books, documents, and records"
+    }
+   ]
+  },
+  {
+   "id": "p2-5-6",
+   "pass": 2,
+   "topic": "drafting bias",
+   "claim": "Assignment and change-of-control protections tend to favour one side.",
+   "tier": "Not borne out",
+   "measured": {
+    "n": 1632,
+    "value": "26%",
+    "text": "Only 26% of 1632 assignment restrictions bind one side; 74% apply to both parties."
+   },
+   "segment": "contracts with an assignment restriction",
+   "replicated": "both samples",
+   "fields": [
+    "assignment_restriction",
+    "change_of_control",
+    "termination_for_convenience"
+   ],
+   "takeaway": "Read the assignment clause before you sign a long-term deal: if you are the supplier and only the buyer can assign, a change of ownership on your side (even a financing) needs consent while theirs does not.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1823652/000155485523000477/ex102_2.htm",
+     "company": "Eve Holding, Inc.",
+     "quote": "Supplier must not assign any of its rights hereunder, including, without limitation, rights to credits due or to become due hereunder, or delegate any of its duties hereunder without the prior written consent of Buyer"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/2096120/000149315226002095/ex10-13.htm",
+     "company": "Boost Run Holdings, LLC",
+     "quote": "Boost Run may also assign this Agreement, along with its rights and obligations, to an Affiliate or in connection with a merger, acquisition, corporate reorganization, or sale of assets or shares, without the Customer’s consent."
+    }
+   ]
+  },
+  {
+   "id": "p2-6-0",
+   "pass": 2,
+   "topic": "drafting bias",
+   "claim": "When only one side can terminate for convenience, it is usually the buyer.",
+   "tier": "Measured",
+   "measured": {
+    "n": 580,
+    "value": "90%",
+    "text": "Of 580 one-sided convenience-termination rights, 90% belong to the buyer (523 buyer vs 57 supplier)."
+   },
+   "segment": "contracts with a one-sided convenience-termination right",
+   "replicated": "both samples",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days",
+    "termination_fee",
+    "termination_payment_basis"
+   ],
+   "takeaway": "Ask for a reciprocal convenience right or a wind-down period and a defined termination payment; do not assume that the 'market' is a mutual right, because in this sample it usually is not.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1157601/000162828025007980/exhibit1036-evonikresmetir.htm",
+     "company": "MADRIGAL PHARMACEUTICALS, INC.",
+     "quote": "Neither Party shall have the right to terminate this Agreement for convenience."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1700844/000149315223044699/ex10-1.htm",
+     "company": "EvoAir Holdings Inc.",
+     "quote": "The Manufacturer shall be entitled to terminate this agreement: (a) where THSB is in breach of any of its obligation contained in this Agreement"
+    }
+   ]
+  },
+  {
+   "id": "p2-9-5",
+   "pass": 2,
+   "topic": "drafting bias",
+   "claim": "About 70% of price-adjustment clauses let the supplier raise prices without giving the buyer a matching right to a reduction.",
+   "tier": "Observed",
+   "measured": null,
+   "segment": "supply contracts with a price-adjustment clause",
+   "replicated": "both samples",
+   "fields": [
+    "price_adjustment_mechanism",
+    "price_increase_cap",
+    "price_change_notice_period",
+    "cost_reduction_commitment",
+    "price_hold_period"
+   ],
+   "takeaway": "If you are buying on a multi-year term, insist on an automatic downward mechanism (index-linked both ways or a fixed annual price-down) because the default is a one-way ratchet with a notice right.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1700844/000149315223044699/ex10-1.htm",
+     "company": "EvoAir Holdings Inc.",
+     "quote": "The price for the Products as stated in Schedule 3 and Schedule 4 may be varied by the Manufacturer in its absolute discretion at any time and from time to time"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1648087/000149315223028583/ex10-16.htm",
+     "company": "AMERICAN REBEL HOLDINGS INC",
+     "quote": "ABC may reasonably alter the payment terms or increase the fees payable by the Brand Owner under this Agreement by giving Brand Owner no less than ninety (90) days’ notice of such alteration or increase."
+    }
+   ]
+  },
+  {
+   "id": "p2-11-3",
+   "pass": 2,
+   "topic": "drafting bias",
+   "claim": "In development and manufacturing deals the supplier keeps its process IP while the buyer gets rights in product-specific IP.",
+   "tier": "Measured",
+   "measured": {
+    "n": 481,
+    "value": "73%",
+    "text": "In 73% of 481 manufacturing, supply and development agreements that allocate new IP, the buyer gets some or all of it (split by category, buyer-owned or joint); 14% give it all to the supplier."
+   },
+   "segment": "manufacturing, supply and development agreements that allocate new IP",
+   "replicated": "contradicted",
+   "fields": [
+    "ip_ownership",
+    "ip_license_grant",
+    "sublicensing_permitted"
+   ],
+   "takeaway": "On a development deal, ask for an assignment of foreground IP plus a background licence; on a platform deal, expect only a use licence and negotiate sublicensing and source-code escrow separately.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1411690/000141169026000007/bngo-ex10_17.htm",
+     "company": "Bionano Genomics, Inc.",
+     "quote": "Product Design IP Customer owns all Product Design IP"
+    }
+   ]
+  },
+  {
+   "id": "p3-0-1",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "Most first agreements start on signature or a set date; formal conditions precedent are rare.",
+   "tier": "Measured",
+   "measured": {
+    "n": 1811,
+    "value": "15%",
+    "text": "15% of 1811 first agreements state a condition precedent (approval, financing, related agreement or other) before obligations start."
+   },
+   "segment": "first agreements",
+   "replicated": "both samples",
+   "fields": [
+    "conditions_precedent",
+    "effective_date"
+   ],
+   "takeaway": "Do not assume a formal gate exists: if you need the start of supply tied to the supplier's readiness, you must ask for a conditions-precedent clause with a long-stop date.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/2019793/000114036124034989/ny20027344x3_ex10-32.htm",
+     "company": "Focus Impact BH3 NewCo, Inc.",
+     "quote": "The obligations of Phillips 66 contemplated by this Agreement that arise after the Commencement Date shall be subject to satisfaction or waiver by Phillips 66 of the following conditions precedent on and as of the Commencement Date"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/2059977/000121390025041570/ea022061814ex10-10_uintainf.htm",
+     "company": "Tar Sands Holdings II, LLC",
+     "quote": "If the Conditions Precedent are not satisfied and/or waived, each as determined by STUSCO in writing, in STUSCO’s sole discretion, acting reasonably, on or before the In-Service Deadline"
+    }
+   ]
+  },
+  {
+   "id": "p3-2-0",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "Most pharma manufacturing agreements include a technology-transfer or qualification phase before commercial supply.",
+   "tier": "Not borne out",
+   "measured": {
+    "n": 195,
+    "value": "4%",
+    "text": "Only 4% of 195 pharma/biotech supply and manufacturing first agreements have an extracted qualification, pilot or ramp-up phase (the extraction may miss phases described only in work orders)."
+   },
+   "segment": "pharma/biotech supply and manufacturing first agreements",
+   "replicated": "both samples",
+   "fields": [
+    "qualification_or_pilot_phase",
+    "acceptance_testing",
+    "conditions_precedent",
+    "ramp_up_period",
+    "contracted_quantity_or_capacity"
+   ],
+   "takeaway": "Budget for a paid qualification phase and make its completion an express condition of the first commercial order.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1232524/000123252425000027/jazzq12025ex102.htm",
+     "company": "Jazz Pharmaceuticals plc",
+     "quote": "SIEGFRIED hereby agrees to conduct the technology transfer of the Active Material to the Manufacturing Site in accordance with the plan agreed upon in writing by the Parties"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1844862/000110465924004160/tm243261d1_ex10-2.htm",
+     "company": "Solid Power, Inc.",
+     "quote": "During the First Round Validation, SK On shall place, and Solid Power will accept, binding Purchase Orders for the amount of Material necessary to complete the First Round Validation."
+    }
+   ]
+  },
+  {
+   "id": "p3-3-2",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "Deliveries usually come with a 10-60 day inspection window, and silence counts as acceptance.",
+   "tier": "Measured",
+   "measured": {
+    "n": 412,
+    "value": "96%",
+    "text": "96% of 412 contracts that address it treat silence as acceptance; stated inspection windows have a median of 21 days and 74% of 367 fall in 10-60 days."
+   },
+   "segment": "contracts addressing acceptance of deliveries",
+   "replicated": "both samples",
+   "fields": [
+    "acceptance_testing",
+    "inspection_rejection_period",
+    "deemed_acceptance"
+   ],
+   "takeaway": "Negotiate the inspection period to match how long real testing takes; a 30-day window with deemed acceptance is standard, so ask for extension when lab turnaround is longer.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/914156/000117184324001413/exh_101.htm",
+     "company": "UFP TECHNOLOGIES INC",
+     "quote": "Intuitive will have the right to reject or return to Seller, for replacement, any Product that fails Intuitive’s acceptance testing."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/805928/000080592824000028/exhibit1051hanerveprotec.htm",
+     "company": "Axogen, Inc.",
+     "quote": "Within thirty (30) calendar days from delivery of a shipment of the Devices or Demo Devices to Axogen, Axogen shall inspect to determine whether Device(s) or Demo Devices in such shipment conform to the Specifications"
+    }
+   ]
+  },
+  {
+   "id": "p3-5-10",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "Warranty remedies are usually limited to repair or replacement.",
+   "tier": "Measured",
+   "measured": {
+    "n": 375,
+    "value": "59%",
+    "text": "In supply and manufacturing agreements, 59% of 375 stated warranty remedies are repair or replace at the supplier's option; 34% let the buyer choose."
+   },
+   "segment": "supply and manufacturing agreements with a stated warranty remedy",
+   "replicated": "both samples",
+   "fields": [
+    "warranty_remedy",
+    "warranty_remedy_exclusive",
+    "liability_cap",
+    "liability_cap_basis",
+    "warranty_period"
+   ],
+   "takeaway": "Focus negotiation on the carve-outs and on a cap that reflects the risk you actually carry (for example the value of your materials), not just fees.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1867096/000186709623000069/a103redactedproductsuppl.htm",
+     "company": "Xeris Biopharma Holdings, Inc.",
+     "quote": "the foregoing remedy is Customer’s exclusive remedy with respect to SHL’s failure to deliver Devices or Products that meet the specifications and quality requirements set forth in this Agreement."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1820566/000182056625000031/ispo-20241231x10kxexx1015.htm",
+     "company": "Inspirato Inc",
+     "quote": "not to exceed Two Million Dollars U.S. ($2,000,000)"
+    }
+   ]
+  },
+  {
+   "id": "p3-7-3",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "With rolling forecasts, only a short near-term window is binding; the rest is an estimate.",
+   "tier": "Measured",
+   "measured": {
+    "n": 501,
+    "value": "1% fully binding",
+    "text": "Only 1% of 501 forecast clauses make the whole forecast binding; where a firm window is stated (n=108) its median is 91 days."
+   },
+   "segment": "contracts with a forecast clause",
+   "replicated": "both samples",
+   "fields": [
+    "forecast_binding_type",
+    "binding_forecast_period",
+    "forecast_horizon",
+    "volume_commitment_type"
+   ],
+   "takeaway": "Check how far the binding window extends before you sign: it is usually the only quantity you are truly committed to.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/793952/000119312522255719/d376562dex105.htm",
+     "company": "HARLEY-DAVIDSON, INC.",
+     "quote": "The quantity of Products forecasted for the first ninety (90) days of each Forecast shall be firm and binding"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1145197/000114519722000012/podd-ex1043_20211231x10k.htm",
+     "company": "INSULET CORP",
+     "quote": "Insulet shall provide Supplier with (i) an initial ninety (90) day firm Purchase Order and (ii) a forecast for Product requirements (in monthly buckets) for an additional nine (9) months (“Forecast”)."
+    }
+   ]
+  },
+  {
+   "id": "p3-8-15",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "Where minimum volume commitments exist, they bind the buyer (annual minimums or take-or-pay).",
+   "tier": "Measured",
+   "measured": {
+    "n": 686,
+    "value": "97%",
+    "text": "97% of 686 volume commitments are buyer-side purchase commitments (minimum quantity 39%, take-or-pay 8%); 3% commit the supplier's full output."
+   },
+   "segment": "contracts with a volume commitment",
+   "replicated": "both samples",
+   "fields": [
+    "volume_commitment_type",
+    "minimum_commitment_amount",
+    "shortfall_consequence",
+    "contracted_quantity_or_capacity"
+   ],
+   "takeaway": "If you are the buyer, resist a minimum until the product is validated; if you are the supplier-facing principal in a capital-backed deal, a take-or-pay floor is what the market expects.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1232524/000123252425000027/jazzq12025ex102.htm",
+     "company": "Jazz Pharmaceuticals plc",
+     "quote": "JAZZ PHARMACEUTICALS shall purchase at least sixty percent (60%) of its requirements of Active Material for the Territory from SIEGFRIED."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/890447/000158069522000023/ex10-1.htm",
+     "company": "Vertex Energy Inc ",
+     "quote": "Idemitsu has an obligation each calendar month to take and pay for the Committed Volume (the “Take or Pay Obligation”)."
+    }
+   ]
+  },
+  {
+   "id": "p3-10-7",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "Upfront deposits or prepayments appear in only a minority of first agreements.",
+   "tier": "Measured",
+   "measured": {
+    "n": 1811,
+    "value": "12%",
+    "text": "12% of 1811 first agreements require a prepayment or deposit."
+   },
+   "segment": "first agreements",
+   "replicated": "contradicted",
+   "fields": [
+    "prepayment_or_deposit",
+    "performance_security",
+    "upfront_or_reservation_fee",
+    "payment_terms_days"
+   ],
+   "takeaway": "Treat any prepayment as at risk: negotiate a refund or credit on termination, or condition it on a milestone.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1717115/000095017024120677/tem-ex10_11.htm",
+     "company": "Tempus AI, Inc.",
+     "quote": "Sponsor hereby authorizes Tempus Compass to proceed with tasks associated with the preparation and initiation of the Study, notwithstanding the fact that a formal agreement has not yet been executed by the parties."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1687542/000149315225024409/ex10-4.htm",
+     "company": "Freight Technologies, Inc.",
+     "quote": "The Pre-Paid Consideration shall be deemed fully earned by the Service Provider on the Effective Date and not subject to any refunds, notwithstanding the termination of this Agreement"
+    }
+   ]
+  },
+  {
+   "id": "p3-12-4",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "Termination for convenience is common in services deals but rare in supply deals, where it usually carries a fee.",
+   "tier": "Not borne out",
+   "measured": {
+    "n": 609,
+    "value": "39%",
+    "text": "Convenience termination appears in 39% of 609 supply/manufacturing first agreements vs 59% of 607 services ones; where supply deals allow it, 28% attach a fee or wind-down."
+   },
+   "segment": "first agreements, supply/manufacturing vs services",
+   "replicated": "both samples",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days",
+    "termination_fee",
+    "termination_payment_basis"
+   ],
+   "takeaway": "If you may need to exit, negotiate the convenience right and its price at signature - after the fact you will be dealing with the supplier's termination charges.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1396814/000139681424000030/exhibit1023-ics.htm",
+     "company": "Pacira BioSciences, Inc.",
+     "quote": "Company and ICS shall have the right to terminate this Agreement, in their sole discretion, with or without cause, upon twelve (12) months prior written notice to the other party"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1805651/000162828023007560/btg_marketwisexmsa.htm",
+     "company": "MARKETWISE, INC.",
+     "quote": "This Agreement may be terminated by written notice from either Party (a) immediately upon written notice for cause, (b) without cause on thirty (30) days’ written notice, or (c) at the conclusion of the final Project."
+    }
+   ]
+  },
+  {
+   "id": "p3-13-11",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "In pharma and biotech, quality matters are usually handed to a separate quality agreement.",
+   "tier": "Measured",
+   "measured": {
+    "n": 222,
+    "value": "74%",
+    "text": "74% of 222 pharma/biotech supply and manufacturing agreements refer quality matters to a separate quality agreement."
+   },
+   "segment": "pharma/biotech supply and manufacturing agreements",
+   "replicated": "both samples",
+   "fields": [
+    "quality_agreement_reference",
+    "acceptance_testing",
+    "regulatory_responsibility",
+    "data_protection",
+    "responsible_sourcing_esg"
+   ],
+   "takeaway": "Read the quality agreement before signing and make sure it is in place before the first GMP batch, not after.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1867096/000186709623000069/a103redactedproductsuppl.htm",
+     "company": "Xeris Biopharma Holdings, Inc.",
+     "quote": "In the event of inconsistencies between this Agreement and the Quality Agreement, this Agreement shall control except for matters related to quality, compliance, or regulatory affairs."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1157601/000162828025007980/exhibit1035-upmcommercials.htm",
+     "company": "MADRIGAL PHARMACEUTICALS, INC.",
+     "quote": "The Parties shall enter into a Quality Agreement with respect to the Manufacture of Drug Product within three (3) months of the Effective Date, but in any event prior to the Manufacture of Drug Product for commercial purposes."
+    }
+   ]
+  },
+  {
+   "id": "p4-4-7",
+   "pass": 4,
+   "topic": "supply risk",
+   "claim": "Late-delivery liquidated damages are common in supply deals, capped at a modest share of order value, and often the buyer's only remedy.",
+   "tier": "Measured",
+   "measured": {
+    "n": 313,
+    "value": "40%",
+    "text": "40% of 313 supply agreements that address late delivery use liquidated damages or credits, the most common remedy (cap levels and sole-remedy wording not measured)."
+   },
+   "segment": "supply agreements that address late delivery",
+   "replicated": "both samples",
+   "fields": [
+    "liquidated_damages",
+    "late_delivery_remedy",
+    "liability_cap"
+   ],
+   "takeaway": "Do not rely on LDs for supply continuity; negotiate priority allocation, safety stock or step-in alongside any LD.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1985273/000121390024104083/ea022304201ex10-3_toyo.htm",
+     "company": "TOYO Co., Ltd",
+     "quote": "Supplier shall pay to BUYER liquidated damages (“Delay Damages”) at the rate of one half percent (0.5%) of the value of the delayed delivery (computed basis Purchase Order price), per week (or part thereof) of delay"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1593001/000149315226028225/ex10-1.htm",
+     "company": "NightFood Holdings, Inc.",
+     "quote": "Purchaser shall be entitled to a penalty credit of 0.5% of the applicable Order value per week of delay, not to exceed 5% of such Order value."
+    }
+   ]
+  },
+  {
+   "id": "p4-13-8",
+   "pass": 4,
+   "topic": "supply risk",
+   "claim": "Force majeure suspends the supplier's performance but does not excuse the buyer from paying.",
+   "tier": "Measured",
+   "measured": {
+    "n": 1403,
+    "value": "1%",
+    "text": "Only 1% of 1403 force majeure clauses excuse payment; 42% say expressly that payment is still due and the rest are silent."
+   },
+   "segment": "contracts with a force majeure clause",
+   "replicated": "both samples",
+   "fields": [
+    "force_majeure",
+    "force_majeure_termination_threshold_days"
+   ],
+   "takeaway": "Negotiate a duty to use reasonable endeavours to restore supply and a right to source elsewhere during force majeure, plus a short termination threshold.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1257640/000110465926056246/kro-20260331xex10d1.htm",
+     "company": "KRONOS WORLDWIDE INC",
+     "quote": "but excluding market conditions of any nature"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1083301/000108330123000033/wulf-20230714xex10d1.htm",
+     "company": "TERAWULF INC.",
+     "quote": "use its best effort to remove any such causes and resume performance under this Agreement as soon as reasonably practicable and mitigate its effects."
+    }
+   ]
+  },
+  {
+   "id": "p4-6-0",
+   "pass": 4,
+   "topic": "supply risk",
+   "claim": "Rights to switch to a second source are triggered by a supply failure, not available at will.",
+   "tier": "Not borne out",
+   "measured": {
+    "n": 162,
+    "value": "41%",
+    "text": "Of 162 supply agreements that give a second-source right, 41% make it depend on a supplier failure; 54% let the buyer source elsewhere freely."
+   },
+   "segment": "supply agreements with a second-source right",
+   "replicated": "both samples",
+   "fields": [
+    "second_source_rights",
+    "step_in_or_manufacturing_license",
+    "termination_for_supply_or_quality_failure"
+   ],
+   "takeaway": "Negotiate short, objective trigger metrics and a deemed-failure mechanism; long cure periods can exhaust clinical or commercial supply first.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/805928/000080592824000028/exhibit1051hanerveprotec.htm",
+     "company": "Axogen, Inc.",
+     "quote": "CBI fails to fulfill confirmed purchase orders for the Devices four (4) times in any continuous twenty four (24) month period"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1823857/000121390022039180/fs42022ex10-32_viveonhealth.htm",
+     "company": "Viveon Health Acquisition Corp.",
+     "quote": "due to the occurrence of any of the following conditions: (a) a Healeon Change of Control; (b) an Insolvency Event of Healeon; or (c) a failure of Healeon to fulfill a Purchase Order"
+    }
+   ]
+  },
+  {
+   "id": "p4-1-9",
+   "pass": 4,
+   "topic": "supply risk",
+   "claim": "Buyer rights to make the product themselves after a supplier failure are rare.",
+   "tier": "Measured",
+   "measured": {
+    "n": 720,
+    "value": "15%",
+    "text": "15% of 720 supply and manufacturing agreements let the buyer take over manufacture, get a manufacturing licence or a technology transfer if the supplier fails."
+   },
+   "segment": "supply and manufacturing agreements",
+   "replicated": "both samples",
+   "fields": [
+    "second_source_rights",
+    "step_in_or_manufacturing_license",
+    "business_continuity_plan",
+    "transition_assistance"
+   ],
+   "takeaway": "If uninterrupted supply matters, negotiate an express second-source or step-in licence with defined trigger events; otherwise the ordinary warranty/replacement remedy is all you will have.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/805928/000080592824000028/exhibit1051hanerveprotec.htm",
+     "company": "Axogen, Inc.",
+     "quote": "CBI shall grant to Axogen a contingent right and license to manufacture the Devices for a limited period"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1823857/000121390022039180/fs42022ex10-32_viveonhealth.htm",
+     "company": "Viveon Health Acquisition Corp.",
+     "quote": "due to the occurrence of any of the following conditions: (a) a Healeon Change of Control; (b) an Insolvency Event of Healeon; or (c) a failure of Healeon to fulfill a Purchase Order"
+    }
+   ]
+  },
+  {
+   "id": "p4-3-5",
+   "pass": 4,
+   "topic": "supply risk",
+   "claim": "Reserved supplier capacity is usually given in exchange for a buyer volume commitment.",
+   "tier": "Not borne out",
+   "measured": {
+    "n": 279,
+    "value": "49%",
+    "text": "49% of 279 supply agreements with a stated quantity or capacity also have a buyer minimum or reservation fee, vs 18% of those without."
+   },
+   "segment": "supply agreements with stated quantity or capacity",
+   "replicated": "both samples",
+   "fields": [
+    "minimum_commitment_amount",
+    "volume_commitment_type",
+    "shortfall_consequence",
+    "contracted_quantity_or_capacity",
+    "upfront_or_reservation_fee"
+   ],
+   "takeaway": "When you commit volume, tie the commitment to an enforceable capacity or output guarantee and a right to source elsewhere without penalty if the supplier misses.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1178879/000117887923000013/amicuswuxisupplyagreementr.htm",
+     "company": "AMICUS THERAPEUTICS, INC.",
+     "quote": "WUXI BIOLOGICS shall reserve the MFG 6.2 Facility to exclusively manufacture API for AMICUS and not for the use of any other customer in exchange for an annual “Suite Reservation Fee”"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1438533/000143853322000008/ex1040-1231202110k.htm",
+     "company": "Travere Therapeutics  Inc ",
+     "quote": "If Travere (together with its Affiliates) does not purchase the Minimum Requirement during any Contract Year, then within [***] after the end of such Contract Year, Travere shall pay Catalent the difference between"
+    }
+   ]
+  },
+  {
+   "id": "p4-0-3",
+   "pass": 4,
+   "topic": "supply risk",
+   "claim": "Safety stock obligations appear in only a minority of supply and manufacturing agreements.",
+   "tier": "Measured",
+   "measured": {
+    "n": 720,
+    "value": "8%",
+    "text": "8% of 720 supply and manufacturing agreements include a safety stock obligation."
+   },
+   "segment": "supply and manufacturing agreements",
+   "replicated": "both samples",
+   "fields": [
+    "safety_stock",
+    "contracted_quantity_or_capacity",
+    "customer_supplied_materials"
+   ],
+   "takeaway": "Ask for an explicit safety-stock obligation with agreed weeks of cover and buyer-owned replenishment triggers; it is realistic in pharma/medtech but unusual in hardware supply.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/704440/000116169725000426/ex_10-1.htm",
+     "company": "KORU Medical Systems, Inc.",
+     "quote": "Command will purchase [***] months raw materials in excess of the forecasted volumes to support sub assembly safety stock production levels."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/2186/000165495423013892/bkti_ex101.htm",
+     "company": "BK Technologies Corp",
+     "quote": "Supplier shall hold sixty (60) days of raw material safety stock for raw materials with lead times greater than one hundred twenty (120) days as determined in accordance with the Forecasts"
+    }
+   ]
+  },
+  {
+   "id": "p5-1-1",
+   "pass": 5,
+   "topic": "exit costs",
+   "claim": "Convenience termination rights are more often the buyer's alone than mutual.",
+   "tier": "Not borne out",
+   "measured": {
+    "n": 1103,
+    "value": "47%",
+    "text": "Of 1103 convenience-termination rights, 47% belong to the buyer only, 47% to both parties and 5% to the supplier only."
+   },
+   "segment": "contracts with a convenience-termination right",
+   "replicated": "both samples",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days",
+    "change_of_control",
+    "suspension_right"
+   ],
+   "takeaway": "As a customer you can usually exit on notice; as a supplier, insist on reciprocity or on a fee/notice that compensates reserved capacity.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1008848/000095017023007948/acor-ex10_55.htm",
+     "company": "ACORDA THERAPEUTICS INC",
+     "quote": "Acorda may, at its sole option, with or without cause, terminate this Agreement hereunder upon not less than one hundred eighty (180) days’ prior written notice to Manufacturer."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1852317/000119312526039518/ck0001852317-ex10_9.htm",
+     "company": "Fidelity Wise Origin Bitcoin Fund",
+     "quote": "Either party may terminate this Agreement in its entirety, or for one or more Services, at any time and for any reason upon (i) in the case of Custodian, one hundred and twenty (120) days prior written notice to Client or (ii) in the case of Client, sixty (60) days prior written notice to Custodian."
+    }
+   ]
+  },
+  {
+   "id": "p5-2-0",
+   "pass": 5,
+   "topic": "exit costs",
+   "claim": "Where volumes, capacity or exclusivity are committed, the notice to exit is much longer than in ordinary services deals (30-90 days).",
+   "tier": "Measured",
+   "measured": {
+    "n": 488,
+    "value": "90 vs 30 days",
+    "text": "Median convenience-exit notice is 90 days in 267 agreements with volume, capacity or exclusivity commitments vs 30 days in 221 ordinary services agreements."
+   },
+   "segment": "agreements with a convenience exit and stated notice",
+   "replicated": "both samples",
+   "fields": [
+    "exclusivity",
+    "minimum_commitment_amount",
+    "termination_notice_days",
+    "termination_fee",
+    "termination_payment_basis",
+    "initial_term_length",
+    "termination_for_convenience",
+    "wind_down_period"
+   ],
+   "takeaway": "Price the exit at the same time as the commitment; if you accept exclusivity, ask for a notice-and-cost exit, and if you grant exclusivity, ensure the exit fee covers the reserved capacity.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1341766/000119312525192888/d877718dex104.htm",
+     "company": "Celsius Holdings, Inc.",
+     "quote": "Any remaining Distributor inventory of Licensed Products that are good and salable shall be purchased by Company from Distributor, at Distributor’s cost price plus freight"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/2070542/000121390025116271/ea026686601ex10-8_block.htm",
+     "company": "BlockchAIn Digital Infrastructure, Inc.",
+     "quote": "until terminated by either party upon fifteen (15) calendar days’ prior written notice to the other party"
+    }
+   ]
+  },
+  {
+   "id": "p5-0-2",
+   "pass": 5,
+   "topic": "exit costs",
+   "claim": "Exit payments are not a default; many convenience exits carry no fee.",
+   "tier": "Measured",
+   "measured": {
+    "n": 937,
+    "value": "76%",
+    "text": "76% of 937 agreements with a convenience exit attach no termination fee to it (payment of work done or non-cancellable costs may still apply)."
+   },
+   "segment": "agreements with a convenience exit",
+   "replicated": "both samples",
+   "fields": [
+    "termination_fee",
+    "termination_payment_basis",
+    "termination_for_convenience",
+    "order_cancellation_charges"
+   ],
+   "takeaway": "Negotiate on the cost basis (non-cancellable materials, WIP, severance, space) rather than assuming a fixed exit fee; if the supplier reserves capacity, expect a fee or termination-charge formula.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1828811/000119312522165457/d362183dex103.htm",
+     "company": "Li Cycle Holdings Corp ",
+     "quote": "a break-up fee (the “Break-Up Fee”) in an amount equal to five (5) times the Total Value"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1386570/000162828022006041/chromadex-nestecsupplyagre.htm",
+     "company": "ChromaDex Corp ",
+     "quote": "Buyer may terminate this Agreement as to one or both Product Categories upon the payment of the Termination Fee for the terminated Product Category"
+    }
+   ]
+  },
+  {
+   "id": "p5-4-5",
+   "pass": 5,
+   "topic": "exit costs",
+   "claim": "Transition assistance after exit is common in manufacturing and outsourcing, lasting about 90 days to six months, at the customer's cost.",
+   "tier": "Not borne out",
+   "measured": {
+    "n": 622,
+    "value": "26%",
+    "text": "Only 26% of 622 manufacturing and transition-services agreements provide exit transition assistance; where a wind-down period is stated (n=116) the median is 180 days."
+   },
+   "segment": "manufacturing and transition-services agreements",
+   "replicated": "both samples",
+   "fields": [
+    "transition_assistance",
+    "wind_down_period",
+    "sell_off_period"
+   ],
+   "takeaway": "Secure a transition tail with defined scope, service levels and rates in the exit clause, and avoid open-ended obligations at list rates.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1482981/000148298124000064/coco20240331-ex102xcentury.htm",
+     "company": "Vita Coco Company, Inc.",
+     "quote": "the Manufacturer shall extend this Agreement for a mutually agreed upon period, but in no event less than [***] days, to provide to the Company or its designee (i.e., a successor manufacturer) reasonable termination and transition assistance services"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1022652/000168316824006429/inseego_ex1002.htm",
+     "company": "INSEEGO CORP.",
+     "quote": "The Recipient in its sole discretion shall be entitled to terminate early any of the Services pursuant to this Agreement upon giving the Supplier at least 30 Business Days prior written notice."
+    }
+   ]
+  },
+  {
+   "id": "p5-5-3",
+   "pass": 5,
+   "topic": "exit costs",
+   "claim": "On termination, the buyer usually has to buy the supplier's remaining inventory and committed materials.",
+   "tier": "Measured",
+   "measured": {
+    "n": 174,
+    "value": "96%",
+    "text": "In 96% of 174 supply/manufacturing agreements that address leftover inventory, the buyer must buy it on termination; 3% have the supplier buy it back."
+   },
+   "segment": "supply/manufacturing agreements that address leftover inventory",
+   "replicated": "both samples",
+   "fields": [
+    "inventory_buyback_on_termination",
+    "sell_off_period",
+    "termination_payment_basis",
+    "order_cancellation_charges",
+    "last_time_buy"
+   ],
+   "takeaway": "As buyer of manufacturing services, expect to buy residual materials; negotiate a cap, exclusions for supplier-caused obsolescence and a right to take the inventory instead of paying for disposal.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1341766/000119312525192888/d877718dex104.htm",
+     "company": "Celsius Holdings, Inc.",
+     "quote": "Any remaining Distributor inventory of Licensed Products that are good and salable shall be purchased by Company from Distributor, at Distributor’s cost price plus freight"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1839132/000119312522273357/d374834dex1029.htm",
+     "company": "Pathfinder Acquisition Corp",
+     "quote": "are to be sold to “CUSTOMER” against the last negotiated and mutual agreed BOM purchase value with a logistical surcharge of 5%"
+    }
+   ]
+  },
+  {
+   "id": "p5-7-6",
+   "pass": 5,
+   "topic": "exit costs",
+   "claim": "Post-term non-competes and non-solicits, when present, usually run a year or longer.",
+   "tier": "Measured",
+   "measured": {
+    "n": 245,
+    "value": "91%",
+    "text": "91% of 245 post-term restrictive covenants with a stated length run a year or longer (median 365 days)."
+   },
+   "segment": "contracts with a post-term restrictive covenant of stated length",
+   "replicated": "both samples",
+   "fields": [
+    "non_compete_non_solicit",
+    "non_compete_post_term_period",
+    "confidentiality_survival_period"
+   ],
+   "takeaway": "Check whether exclusivity or non-compete survives termination and for how long; a post-term exclusivity with no support obligation is the costliest tail.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/937556/000093755622000140/masi-20221001x10qex103.htm",
+     "company": "MASIMO CORP",
+     "quote": "In the event of a termination by Masimo, the exclusivity provision contain in Section 6 shall remain in effect for the duration of period stated in Section 6."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1989397/000119312523251472/d505177dex105.htm",
+     "company": "Capstone Dental Pubco, Inc.",
+     "quote": "for a period of twelve (12) months following the expiration or earlier termination of this Agreement"
+    }
+   ]
+  },
+  {
+   "id": "p5-13-7",
+   "pass": 5,
+   "topic": "exit costs",
+   "claim": "Termination agreements settle the exit with negotiated payments, often paid over time, rather than a simple walk-away.",
+   "tier": "Observed",
+   "measured": {
+    "n": 8,
+    "value": "12%",
+    "text": "Only 8 documents in the extraction are titled as termination agreements; 1 of them carries a negotiated exit payment."
+   },
+   "segment": "termination agreements",
+   "replicated": "both samples",
+   "fields": [
+    "termination_fee",
+    "termination_payment_basis",
+    "inventory_buyback_on_termination",
+    "order_cancellation_charges",
+    "transition_assistance"
+   ],
+   "takeaway": "When unwinding, negotiate a single settlement that includes inventory and transition, and tie missed installments to a defined remedy (reinstatement or liquidated damages).",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1653477/000165347724000073/ex101gptermination.htm",
+     "company": "Ingevity Corp",
+     "quote": "Ingevity shall make payment in the amount of $100,000,000.00 to Georgia-Pacific (the “Termination Payment”) by EFT to the account identified on Exhibit A in two equal installments"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1560293/000157587222000946/cm168_ex10-2.htm",
+     "company": "Tenon Medical, Inc.",
+     "quote": "the total amount of one million United States dollars ($1,000,000)"
+    }
+   ]
+  },
+  {
+   "id": "p6-1-0",
+   "pass": 6,
+   "topic": "renegotiation",
+   "claim": "When a later document changes the contract term, it almost always extends it.",
+   "tier": "Measured",
+   "measured": {
+    "n": 219,
+    "value": "99%",
+    "text": "99% of 219 amendment changes to the contract term lengthen it; 3 shorten it."
+   },
+   "segment": "amendment changes to the contract term",
+   "replicated": "both samples",
+   "fields": [
+    "initial_term_length",
+    "term_end_trigger",
+    "renewal_mechanism"
+   ],
+   "takeaway": "Assume the relationship may last longer than the initial term and negotiate renewal, price and termination mechanics accordingly; do not rely on the initial term as the real economic horizon.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/928054/000092805422000130/chemicalsupplyagreementame.htm",
+     "company": "FLOTEK INDUSTRIES INC CN ",
+     "quote": "Section 1 of the Agreement is hereby amended by replacing the words “three (3) years” with the words “ten (10) years,”"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/876427/000156276225000146/mnro-20250329xex10_74a.htm",
+     "company": "MONRO, INC.",
+     "quote": "the term of the Agreement shall become effective on January 1, 2025, and will continue for five (5) years"
+    }
+   ]
+  },
+  {
+   "id": "p6-2-1",
+   "pass": 6,
+   "topic": "renegotiation",
+   "claim": "Price and fee terms are what amendments change most often.",
+   "tier": "Measured",
+   "measured": {
+    "n": 1439,
+    "value": "49%",
+    "text": "49% of 1439 amendments change price or fee terms, vs 22% that change the term and 15% that change scope or quantity."
+   },
+   "segment": "amendments",
+   "replicated": "both samples",
+   "fields": [
+    "unit_price_or_rate",
+    "pricing_basis",
+    "contracted_quantity_or_capacity",
+    "price_adjustment_mechanism",
+    "payment_terms_days",
+    "total_contract_value"
+   ],
+   "takeaway": "Pin down the schedule mechanics, version control and change-notice process, not just the main agreement; the schedule is where the economics are most likely to be replaced repeatedly.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1676725/000095017025022183/idya-ex10_20f.htm",
+     "company": "IDEAYA Biosciences, Inc.",
+     "quote": "Appendix B of the Agreement is revised to read, in its entirety, as set forthing in Appendix B of this Amendment No 5."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1367083/000168316825004546/sonoma_ex1030.htm",
+     "company": "Sonoma Pharmaceuticals, Inc.",
+     "quote": "Section 4.4 to the Supply Agreement is hereby amended and replaced in its entirety with the following:"
+    }
+   ]
+  },
+  {
+   "id": "p6-10-6",
+   "pass": 6,
+   "topic": "renegotiation",
+   "claim": "Later documents tend to add payment security (deposits, guarantees, set-off) that earlier versions lacked.",
+   "tier": "Measured",
+   "measured": {
+    "n": 52,
+    "value": "90%",
+    "text": "Across 52 recorded amendment changes to deposits, guarantees or set-off, 90% add or increase security."
+   },
+   "segment": "amendments and later agreements",
+   "replicated": "both samples",
+   "fields": [
+    "set_off_rights",
+    "performance_security",
+    "prepayment_or_deposit",
+    "termination_fee",
+    "credit"
+   ],
+   "takeaway": "Bargain over the scope of any security interest and the trigger for set-off, not just the maximum amount.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1830029/000119312522300143/d248179dex1020.htm",
+     "company": "Adit EdTech Acquisition Corp.",
+     "quote": "Operating Partner may set off"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/936340/000093634026000081/a20260331ex101.htm",
+     "company": "DTE ENERGY CO",
+     "quote": "Customer shall provide Company with Customer Credit Support in the amount of the Required Amount."
+    }
+   ]
+  },
+  {
+   "id": "p7-0-1",
+   "pass": 7,
+   "topic": "strain",
+   "claim": "When amendments change minimum commitments, they cut or relieve them more often than they raise them.",
+   "tier": "Not borne out",
+   "measured": {
+    "n": 82,
+    "value": "21%",
+    "text": "Of 82 amendment changes to minimum or volume commitments with a clear direction, 21% reduce, remove or relieve the buyer's commitment and 79% raise or add one."
+   },
+   "segment": "amendment changes to minimum or volume commitments",
+   "replicated": "both samples",
+   "fields": [
+    "minimum_commitment_amount",
+    "shortfall_consequence",
+    "forecast_binding_type",
+    "binding_forecast_period",
+    "termination_payment_basis",
+    "volume_commitment_type",
+    "contracted_quantity_or_capacity"
+   ],
+   "takeaway": "Before signing a hard minimum or take-or-pay, negotiate the relief mechanics in advance: carry-forward, credit against future purchases, and a shorter binding window.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1787740/000095017024035946/tivc-ex10_16.htm",
+     "company": "Tivic Health Systems, Inc.",
+     "quote": "ALOM agrees to continue to waive the Monthly Minimum Payment of $25,000 per month, through the month of June, 2024."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1812477/000121390023041512/ea178934ex99-6_bitfarms.htm",
+     "company": "Bitfarms Ltd",
+     "quote": "being the total of the existing payments made by the Purchaser pursuant to the Sales Contract for Target Products which have not been delivered"
+    }
+   ]
+  },
+  {
+   "id": "p7-4-0",
+   "pass": 7,
+   "topic": "strain",
+   "claim": "Amendments that extend the contract end date are common.",
+   "tier": "Measured",
+   "measured": {
+    "n": 1489,
+    "value": "14%",
+    "text": "14% of 1489 amendments extend the contract term."
+   },
+   "segment": "amendments",
+   "replicated": "contradicted",
+   "fields": [
+    "initial_term_length",
+    "renewal_mechanism",
+    "renewal_term_length",
+    "document_type",
+    "effective_date",
+    "term_end_trigger"
+   ],
+   "takeaway": "Do not treat a term extension alone as a distress signal; ask what else changed in the same amendment.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/866291/000095017025076059/algm-ex10_23.htm",
+     "company": "ALLEGRO MICROSYSTEMS, INC.",
+     "quote": "The term of the Distribution Agreement is extended by twelve (12) months."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1787740/000095017024035946/tivc-ex10_16.htm",
+     "company": "Tivic Health Systems, Inc.",
+     "quote": "is extended by this Amendment through December 31, 2024"
+    }
+   ]
+  },
+  {
+   "id": "p7-2-3",
+   "pass": 7,
+   "topic": "strain",
+   "claim": "Price changes in amendments run in both directions: cuts and discounts as well as increases.",
+   "tier": "Measured",
+   "measured": {
+    "n": 167,
+    "value": "80% up / 20% down",
+    "text": "Of 167 amendment price changes with a direction, 80% raise prices or value and 20% lower them."
+   },
+   "segment": "amendment price changes",
+   "replicated": "contradicted",
+   "fields": [
+    "unit_price_or_rate",
+    "rebate_discount_or_credit",
+    "minimum_commitment_amount",
+    "price_adjustment_mechanism",
+    "price_increase_cap",
+    "volume_commitment_type"
+   ],
+   "takeaway": "Do not assume strain produces a price cut; negotiate the form of relief (credit, temporary waiver, shorter term) rather than only unit price.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1826671/000121390022071081/fs42022a3ex10-28_kludein1.htm",
+     "company": "KLUDEIN I ACQUISITION CORP",
+     "quote": "However, for the quarter effective April 1, 2021 to June 30, 2021, Company shall provide an overall *** of ***, thereby *** the Minimum Fees payable for this quarter to ***"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1829794/000168316825002997/volcon_ex1001.htm",
+     "company": "Volcon, Inc.",
+     "quote": "Buyer shall pay 5% of the order price to Supplier"
+    }
+   ]
+  },
+  {
+   "id": "p7-7-5",
+   "pass": 7,
+   "topic": "strain",
+   "claim": "Some renegotiations add protections for the supplier, not just relief for the buyer.",
+   "tier": "Measured",
+   "measured": {
+    "n": 1439,
+    "value": "11%",
+    "text": "11% of 1439 amendments include a change that relieves or protects the supplier, vs 14% with relief for the buyer."
+   },
+   "segment": "amendments",
+   "replicated": "both samples",
+   "fields": [
+    "contracted_quantity_or_capacity",
+    "performance_security",
+    "equity_consideration",
+    "unit_price_or_rate",
+    "exclusivity",
+    "termination_for_convenience",
+    "price_adjustment_mechanism"
+   ],
+   "takeaway": "If you are the buyer, expect that a renegotiation under strain may increase your cost and collateral before it reduces your obligation.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1829794/000168316825002997/volcon_ex1001.htm",
+     "company": "Volcon, Inc.",
+     "quote": "“Purchase Limit” means up to $2,000,000 of open purchase orders submitted by Buyer."
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1829794/000168316825001246/volcon_ex1001.htm",
+     "company": "Volcon, Inc.",
+     "quote": "“Purchase Limit” means up to $3,000,000 of open purchase orders submitted by Buyer."
+    }
+   ]
+  },
+  {
+   "id": "p1-A-2",
+   "pass": 1,
+   "topic": "trade-offs",
+   "claim": "Long-term deals (five years or more) usually let prices move rather than holding them fixed.",
+   "tier": "Measured",
+   "measured": {
+    "n": 248,
+    "value": "97%",
+    "text": "97% of 248 agreements with an initial term of five years or more allow prices to move (index, review, cost pass-through or price list) rather than holding them fixed."
+   },
+   "segment": "agreements with an initial term of five years or more",
+   "replicated": "one sample",
+   "fields": [
+    "initial_term_length",
+    "price_adjustment_mechanism",
+    "price_hold_period",
+    "price_increase_cap"
+   ],
+   "takeaway": "If you ask for a long term, expect to be asked for an index, rate schedule or annual review; if you want a price hold, expect a shorter term or a specific negotiated cap.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1485003/000110465924131705/tm2432018d1_ex10-1.htm",
+     "company": "Carisma Therapeutics Inc.",
+     "quote": "Danforth reserves the right to an annual increase in rates set forth in the Exhibits of up to 6%, effective January 1 of each year"
+    }
+   ]
+  },
+  {
+   "id": "p2-A-12",
+   "pass": 2,
+   "topic": "drafting bias",
+   "claim": "Set-off is usually the buyer's alone or excluded entirely; mutual set-off is uncommon.",
+   "tier": "Measured",
+   "measured": {
+    "n": 492,
+    "value": "65%",
+    "text": "65% of 492 set-off clauses either give set-off to the buyer only or exclude it; 13% are mutual and 21% favour the supplier."
+   },
+   "segment": "contracts addressing set-off",
+   "replicated": "one sample",
+   "fields": [
+    "set_off_rights",
+    "invoice_dispute_mechanism"
+   ],
+   "takeaway": "If you are the supplier, expect pressure for a buyer set-off right and try to limit it to undisputed amounts; if you are the buyer, a blanket no-set-off clause means you must chase credits through dispute resolution.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1300699/000095017023008734/atnx-ex10_67.htm",
+     "company": "Athenex, Inc.",
+     "quote": "Athenex may, with written notice to Supplier, set off against, and deduct and recoup from, any amounts due or to become due from Athenex to Supplier, any amounts due or to become due from Supplier to Athenex"
+    }
+   ]
+  },
+  {
+   "id": "p3-A-11",
+   "pass": 3,
+   "topic": "new supplier",
+   "claim": "Initial terms cluster at three to five years.",
+   "tier": "Measured",
+   "measured": {
+    "n": 877,
+    "value": "42%",
+    "text": "42% of 877 first agreements with a stated initial term run three to five years (median 3.0 years; 24% are one year or less)."
+   },
+   "segment": "first agreements with a stated initial term",
+   "replicated": "one sample",
+   "fields": [
+    "initial_term_length",
+    "renewal_mechanism",
+    "non_renewal_notice_days"
+   ],
+   "takeaway": "Match the initial term to your actual need and keep a non-renewal notice you can realistically give (30-90 days is typical, 12 months is not).",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1232524/000123252425000027/jazzq12025ex102.htm",
+     "company": "Jazz Pharmaceuticals plc",
+     "quote": "this Agreement shall become effective on the date when signed by the second Party and continue in full force and effect for an initial period of five (5) years"
+    },
+    {
+     "link": "https://mcc.law.stanford.edu/data/1236275/000121390023001749/fs42022a1ex10-13_silversun.htm",
+     "company": "SilverSun Technologies, Inc.",
+     "quote": "The Initial Term will commence on the RFU Date and will continue for the length of time indicated in the Key Terms."
+    }
+   ]
+  },
+  {
+   "id": "p5-A-8",
+   "pass": 5,
+   "topic": "exit costs",
+   "claim": "Cure periods for material breach are usually 30 days.",
+   "tier": "Measured",
+   "measured": {
+    "n": 1202,
+    "value": "53%",
+    "text": "53% of 1202 breach cure periods are exactly 30 days, the most common length."
+   },
+   "segment": "contracts with a stated cure period",
+   "replicated": "one sample",
+   "fields": [
+    "breach_cure_period_days"
+   ],
+   "takeaway": "Do not treat a 30-day cure as a concession; it is baseline. Push for shorter payment cures and longer technical cures where remediation requires re-manufacture.",
+   "examples": [
+    {
+     "link": "https://mcc.law.stanford.edu/data/1844862/000110465924004160/tm243261d1_ex10-3.htm",
+     "company": "Solid Power, Inc.",
+     "quote": "This Agreement may be terminated: (a) By SK On, if Solid Power Korea materially breaches any term of this Agreement"
+    }
+   ]
+  }
+ ]
+}

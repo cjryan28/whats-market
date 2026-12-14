@@ -1,0 +1,12 @@
+{
+ "name": "p6A",
+ "findings": 13,
+ "findings_kept": 13,
+ "null_results": 5,
+ "new_terms": 6,
+ "ids": 81,
+ "ids_bad": 0,
+ "quotes": 36,
+ "quotes_ok": 35,
+ "quotes_reattributed": 1
+}

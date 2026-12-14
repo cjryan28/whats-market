@@ -1,0 +1,457 @@
+{
+ "findings": [
+  {
+   "caveats": "Some notices are redacted or formula-based; C139 and C149 notice periods are partly [***]. Duplicate relationship filings such as C081/C112 and C013/C153 may repeat the same terms.",
+   "claim": "In the 14 contracts I could compare, convenience-exit notice was short (15\u201390 days) for ordinary services, distribution and marketplace agreements, but 6\u201324 months where manufacturing capacity or committed volumes were involved.",
+   "counter_contract_ids": [
+    "C007",
+    "C076"
+   ],
+   "counter_count": 2,
+   "explanation": "Long notice protects reserved capacity, committed materials and dedicated manufacturing slots; short notice fits at-will services. The two counterexamples show that a manufacturing supplier can still accept 30-day buyer exit when it has other protections.",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days",
+    "wind_down_period"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "Ask for a notice period matched to your committed volumes or reserved capacity, and do not assume 30 days applies to a dedicated manufacturing arrangement.",
+   "quotes": [
+    {
+     "contract_id": "C063",
+     "quote": "until terminated by either party upon fifteen (15) calendar days\u2019 prior written notice to the other party",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C026",
+     "quote": "Either Party may terminate this Agreement or any Order Form on written notice to the other Party at any time for any reason whatsoever",
+     "check": "verified"
+    }
+   ],
+   "segment": "contracts with an express convenience termination right and stated notice",
+   "supporting_contract_ids": [
+    "C026",
+    "C063",
+    "C066",
+    "C113",
+    "C146",
+    "C147",
+    "C155",
+    "C162",
+    "C009",
+    "C097",
+    "C139",
+    "C149"
+   ],
+   "supporting_count": 12,
+   "test": "Among contracts with termination_for_convenience present, compare termination_notice_days for supply/manufacturing vs services/distribution; flag contracts with no stated days.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 12
+   }
+  },
+  {
+   "caveats": "Counts cover only contracts with explicit convenience language. Some supplier-only exits appear indirectly through non-renewal or suspension rights and may be missed by a keyword extraction.",
+   "claim": "Of 20 convenience rights I reviewed, 13 were one-sided in favor of the buyer/customer (the supplier could not terminate on the same terms) and 7 were mutual.",
+   "counter_contract_ids": [
+    "C026",
+    "C063",
+    "C086",
+    "C113",
+    "C146",
+    "C155",
+    "C162"
+   ],
+   "counter_count": 7,
+   "explanation": "Buyers usually want the right to walk away from a supplier or service provider without giving the supplier reciprocal rights. Mutual exits appear more often in at-will or low-switching-cost services.",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "If you are the supplier, expect to be asked for a one-sided buyer exit; negotiate a matching right or a longer notice period and exit payment.",
+   "quotes": [
+    {
+     "contract_id": "C076",
+     "quote": "Pfizer shall have the right, at Pfizer\u2019s sole discretion, to terminate this Agreement",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C007",
+     "quote": "Pfizer may terminate this Agreement at any time without cause",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C026",
+     "quote": "Either Party may terminate this Agreement or any Order Form on written notice to the other Party at any time for any reason whatsoever",
+     "check": "verified"
+    }
+   ],
+   "segment": "contracts with an express convenience termination right",
+   "supporting_contract_ids": [
+    "C006",
+    "C007",
+    "C012",
+    "C031",
+    "C052",
+    "C065",
+    "C072",
+    "C076",
+    "C077",
+    "C084",
+    "C096",
+    "C129",
+    "C147"
+   ],
+   "supporting_count": 13,
+   "test": "For each contract with termination_for_convenience present, record holder; compare share holder=buyer vs holder=mutual.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 13
+   }
+  },
+  {
+   "caveats": "Fees are often redacted and some are payable only on specific triggers such as loss of exclusivity or failure to meet purchase commitments. The sample includes different industries and contract types.",
+   "claim": "Exit payments appeared in 9 contracts and were absent in 8 ordinary convenience exits; where present they were tied to exclusivity, reserved capacity or unamortized prepayment rather than to ordinary service termination.",
+   "counter_contract_ids": [
+    "C026",
+    "C063",
+    "C066",
+    "C113",
+    "C146",
+    "C147",
+    "C155",
+    "C162"
+   ],
+   "counter_count": 8,
+   "explanation": "A break-up or termination payment compensates the other side for lost exclusivity, stranded capacity or prepaid value. Ordinary services usually have no such stranded investment, so no fee is negotiated.",
+   "fields": [
+    "termination_fee",
+    "termination_payment_basis",
+    "order_cancellation_charges"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you grant exclusivity or reserve capacity, price the exit: either require a break-up payment or keep the right to terminate mutual and short-notice.",
+   "quotes": [
+    {
+     "contract_id": "C144",
+     "quote": "a break-up fee (the \u201cBreak-Up Fee\u201d) in an amount equal to five (5) times the Total Value",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C091",
+     "quote": "provided that a compensation in an amount equal to Monthly Theoretical Co-location Fee shall be paid by the terminating Party to the non-terminating Party upon termination",
+     "check": "reattributed from C090"
+    },
+    {
+     "contract_id": "C148",
+     "quote": "Buyer may terminate this Agreement as to one or both Product Categories upon the payment of the Termination Fee for the terminated Product Category",
+     "check": "verified"
+    }
+   ],
+   "segment": "contracts with express exit terms",
+   "supporting_contract_ids": [
+    "C012",
+    "C020",
+    "C043",
+    "C090",
+    "C117",
+    "C144",
+    "C148",
+    "C152",
+    "C157"
+   ],
+   "supporting_count": 9,
+   "test": "Compare termination_fee present/absent among contracts with exclusivity or dedicated capacity vs ordinary services; code termination_payment_basis.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 9
+   }
+  },
+  {
+   "caveats": "Buyback prices are frequently redacted or formula-based (cost, BOM, gross book value, net book value). Some contracts address materials rather than finished goods.",
+   "claim": "In 14 of 18 manufacturing or supply contracts with explicit exit terms, the buyer had to buy remaining inventory, work-in-progress or committed materials; ordinary services did not.",
+   "counter_contract_ids": [
+    "C026",
+    "C063",
+    "C066",
+    "C155"
+   ],
+   "counter_count": 4,
+   "explanation": "Manufacturing exits strand raw materials, packaging and WIP that the supplier cannot redeploy. The contracts allocate that cost to the buyer, usually at cost or a defined book value.",
+   "fields": [
+    "inventory_buyback_on_termination",
+    "order_cancellation_charges",
+    "last_time_buy"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Before exiting a manufacturing deal, get a written inventory schedule and cap: what is bought, at what valuation, and who pays storage or disposal.",
+   "quotes": [
+    {
+     "contract_id": "C132",
+     "quote": "are to be sold to \u201cCUSTOMER\u201d against the last negotiated and mutual agreed BOM purchase value with a logistical surcharge of 5%",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C018",
+     "quote": "all remaining inventories of Supported Products for such Country",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C061",
+     "quote": "either Case IH or Dealer may request in writing the return for repurchase",
+     "check": "verified"
+    }
+   ],
+   "segment": "manufacturing and supply agreements with explicit termination effects",
+   "supporting_contract_ids": [
+    "C009",
+    "C018",
+    "C031",
+    "C033",
+    "C045",
+    "C061",
+    "C069",
+    "C097",
+    "C110",
+    "C121",
+    "C127",
+    "C132",
+    "C139",
+    "C149"
+   ],
+   "supporting_count": 14,
+   "test": "Count inventory_buyback_on_termination present by document type (manufacturing/supply vs services); compare valuation basis where extracted.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 14
+   }
+  },
+  {
+   "caveats": "Very small sample; tooling terms often sit in exhibits or are redacted. Some contracts address equipment removal rather than purchase.",
+   "claim": "Where dedicated tooling or equipment existed, it was treated as a separate asset true-up (net book value, removal, or option to purchase) rather than folded into the service fee.",
+   "counter_contract_ids": [
+    "C026",
+    "C063"
+   ],
+   "counter_count": 2,
+   "explanation": "Dedicated tooling has residual value and is separately identifiable, so parties often true it up at the end rather than embedding it in monthly service fees.",
+   "fields": [
+    "tooling_ownership",
+    "inventory_buyback_on_termination",
+    "termination_payment_basis"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Ask for a tooling schedule with ownership, removal rights and a net-book-value purchase formula before signing.",
+   "quotes": [
+    {
+     "contract_id": "C009",
+     "quote": "Purchaser shall be responsible for paying to Producer the final net book value of the Dedicated Equipment",
+     "check": "verified"
+    }
+   ],
+   "segment": "contracts with dedicated tooling or equipment",
+   "supporting_contract_ids": [
+    "C009",
+    "C061",
+    "C103"
+   ],
+   "supporting_count": 3,
+   "test": "Among contracts with dedicated tooling/equipment identified, compare whether tooling_ownership or a separate purchase/removal term is present vs only an all-in service fee.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 3
+   }
+  },
+  {
+   "caveats": "Transition scope varies widely and is often redacted. Technical-transfer obligations in manufacturing are not always labelled \u201ctransition assistance.\u201d",
+   "claim": "Transition assistance after exit is common in manufacturing or outsourced operations: 9 contracts required it, usually for 90 days to six months (one up to 270 days), at the exiting customer\u2019s cost; 4 ordinary service contracts simply ended.",
+   "counter_contract_ids": [
+    "C026",
+    "C063",
+    "C066",
+    "C155"
+   ],
+   "counter_count": 4,
+   "explanation": "Outsourced operations need knowledge transfer and an orderly handover; at-will services can be switched without a long wind-down. Cost allocation usually follows the party requesting or receiving the assistance.",
+   "fields": [
+    "transition_assistance",
+    "wind_down_period",
+    "sell_off_period"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Negotiate transition assistance in writing: duration, deliverables, cost cap and who bears the cost if the supplier delays.",
+   "quotes": [
+    {
+     "contract_id": "C054",
+     "quote": "for a period of two hundred and seventy (270) days from the date on which this Agreement terminates",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C004",
+     "quote": "Service Provider shall (i) provide reasonable cooperation and assistance to Service Recipient upon Service Recipient\u2019s written request and at Service Recipient\u2019s expense in transitioning the Services to an alternate Service Provider",
+     "check": "verified"
+    }
+   ],
+   "segment": "contracts with explicit post-termination effects",
+   "supporting_contract_ids": [
+    "C004",
+    "C018",
+    "C054",
+    "C086",
+    "C097",
+    "C110",
+    "C119",
+    "C139",
+    "C151"
+   ],
+   "supporting_count": 9,
+   "test": "Count transition_assistance present and compare wind_down_period across document types; code who bears cost.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 9
+   }
+  },
+  {
+   "caveats": "Small sample and several non-compete periods are redacted. Some post-term restrictions are non-solicitation rather than product non-compete.",
+   "claim": "Post-termination non-compete or non-circumvention was not standard (4 of 8 comparables), but when present in distribution or licensing it ran 12 months or longer; manufacturing counterparts relied on confidentiality or license survival instead.",
+   "counter_contract_ids": [
+    "C007",
+    "C026",
+    "C063",
+    "C066"
+   ],
+   "counter_count": 4,
+   "explanation": "Distribution and licensing relationships expose customer and channel value, so the grantor seeks a tail. Manufacturing relationships are usually protected by confidentiality and ownership of process IP rather than a product non-compete.",
+   "fields": [
+    "non_compete_non_solicit",
+    "non_compete_post_term_period"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If a distributor or licensee asks for exclusivity, expect a post-term non-compete; if you are the distributor, push to narrow it by product, territory and duration.",
+   "quotes": [
+    {
+     "contract_id": "C154",
+     "quote": "for a period of twelve (12) months following the expiration or earlier termination of this Agreement",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C155",
+     "quote": "for a period of one (1) year beyond termination or expiration of this Agreement",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C093",
+     "quote": "for a period of twelve (12) months from the completion of the Agreement",
+     "check": "verified"
+    }
+   ],
+   "segment": "distribution, licensing and manufacturing agreements",
+   "supporting_contract_ids": [
+    "C093",
+    "C148",
+    "C154",
+    "C155"
+   ],
+   "supporting_count": 4,
+   "test": "Among contracts with non_compete_non_solicit present, compare non_compete_post_term_period by document type (distribution/licensing vs manufacturing/services).",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 4
+   }
+  },
+  {
+   "caveats": "Only two explicit termination instruments are in this set; one is styled as an amendment. The payment amounts and continuing commission mechanics are not fully comparable.",
+   "claim": "The explicit termination agreement in this set did not buy a clean break: it paid $1,000,000 upfront, $510,000 over six months, and continuing commissions to a $3.6 million aggregate, while a separate amendment terminated a side agreement without payment.",
+   "counter_contract_ids": [
+    "C056"
+   ],
+   "counter_count": 1,
+   "explanation": "The sales-representative termination preserved upside through commissions and a bonus, while the supply amendment simply deleted the side agreement and exclusivity sections because no ongoing compensation was at issue.",
+   "fields": [
+    "termination_fee",
+    "termination_payment_basis",
+    "transition_assistance"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "When terminating an exclusive commercial relationship, expect the settlement to combine cash, continuing commissions and a release, not just a one-time payment.",
+   "quotes": [
+    {
+     "contract_id": "C043",
+     "quote": "the total amount of one million United States dollars ($1,000,000)",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C056",
+     "quote": "The Side Agreement is hereby terminated in its entirety.",
+     "check": "verified"
+    }
+   ],
+   "segment": "termination agreements and amendments",
+   "supporting_contract_ids": [
+    "C043"
+   ],
+   "supporting_count": 1,
+   "test": "In termination agreements, compare cash paid, continuing commissions, transition/consulting obligations and release scope.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 1
+   }
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C117",
+    "C144",
+    "C157"
+   ],
+   "definition": "A payment or refund triggered by loss of exclusivity, failure to meet an exclusive purchase/placement commitment, or early exit from an exclusive commercial arrangement.",
+   "term": "Exclusivity break-up payment"
+  },
+  {
+   "contract_ids": [
+    "C156"
+   ],
+   "definition": "The buyer\u2019s right to assume manufacturing after an initial supply period, subject to conditions on any third-party contract manufacturer.",
+   "term": "Manufacturing transfer election"
+  },
+  {
+   "contract_ids": [
+    "C152"
+   ],
+   "definition": "A reserve funded from hotel revenues on termination to cover employee severance, accrued vacation, unpaid accounts and wind-down costs.",
+   "term": "Termination reserve"
+  },
+  {
+   "contract_ids": [
+    "C157"
+   ],
+   "definition": "A final payment for the shortfall against a minimum purchase quantity, calculated per metric tonne, payable after the make-whole date.",
+   "term": "Final make-whole payment"
+  }
+ ],
+ "notes": "This review covers the 144 contracts supplied. Counts are based on explicit text in the reviewed subset and are not a census of every contract in the corpus; [***] redactions and duplicate relationship filings limit precision. Supporting and counter counts equal the number of ids listed for each finding. This is a commercial summary, not legal advice.",
+ "null_results": [
+  {
+   "looked_for": "A standard termination fee across contract types",
+   "what_was_found": "Not found. Fees were deal-specific and often absent; many convenience exits had no fee at all."
+  },
+  {
+   "looked_for": "A consistent post-term non-compete in manufacturing and services",
+   "what_was_found": "Not found. Several manufacturing and service contracts had no post-term non-compete, while distribution/licensing agreements sometimes did."
+  },
+  {
+   "looked_for": "A uniform 180-day convenience notice",
+   "what_was_found": "Not found. Notice ranged from 15 days to 24 months depending on the contract."
+  }
+ ]
+}

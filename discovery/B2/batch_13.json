@@ -1,0 +1,3427 @@
+{
+ "batch": 13,
+ "contract_ids": [
+  "C241",
+  "C242",
+  "C243",
+  "C244",
+  "C245",
+  "C246",
+  "C247",
+  "C248",
+  "C249",
+  "C250",
+  "C251",
+  "C252",
+  "C253",
+  "C254",
+  "C255",
+  "C256",
+  "C257",
+  "C258",
+  "C259",
+  "C260"
+ ],
+ "call": {
+  "label": "B2-batch13",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjm9rfv_igs2ki",
+  "started": "2026-12-11T15:22:40",
+  "seconds": 332.0,
+  "prompt_tokens": 170904,
+  "completion_tokens": 42173,
+  "reasoning_tokens": 20374,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.0382,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B2",
+  "batch": 13,
+  "contracts": 20
+ },
+ "result": {
+  "co_occurrence": [
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C257",
+     "C258"
+    ],
+    "field_names": [
+     "exclusivity_status",
+     "minimum_purchase_commitment"
+    ],
+    "pattern": "Exclusive purchase arrangements are paired with scheduled minimum quantities rather than a mere best-efforts forecast."
+   },
+   {
+    "contract_count": 6,
+    "example_contract_ids": [
+     "C244",
+     "C245",
+     "C254",
+     "C257",
+     "C258",
+     "C260"
+    ],
+    "field_names": [
+     "contract_term_length",
+     "renewal_type",
+     "nonrenewal_notice_days"
+    ],
+    "pattern": "Multi-year terms usually come with automatic renewal and a long non-renewal notice window."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C242",
+     "C249",
+     "C255"
+    ],
+    "field_names": [
+     "liability_cap",
+     "consequential_damages_waiver"
+    ],
+    "pattern": "Contracts with a liability cap almost always also exclude consequential or indirect damages."
+   },
+   {
+    "contract_count": 1,
+    "example_contract_ids": [
+     "C243"
+    ],
+    "field_names": [
+     "mfn_clause",
+     "rofr"
+    ],
+    "pattern": "Most-favoured-nation pricing and a right of first refusal appear together in the power offtake LOI."
+   },
+   {
+    "contract_count": 1,
+    "example_contract_ids": [
+     "C251"
+    ],
+    "field_names": [
+     "minimum_annual_commitment",
+     "take_or_pay_penalty",
+     "rebate_mechanism"
+    ],
+    "pattern": "Volume commitments are backed by both shortfall penalties and over-purchase rebates."
+   },
+   {
+    "contract_count": 7,
+    "example_contract_ids": [
+     "C244",
+     "C245",
+     "C249",
+     "C255",
+     "C257",
+     "C258",
+     "C259"
+    ],
+    "field_names": [
+     "audit_rights",
+     "confidentiality"
+    ],
+    "pattern": "Audit rights tend to appear where the parties also impose confidentiality obligations on the audited information."
+   },
+   {
+    "contract_count": 1,
+    "example_contract_ids": [
+     "C251"
+    ],
+    "field_names": [
+     "price_adjustment_index",
+     "price_adjustment_cap"
+    ],
+    "pattern": "Where an index-based price adjustment exists, the amendment also caps the annual increase."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C252",
+     "C254",
+     "C255",
+     "C259"
+    ],
+    "field_names": [
+     "termination_for_convenience",
+     "payment_terms_days"
+    ],
+    "pattern": "Service arrangements often combine a convenience termination right with short payment cycles."
+   }
+  ],
+  "fields": [
+   {
+    "allowed_values": [
+     "exclusive",
+     "non-exclusive",
+     "preferred_supplier",
+     "right_of_first_refusal",
+     "sole_operator"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "brand_license_copacking",
+     "energy_power",
+     "recycling_waste",
+     "services_management"
+    ],
+    "definition": "Whether the contract gives one party exclusivity, preferred-supplier status, a right of first refusal, or no exclusivity at all.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "the Licensor hereby grants to the Licensee during the Term the exclusive rights"
+     },
+     {
+      "contract_id": "C241",
+      "quote": "SPIRO shall nominate ACE Green as a preferred global recycling service provider"
+     },
+     {
+      "contract_id": "C252",
+      "quote": "No Exclusivity"
+     }
+    ],
+    "name": "exclusivity_status",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "months",
+     "years",
+     "until_terminated"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "brand_license_copacking",
+     "energy_power",
+     "recycling_waste",
+     "services_management"
+    ],
+    "definition": "The duration of any exclusivity, preferred-supplier, or right-of-first-refusal period, measured from the stated start date.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C257",
+      "quote": "Exclusivity Period shall mean the period starting on the date of the initial delivery of Products and ending 10 years thereafter"
+     },
+     {
+      "contract_id": "C258",
+      "quote": "ending five (5) years thereafter"
+     },
+     {
+      "contract_id": "C243",
+      "quote": "For a period of thirty-six (36) months following the date of this LOI, we shall have a continuing right of first refusal"
+     }
+    ],
+    "name": "exclusivity_term",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "single_country",
+     "multi_country",
+     "worldwide",
+     "site_specific"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "brand_license_copacking",
+     "energy_power",
+     "recycling_waste"
+    ],
+    "definition": "The geographic area in which the products may be sold or the services may be performed.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "the entire World"
+     },
+     {
+      "contract_id": "C241",
+      "quote": "in various parts of the world"
+     },
+     {
+      "contract_id": "C243",
+      "quote": "Equinix data centers in the United States"
+     }
+    ],
+    "name": "territory",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "annual_volume",
+     "monthly_quantity",
+     "minimum_charge",
+     "annual_dollar_commitment"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management"
+    ],
+    "definition": "The minimum quantity or spend the buyer must purchase; record 'none' when the contract expressly says there is no minimum.",
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C257",
+      "quote": "minimum monthly quantities"
+     },
+     {
+      "contract_id": "C244",
+      "quote": "This Agreement does not authorize delivery of Products or constitute an obligation or agreement to purchase a minimum or specific quantity of Products."
+     },
+     {
+      "contract_id": "C251",
+      "quote": "Buyer commits to purchasing a minimum annual volume of each Product"
+     }
+    ],
+    "name": "minimum_purchase_commitment",
+    "observed_in_count": 7,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "rolling_months",
+     "annual_budget",
+     "demand_forecast",
+     "none"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "energy_power",
+     "services_management"
+    ],
+    "definition": "Any forecast of future volumes or demand, and whether it is binding or informational only.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C257",
+      "quote": "Forecasts are for informational purposes only"
+     },
+     {
+      "contract_id": "C243",
+      "quote": "capacity Demand Forecast (required MW capacity)"
+     },
+     {
+      "contract_id": "C260",
+      "quote": "Annual Plan"
+     }
+    ],
+    "name": "volume_forecast",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "months_of_minimum_quantity",
+     "none"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply"
+    ],
+    "definition": "The amount of product the buyer may hold as safety stock to cover demand spikes or production interruption.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C257",
+      "quote": "four months of Minimum Quantities"
+     },
+     {
+      "contract_id": "C258",
+      "quote": "up to two months of Minimum Quantities"
+     }
+    ],
+    "name": "safety_stock",
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "free_text_standard"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "brand_license_copacking",
+     "services_management",
+     "equipment_sale"
+    ],
+    "definition": "The product specifications, quality systems, or standards the supplier must meet.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C245",
+      "quote": "Supplier shall institute and maintain a quality control and inspection system"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "The Parties will work collaboratively and negotiate in good faith to establish a final, mutually acceptable final scope of Services"
+     },
+     {
+      "contract_id": "C242",
+      "quote": "The specifications of the Products are as follows"
+     }
+    ],
+    "name": "specifications_and_quality_standards",
+    "observed_in_count": 10,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "supplier_must_supply",
+     "customer_must_buy",
+     "mutual_continuity"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "brand_license_copacking",
+     "services_management"
+    ],
+    "definition": "Any obligation to continue supplying product during a transition, shortage, or after termination.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C245",
+      "quote": "Supplier shall sell and supply \u2018print compliant\u2019 Products to Cummins"
+     },
+     {
+      "contract_id": "C249",
+      "quote": "Licensee shall have the right to dispose of all inventory of Licensed Products"
+     },
+     {
+      "contract_id": "C260",
+      "quote": "assist in the transition to a new management company"
+     }
+    ],
+    "name": "supply_continuity_obligation",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "post_production_parts",
+     "sell_off",
+     "service_support"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "brand_license_copacking"
+    ],
+    "definition": "Support for parts, service, or inventory after serial production ends.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C245",
+      "quote": "Supplier shall set the initial Post-Production Price and may adjust it annually"
+     },
+     {
+      "contract_id": "C249",
+      "quote": "for a period of up to six (6) months after the date of termination"
+     }
+    ],
+    "name": "post_production_support",
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "brand_license_copacking"
+    ],
+    "definition": "Whether the licensee may grant sublicenses of the licensed rights.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "The Licensee or any of its Affiliates have the exclusive right to sublicense"
+     }
+    ],
+    "name": "sublicensing_right",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "trademark_license",
+     "franchise_license",
+     "co_branding",
+     "none"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "brand_license_copacking",
+     "services_management"
+    ],
+    "definition": "Any right to use the other party's brand, marks, or franchise system.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "license to use the Licensed Marks"
+     },
+     {
+      "contract_id": "C260",
+      "quote": "Hampton Inn & Suites by Hilton"
+     },
+     {
+      "contract_id": "C244",
+      "quote": "Fleetguard"
+     }
+    ],
+    "name": "brand_license",
+    "observed_in_count": 4,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "single_site",
+     "multiple_sites",
+     "described_by_schedule"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "services_management",
+     "energy_power",
+     "recycling_waste"
+    ],
+    "definition": "The facilities or sites covered by the contract.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C248",
+      "quote": "The list of Facilities at which Aramark will provide the Services to Client shall be expanded"
+     },
+     {
+      "contract_id": "C253",
+      "quote": "CUSTOMER\u2019s facility located at [***]"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "the Project Site"
+     }
+    ],
+    "name": "facility_site_list",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "kw",
+     "mw",
+     "rooms",
+     "units"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "energy_power",
+     "services_management"
+    ],
+    "definition": "The contracted capacity, demand, or operational size stated in the contract.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C253",
+      "quote": "up to a maximum of 11,000 KW of firm power"
+     },
+     {
+      "contract_id": "C243",
+      "quote": "approximately 500 megawatts"
+     },
+     {
+      "contract_id": "C260",
+      "quote": "90 rooms"
+     }
+    ],
+    "name": "capacity_or_demand",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "number"
+   },
+   {
+    "allowed_values": [
+     "supplier_owned",
+     "buyer_owned",
+     "consignment",
+     "distributor_owned"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution_resale",
+     "goods_supply"
+    ],
+    "definition": "Who holds title to inventory before sale or use.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C246",
+      "quote": "SANKEN possesses inventory of saleable ALLEGRO Product"
+     },
+     {
+      "contract_id": "C254",
+      "quote": "inventory insurance for Products at the RDC is the sole responsibility of US Pharma"
+     }
+    ],
+    "name": "inventory_ownership",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "purchase_order",
+     "release",
+     "blanket_order",
+     "statement_of_work"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "equipment_sale",
+     "services_management"
+    ],
+    "definition": "The mechanism by which specific purchases are ordered under the master agreement.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C244",
+      "quote": "All purchases under this Agreement are subject to the issuance of an applicable purchase order"
+     },
+     {
+      "contract_id": "C242",
+      "quote": "The Purchaser shall complete the relevant order processing procedures"
+     }
+    ],
+    "name": "purchase_order_mechanism",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "named_affiliates",
+     "all_affiliates",
+     "no_affiliates"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking"
+    ],
+    "definition": "Whether affiliates may perform or receive the contract and on what basis.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C259",
+      "quote": "Company shall be entitled to use its Affiliates"
+     },
+     {
+      "contract_id": "C244",
+      "quote": "Affiliate"
+     }
+    ],
+    "name": "affiliate_scope",
+    "observed_in_count": 9,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "owner_directed_change",
+     "contractor_requested_change",
+     "formal_change_order"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management"
+    ],
+    "definition": "The procedure for changing scope, price, or schedule during performance.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "EPCM may request a Change at any time"
+     }
+    ],
+    "name": "change_order_process",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management"
+    ],
+    "definition": "Whether the contract includes local-hiring or local-sourcing goals.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "Local Hiring Goals"
+     }
+    ],
+    "name": "local_hiring_goal",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply"
+    ],
+    "definition": "Whether the supplier must report or meet spend targets with diverse suppliers.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C244",
+      "quote": "Supplier shall comply with Schedule E (Cummins Diverse Spend Requirement)."
+     },
+     {
+      "contract_id": "C245",
+      "quote": "Supplier shall comply with Schedule E (Cummins Diverse Spend Requirement)."
+     }
+    ],
+    "name": "diverse_supplier_requirement",
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "years",
+     "months",
+     "until_completion",
+     "perpetual"
+    ],
+    "amended_count": 3,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management",
+     "brand_license_copacking",
+     "energy_power",
+     "recycling_waste",
+     "equipment_sale"
+    ],
+    "definition": "The initial stated duration of the agreement, excluding renewals.",
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C244",
+      "quote": "This Agreement shall have an initial term of 5 years"
+     },
+     {
+      "contract_id": "C257",
+      "quote": "continues through the end of the Exclusivity Period"
+     },
+     {
+      "contract_id": "C250",
+      "quote": "shall continue until October 24, 2028"
+     }
+    ],
+    "name": "contract_term_length",
+    "observed_in_count": 17,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "automatic",
+     "mutual_agreement",
+     "extension_by_amendment",
+     "evergreen"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management",
+     "energy_power",
+     "recycling_waste"
+    ],
+    "definition": "How the contract extends beyond its initial term.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C244",
+      "quote": "The Initial Term shall be automatically extended for one 2-year period, unless either Party provides a written notice of non-renewal"
+     },
+     {
+      "contract_id": "C241",
+      "quote": "The Agreement can renew for successive 10-year term on mutual agreement by both the Parties."
+     }
+    ],
+    "name": "renewal_type",
+    "observed_in_count": 7,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "months",
+     "years"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management",
+     "energy_power",
+     "recycling_waste"
+    ],
+    "definition": "The length of each renewal period.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C254",
+      "quote": "automatically renew for successive one (1) year terms"
+     },
+     {
+      "contract_id": "C257",
+      "quote": "automatically renew for additional successive two (2) year terms"
+     }
+    ],
+    "name": "renewal_term_length",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "days"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management"
+    ],
+    "definition": "Days of advance written notice required to prevent renewal.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C244",
+      "quote": "at least 365 days prior to the end of the applicable Initial Term"
+     },
+     {
+      "contract_id": "C260",
+      "quote": "successive periods of one (1) year each unless either party gives to the other written notice of non-renewal at least sixty (60) days"
+     }
+    ],
+    "name": "nonrenewal_notice_days",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "number"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "either_party",
+     "customer_only",
+     "supplier_only",
+     "owner_only"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management",
+     "recycling_waste"
+    ],
+    "definition": "Who may terminate without cause, and on what notice.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C252",
+      "quote": "Either Party may terminate the Agreement at any time upon 30 days prior written notice"
+     },
+     {
+      "contract_id": "C254",
+      "quote": "terminate this is Agreement at any time, without cause, by giving the other Party sixty (60) days prior written notice"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "Owner may terminate this Agreement at any time and for any reason"
+     }
+    ],
+    "name": "termination_for_convenience",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "days"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "brand_license_copacking",
+     "services_management"
+    ],
+    "definition": "Days the breaching party has to cure before the other party may terminate.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C254",
+      "quote": "such default is not cured within thirty (30) days after written notice"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "twenty-one (21) days following EPCM\u2019s receipt of a written cure notice"
+     },
+     {
+      "contract_id": "C257",
+      "quote": "not cured by Buyer within a commercially reasonable period of time (in no case exceeding ten (10) days)"
+     }
+    ],
+    "name": "termination_for_breach_cure_days",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "number"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "brand_license_copacking",
+     "services_management"
+    ],
+    "definition": "Whether insolvency or bankruptcy is an express termination event.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "Licensee commences a case, proceeding, petition or other action"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "the occurrence of an Insolvency Event involving EPCM"
+     }
+    ],
+    "name": "termination_for_insolvency",
+    "observed_in_count": 7,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "customer_right",
+     "supplier_right",
+     "mutual"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management"
+    ],
+    "definition": "Whether a change of control gives a party a termination right.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C244",
+      "quote": "Cummins may terminate this Agreement, in whole or in part, if there is a Filtration Change of Control"
+     },
+     {
+      "contract_id": "C245",
+      "quote": "Cummins may terminate this Agreement, in whole or in part, if there is a Filtration Change of Control"
+     }
+    ],
+    "name": "termination_on_change_of_control",
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "date",
+     "days_before_term_end"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "services_management"
+    ],
+    "definition": "A specific date or notice window by which a termination notice must be delivered.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C247",
+      "quote": "be amended from being due on or before 225 days prior to the end of the Initial Term to being due on or before January 11, 2022"
+     }
+    ],
+    "name": "termination_notice_due_date",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "date"
+   },
+   {
+    "allowed_values": [
+     "free_text"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "brand_license_copacking",
+     "services_management",
+     "recycling_waste"
+    ],
+    "definition": "Which clauses survive termination or expiration.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C241",
+      "quote": "shall survive after the termination of this Agreement for a period of 5 year"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "shall survive the termination of this Agreement"
+     }
+    ],
+    "name": "effect_of_termination_survival",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "months"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "brand_license_copacking"
+    ],
+    "definition": "The period after termination during which the licensee may sell remaining inventory.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "for a period of up to six (6) months after the date of termination"
+     }
+    ],
+    "name": "sell_off_period",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "owner_for_convenience",
+     "supplier_for_nonpayment",
+     "either_party"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management",
+     "goods_supply"
+    ],
+    "definition": "Any right to suspend performance before terminating.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "Owner may, in its sole discretion and any time, suspend performance of the Services"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "EPCM shall have the right to suspend part or all of its performance of the Services if Owner is in default"
+     }
+    ],
+    "name": "suspension_right",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management",
+     "equipment_sale"
+    ],
+    "definition": "Whether a force majeure clause excuses performance.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "Neither Party shall be liable for any act, omission or failure to perform"
+     },
+     {
+      "contract_id": "C257",
+      "quote": "If the performance of this Agreement or any obligation under this Agreement is prevented"
+     }
+    ],
+    "name": "force_majeure",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "months",
+     "none"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management"
+    ],
+    "definition": "Any required supply of product or services after notice of termination.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C245",
+      "quote": "for an additional period of up to eighteen (18) months"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "transitioning the Services to an alternate service provider"
+     }
+    ],
+    "name": "post_termination_transition_supply",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "percent_gop_variance"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management"
+    ],
+    "definition": "A performance threshold below which the other party may terminate.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C260",
+      "quote": "within 7% of its budgeted Gross Operating Profit"
+     }
+    ],
+    "name": "performance_termination_threshold",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "percentage"
+   },
+   {
+    "allowed_values": [
+     "liability_limit_exceeded",
+     "product_claim",
+     "none"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply"
+    ],
+    "definition": "A termination right triggered when product claims exceed a liability limit.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C244",
+      "quote": "Cummins may terminate exclusivity with respect to a specific Product"
+     },
+     {
+      "contract_id": "C245",
+      "quote": "Cummins may terminate the first sentence of Section 14.1"
+     }
+    ],
+    "name": "exclusive_termination_trigger",
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "unit_price",
+     "total_price",
+     "rate",
+     "royalty",
+     "management_fee"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management",
+     "brand_license_copacking",
+     "energy_power",
+     "equipment_sale"
+    ],
+    "definition": "The primary price or fee stated in the contract or its pricing schedule.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C242",
+      "quote": "Total Purchase Price (tax exclusive): US$ 3,214,800.00"
+     },
+     {
+      "contract_id": "C252",
+      "quote": "price of $0.02/kWh"
+     },
+     {
+      "contract_id": "C243",
+      "quote": "pricing will be ####"
+     }
+    ],
+    "name": "base_price",
+    "observed_in_count": 13,
+    "redaction": "often",
+    "section": "unit_economics",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "CPI",
+     "BLS_ECI",
+     "commodity_index",
+     "mutual_agreement",
+     "MSRP_change"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management"
+    ],
+    "definition": "The index or process used to adjust price over time.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C257",
+      "quote": "indexed to the Bureau of Labor Statistics Employer Cost Index"
+     },
+     {
+      "contract_id": "C251",
+      "quote": "Total Product Costs shall be revised annually"
+     },
+     {
+      "contract_id": "C244",
+      "quote": "Supplier shall provide notice to Cummins prior to implementing adjustments to the MSRP"
+     }
+    ],
+    "name": "price_adjustment_index",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "percent_per_year"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply"
+    ],
+    "definition": "A maximum annual increase in an adjustable price or fee.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C251",
+      "quote": "change in conversion fee in any one year will not exceed 6%"
+     }
+    ],
+    "name": "price_adjustment_cap",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "percentage"
+   },
+   {
+    "allowed_values": [
+     "percent_off_list"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "energy_power"
+    ],
+    "definition": "Any discount off a list, MSRP, or reference price.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C244",
+      "quote": "any discounts offered by Supplier to Cummins from the MSRP price"
+     },
+     {
+      "contract_id": "C243",
+      "quote": "10% discount to the Most Favored Nation Pricing"
+     }
+    ],
+    "name": "discount_from_list",
+    "observed_in_count": 3,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "percentage"
+   },
+   {
+    "allowed_values": [
+     "percent_of_gross_sales"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "brand_license_copacking"
+    ],
+    "definition": "The percentage royalty on licensed product sales.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "minimum of $200,000 per month or 4% of gross sales of the Licensed Products during the immediately preceding month, whichever is greater"
+     }
+    ],
+    "name": "royalty_rate",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "percentage"
+   },
+   {
+    "allowed_values": [
+     "usd_per_month"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "brand_license_copacking"
+    ],
+    "definition": "A floor royalty payable regardless of sales.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "flat monthly royalty of $200,000"
+     }
+    ],
+    "name": "minimum_royalty",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "currency_amount"
+   },
+   {
+    "allowed_values": [
+     "usd_per_year"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale"
+    ],
+    "definition": "A minimum dollar commitment over a year, as distinct from a minimum unit quantity.",
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C256",
+      "quote": "annual minimum commitments"
+     },
+     {
+      "contract_id": "C251",
+      "quote": "minimum annual volume"
+     }
+    ],
+    "name": "minimum_annual_commitment",
+    "observed_in_count": 4,
+    "redaction": "often",
+    "section": "unit_economics",
+    "value_type": "currency_amount"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "shortfall_penalty",
+     "minimum_charge",
+     "liquidated_damages"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "energy_power"
+    ],
+    "definition": "Any penalty or charge for failing to purchase a minimum amount.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C251",
+      "quote": "penalty calculated at the rate per pound"
+     },
+     {
+      "contract_id": "C253",
+      "quote": "CUSTOMER agrees to pay a minimum charge"
+     }
+    ],
+    "name": "take_or_pay_penalty",
+    "observed_in_count": 3,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "over_purchase_rebate"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply"
+    ],
+    "definition": "Any credit paid to the buyer for purchases above a threshold.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C251",
+      "quote": "rebate as calculated at the rate per pound"
+     }
+    ],
+    "name": "rebate_mechanism",
+    "observed_in_count": 1,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "days"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management",
+     "brand_license_copacking",
+     "equipment_sale"
+    ],
+    "definition": "Days after invoice or receipt within which payment is due.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C242",
+      "quote": "within seven (7) days after the execution of this Agreement"
+     },
+     {
+      "contract_id": "C257",
+      "quote": "within ten (10) Business Days from Buyer\u2019s receipt"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "within thirty (30) days after receipt"
+     }
+    ],
+    "name": "payment_terms_days",
+    "observed_in_count": 12,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "number"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "equipment_sale"
+    ],
+    "definition": "Whether payment or a deposit must be made before performance or delivery.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C242",
+      "quote": "100.00% of the Total Purchase Price of all batches of Products hereunder shall be paid by the Purchaser within seven (7) days"
+     },
+     {
+      "contract_id": "C252",
+      "quote": "prepay the first month\u2019s service fee"
+     }
+    ],
+    "name": "prepayment_required",
+    "observed_in_count": 4,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "USDT",
+     "other_digital_currency",
+     "local_currency"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "equipment_sale"
+    ],
+    "definition": "The currency in which payment is denominated or made.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C252",
+      "quote": "payment method shall be in the form of USDT"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "in U.S. Dollars"
+     },
+     {
+      "contract_id": "C249",
+      "quote": "in US dollars"
+     }
+    ],
+    "name": "currency",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "percent_per_annum"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking"
+    ],
+    "definition": "Interest rate charged on late payment.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C242",
+      "quote": "at the rate of twelve percent (12%) per annum"
+     },
+     {
+      "contract_id": "C249",
+      "quote": "ten percent (10%) per year"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "five percent (5%) per annum"
+     }
+    ],
+    "name": "late_payment_interest",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "percentage"
+   },
+   {
+    "allowed_values": [
+     "buyer",
+     "seller",
+     "shared",
+     "excluded"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "equipment_sale"
+    ],
+    "definition": "Which party bears sales, use, VAT, or other transaction taxes.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C242",
+      "quote": "Purchaser acknowledges and agrees to assume responsibility for any sales tax obligations"
+     },
+     {
+      "contract_id": "C245",
+      "quote": "Cummins will pay all such taxes"
+     }
+    ],
+    "name": "taxes_responsibility",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "percent_of_revenue"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management"
+    ],
+    "definition": "A fee paid to the operator or manager as a percentage of revenue.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C260",
+      "quote": "three percent (3%) of the total revenue"
+     }
+    ],
+    "name": "management_fee",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "percentage"
+   },
+   {
+    "allowed_values": [
+     "percent_of_gop"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management"
+    ],
+    "definition": "A performance fee based on gross operating profit above budget.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C260",
+      "quote": "35% of the difference"
+     }
+    ],
+    "name": "incentive_fee",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "percentage"
+   },
+   {
+    "allowed_values": [
+     "usd"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply"
+    ],
+    "definition": "A one-time payment for a license or platform right.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C256",
+      "quote": "one-time license payment"
+     }
+    ],
+    "name": "one_time_license_fee",
+    "observed_in_count": 1,
+    "redaction": "often",
+    "section": "unit_economics",
+    "value_type": "currency_amount"
+   },
+   {
+    "allowed_values": [
+     "usd"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "energy_power"
+    ],
+    "definition": "A fee paid to reserve capacity or a right of first refusal.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C243",
+      "quote": "$25,000,000"
+     }
+    ],
+    "name": "reservation_fee",
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "currency_amount"
+   },
+   {
+    "allowed_values": [
+     "usd"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management"
+    ],
+    "definition": "An advance payment for mobilization costs.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "Mobilization Fee"
+     }
+    ],
+    "name": "mobilization_fee",
+    "observed_in_count": 1,
+    "redaction": "often",
+    "section": "unit_economics",
+    "value_type": "currency_amount"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management",
+     "goods_supply"
+    ],
+    "definition": "Whether the customer reimburses the supplier for expenses.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "Reimbursable Expenses"
+     },
+     {
+      "contract_id": "C260",
+      "quote": "Reimbursements to Operator"
+     }
+    ],
+    "name": "cost_reimbursement",
+    "observed_in_count": 3,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "days",
+     "months"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management"
+    ],
+    "definition": "The duration of the product warranty.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C242",
+      "quote": "The Warranty Period shall start on the Warranty Start Date and end on the 60th day after the Warranty Start Date."
+     },
+     {
+      "contract_id": "C255",
+      "quote": "for a period of twelve (12) months thereafter"
+     }
+    ],
+    "name": "warranty_period",
+    "observed_in_count": 4,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "duration"
+   },
+   {
+    "allowed_values": [
+     "repair_or_replace",
+     "reperform",
+     "refund",
+     "exclusive_remedy"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management"
+    ],
+    "definition": "What the customer's remedy is for defective goods or services.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C242",
+      "quote": "to repair or replace"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "reperform and correct any Services"
+     }
+    ],
+    "name": "warranty_remedy",
+    "observed_in_count": 4,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "percent_of_payments",
+     "fixed_amount",
+     "uncapped"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking"
+    ],
+    "definition": "The contractual cap on aggregate liability.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C242",
+      "quote": "shall be limited to and not exceed the amount of one hundred percent (100%) of the payment actually received"
+     },
+     {
+      "contract_id": "C249",
+      "quote": "NEITHER PARTY SHALL BE LIABLE TO THE OTHER PARTY FOR ANY AMOUNTS IN EXCESS OF $1,000,000"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "shall in no event exceed [***] percent ([***]% ) of the cumulative amount paid by Owner to EPCM"
+     }
+    ],
+    "name": "liability_cap",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking"
+    ],
+    "definition": "Whether indirect, consequential, or lost-profit damages are excluded.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "NEITHER PARTY SHALL BE LIABLE TO THE OTHER PARTY FOR ANY CONSEQUENTIAL, INCIDENTAL, INDIRECT, EXEMPLARY, SPECIAL, PUNITIVE, OR ENHANCED DAMAGES"
+     },
+     {
+      "contract_id": "C259",
+      "quote": "neither Party shall be liable to the other Party for any indirect, special, incidental or consequential damages"
+     }
+    ],
+    "name": "consequential_damages_waiver",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "free_text"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking"
+    ],
+    "definition": "Which risks or claims are indemnified by which party.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "EPCM will indemnify, defend and hold harmless Owner"
+     },
+     {
+      "contract_id": "C249",
+      "quote": "Licensee shall indemnify, defend, and hold harmless Licensor"
+     }
+    ],
+    "name": "indemnity_scope",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "supplier_owns_product_ip",
+     "customer_owns_product_ip",
+     "licensor_owns_marks",
+     "joint_ownership",
+     "mixed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "equipment_sale"
+    ],
+    "definition": "Who owns pre-existing and newly created intellectual property.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "Licensor is the sole and exclusive owner of the Licensed Marks"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "EPCM assigns to Owner, EPCM's entire right, title, and interest"
+     }
+    ],
+    "name": "ip_ownership",
+    "observed_in_count": 9,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "exclusive",
+     "non_exclusive",
+     "royalty_free",
+     "revocable",
+     "perpetual"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "brand_license_copacking",
+     "services_management",
+     "goods_supply"
+    ],
+    "definition": "Any license of intellectual property granted under the contract.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C259",
+      "quote": "non-exclusive, worldwide, royalty free, fully paid, irrevocable, perpetual license"
+     },
+     {
+      "contract_id": "C242",
+      "quote": "BITMAIN grants the Purchaser a non-exclusive, non-transferrable, royalty- free and irrevocable license"
+     }
+    ],
+    "name": "ip_license",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "distribution_resale"
+    ],
+    "definition": "Whether one party may audit the other's records or facilities.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "Owner shall have the right, upon providing reasonable prior written notice to EPCM, to audit and inspect EPCM's books"
+     },
+     {
+      "contract_id": "C249",
+      "quote": "permit Licensor or its representative to inspect and audit"
+     },
+     {
+      "contract_id": "C243",
+      "quote": "Oklo agrees to provide Equinix with certain information and audit rights"
+     }
+    ],
+    "name": "audit_rights",
+    "observed_in_count": 9,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "energy_power"
+    ],
+    "definition": "Whether the customer receives the best price or terms offered to others.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C243",
+      "quote": "Most Favored Nation Pricing"
+     },
+     {
+      "contract_id": "C244",
+      "quote": "Most Favored Nation"
+     }
+    ],
+    "name": "mfn_clause",
+    "observed_in_count": 2,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "energy_power",
+     "recycling_waste"
+    ],
+    "definition": "Whether one party has a right to match or take a proposed transaction first.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C241",
+      "quote": "ACE Green shall have the first right of refusal"
+     },
+     {
+      "contract_id": "C243",
+      "quote": "we shall have a continuing right of first refusal"
+     },
+     {
+      "contract_id": "C248",
+      "quote": "Aramark shall have a right of first refusal to provide the Services"
+     }
+    ],
+    "name": "rofr",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "consent_required",
+     "termination_right",
+     "survives_change"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking"
+    ],
+    "definition": "What happens to the contract on a merger, sale, or change of control.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C257",
+      "quote": "This Agreement shall survive any sale, merger or change of control"
+     },
+     {
+      "contract_id": "C244",
+      "quote": "Cummins may terminate this Agreement, in whole or in part, if there is a Filtration Change of Control"
+     }
+    ],
+    "name": "change_of_control",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "free_text"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "distribution_resale",
+     "equipment_sale"
+    ],
+    "definition": "Whether assignment needs consent, is freely allowed, or is prohibited.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "EPCM shall not assign or subcontract this Agreement"
+     },
+     {
+      "contract_id": "C252",
+      "quote": "The Parties may not assign their rights and/or obligations under this Agreement."
+     }
+    ],
+    "name": "assignment_restriction",
+    "observed_in_count": 11,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "usd_amount"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "distribution_resale"
+    ],
+    "definition": "The insurance limits a party must maintain.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C249",
+      "quote": "Products Liability including Product recall insurance with limits of at least $2,000,000 per occurrence"
+     },
+     {
+      "contract_id": "C257",
+      "quote": "in a sum no less than $250,000"
+     }
+    ],
+    "name": "insurance_required",
+    "observed_in_count": 7,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "currency_amount"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "distribution_resale",
+     "equipment_sale",
+     "energy_power",
+     "recycling_waste"
+    ],
+    "definition": "Whether the contract imposes confidentiality obligations on either party.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C241",
+      "quote": "Confidential Information which shall not be disclosed to any third-party without the prior written consent of the other Party"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "Confidential Information"
+     }
+    ],
+    "name": "confidentiality",
+    "observed_in_count": 10,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "us_state",
+     "us_federal",
+     "foreign",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "distribution_resale",
+     "equipment_sale",
+     "energy_power",
+     "recycling_waste"
+    ],
+    "definition": "The governing law stated in the contract.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "governed by and construed in accordance with the laws of the State of Idaho"
+     },
+     {
+      "contract_id": "C241",
+      "quote": "This Agreement shall be governed by and construed in accordance with US Law"
+     },
+     {
+      "contract_id": "C260",
+      "quote": "laws of the state in which the Hotel is located"
+     }
+    ],
+    "name": "governing_law",
+    "observed_in_count": 15,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "court",
+     "arbitration",
+     "mediation",
+     "negotiation",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "brand_license_copacking",
+     "equipment_sale"
+    ],
+    "definition": "The dispute-resolution forum and process.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "The seat of the arbitration and location of any hearings shall be Boise, Idaho"
+     },
+     {
+      "contract_id": "C259",
+      "quote": "arbitration in accordance with the American Arbitration Association"
+     },
+     {
+      "contract_id": "C242",
+      "quote": "arbitration in Houston, Texas"
+     }
+    ],
+    "name": "dispute_resolution",
+    "observed_in_count": 10,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "services_management",
+     "equipment_sale"
+    ],
+    "definition": "Whether the contract contains sanctions, export-control, or anti-corruption compliance obligations.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C255",
+      "quote": "Sanctions Laws"
+     },
+     {
+      "contract_id": "C242",
+      "quote": "comply with all Applicable Laws in relation to export and import control and Sanctions"
+     }
+    ],
+    "name": "compliance_sanctions",
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "supplier_owned",
+     "buyer_owned",
+     "mixed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply"
+    ],
+    "definition": "Who owns tooling used to manufacture the product.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C257",
+      "quote": "All Tooling used to manufacture the Products is owned by Seller"
+     },
+     {
+      "contract_id": "C245",
+      "quote": "Supplier owns all Tooling used with regard to Current Products"
+     }
+    ],
+    "name": "tooling_ownership",
+    "observed_in_count": 4,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management",
+     "equipment_sale"
+    ],
+    "definition": "Whether the contract addresses personal-data protection.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C259",
+      "quote": "processing and transfer of any personal data"
+     },
+     {
+      "contract_id": "C255",
+      "quote": "Personal Information"
+     }
+    ],
+    "name": "data_privacy",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "months"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "services_management"
+    ],
+    "definition": "A period during which a party may not solicit the other's employees.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C260",
+      "quote": "Non-solicitation by Owner"
+     },
+     {
+      "contract_id": "C259",
+      "quote": "Non-Solicitation"
+     }
+    ],
+    "name": "non_solicit",
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "duration"
+   }
+  ],
+  "filters": [
+   {
+    "allowed_values": [
+     "goods_supply",
+     "distribution_resale",
+     "services_management",
+     "brand_license_copacking",
+     "energy_power",
+     "recycling_waste",
+     "equipment_sale",
+     "amendment_loi"
+    ],
+    "definition": "The commercial shape of the deal, read from the title, recitals, and operative scope clause.",
+    "how_to_read": "Look at the title and the first scope clause; if the document only changes an existing agreement, classify as amendment_loi.",
+    "name": "transaction_type"
+   },
+   {
+    "allowed_values": [
+     "base_agreement",
+     "amendment",
+     "letter_of_intent",
+     "side_letter"
+    ],
+    "definition": "Whether the document is a full agreement or only changes one.",
+    "how_to_read": "Check the title and whether it refers to an existing Agreement and says it is amended or extended.",
+    "name": "document_role"
+   },
+   {
+    "allowed_values": [
+     "supplier",
+     "buyer",
+     "licensor",
+     "licensee",
+     "owner",
+     "operator",
+     "distributor",
+     "reseller"
+    ],
+    "definition": "The role of the counterparty in the contract.",
+    "how_to_read": "Read the preamble labels such as Supplier, Purchaser, Owner, Operator, Licensor, Licensee.",
+    "name": "counterparty_role"
+   },
+   {
+    "allowed_values": [
+     "battery_recycling",
+     "crypto_mining_hardware",
+     "power_generation",
+     "filtration_products",
+     "semiconductor_distribution",
+     "mortgage_subservicing",
+     "venue_food_services",
+     "bottled_water",
+     "telecom_network_services",
+     "food_manufacturing",
+     "data_mining_hosting",
+     "electric_utility",
+     "medical_products",
+     "pharmaceutical_distribution",
+     "mining_engineering",
+     "bill_pay_software",
+     "syringe_manufacturing",
+     "biotech_contract_manufacturing",
+     "hotel_management"
+    ],
+    "definition": "The industry or product category of the goods or services.",
+    "how_to_read": "Read the recitals, product descriptions, and defined terms such as Products or Services.",
+    "name": "industry_category"
+   },
+   {
+    "allowed_values": [
+     "exclusive",
+     "non_exclusive",
+     "preferred",
+     "rofr",
+     "sole_operator",
+     "not_stated"
+    ],
+    "definition": "Whether the contract grants exclusivity or a similar preference.",
+    "how_to_read": "Search for 'exclusive', 'preferred', 'first right of refusal', 'sole and exclusive'.",
+    "name": "exclusivity_present"
+   },
+   {
+    "allowed_values": [
+     "under_1_year",
+     "1_to_3_years",
+     "3_to_5_years",
+     "5_to_10_years",
+     "over_10_years",
+     "until_completion"
+    ],
+    "definition": "A bucket for the stated initial term.",
+    "how_to_read": "Read the Term section and measure from the Effective Date.",
+    "name": "term_length_bucket"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "USDT",
+     "other_digital_currency",
+     "local_currency",
+     "not_stated"
+    ],
+    "definition": "The stated payment currency.",
+    "how_to_read": "Search the payment clause for dollars, USDT, or another currency.",
+    "name": "currency"
+   },
+   {
+    "allowed_values": [
+     "Delaware",
+     "New York",
+     "California",
+     "Idaho",
+     "South Carolina",
+     "Arizona",
+     "North Dakota",
+     "Texas",
+     "other",
+     "not_stated"
+    ],
+    "definition": "The stated governing law.",
+    "how_to_read": "Read the governing-law clause.",
+    "name": "governing_law_jurisdiction"
+   },
+   {
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "definition": "Whether the filed text contains bracketed redaction markers.",
+    "how_to_read": "Search for [***] or [XXX] or similar markers.",
+    "name": "redaction_present"
+   },
+   {
+    "allowed_values": [
+     "customer_favorable",
+     "supplier_favorable",
+     "balanced",
+     "unclear"
+    ],
+    "definition": "A rough reading of which side the drafting favours.",
+    "how_to_read": "Look at who has unilateral termination, whose liability is capped, and who gives the warranties.",
+    "name": "drafting_bias"
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "example_contract_ids": [
+     "C244",
+     "C245",
+     "C260"
+    ],
+    "explanation": "Several documents are customer- or owner-drafted forms from large purchasers, so they show how a strong buyer writes a supply or management deal rather than how a smaller supplier negotiates one.",
+    "issue": "customer-side forms dominate",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C247",
+     "C250",
+     "C251",
+     "C256"
+    ],
+    "explanation": "Many documents are amendments, not full base agreements, so the original commercial bargain is invisible and only changed terms appear.",
+    "issue": "few full base agreements; many amendments and LOIs",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C241",
+     "C242",
+     "C249",
+     "C255"
+    ],
+    "explanation": "The set mixes recycling, crypto hardware, bottled-water licensing, mining engineering, hotels, and telecom, so no single industry has enough examples to be a reliable benchmark.",
+    "issue": "limited industry depth",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C243",
+     "C255",
+     "C256",
+     "C257"
+    ],
+    "explanation": "Prices, volume schedules, liability caps, and fees are often omitted or put in schedules, so a field can be present but unusable.",
+    "issue": "price and volume schedules redacted or omitted",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C244",
+     "C245",
+     "C260"
+    ],
+    "explanation": "Exclusivity, liability caps, insurance, and pricing are often incorporated by reference to schedules that are not in the filed text.",
+    "issue": "schedules incorporated by reference",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C245",
+     "C249"
+    ],
+    "explanation": "The exclusivity term may sit in a schedule or be defined by the overall term, so two readers could fill the field differently.",
+    "issue": "exclusivity often defined in a schedule",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C242",
+     "C244"
+    ],
+    "explanation": "SEC-filed exhibits are a selected subset of negotiated deals, often filed because they are material or required, not because they are typical.",
+    "issue": "SEC exhibits are selected, not market",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C245",
+     "C260"
+    ],
+    "explanation": "A principal should read these as examples of one bargaining position, not as proof of what a new supplier will accept.",
+    "issue": "drafting party advantage",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C247",
+     "C251"
+    ],
+    "explanation": "An amendment can make a term look standard when it is actually a one-off renegotiation, or hide the original term entirely.",
+    "issue": "amendments show only changed terms",
+    "level": "user"
+   }
+  ],
+  "notes": "Durability is weakly evidenced: only R1111 (C257 and C258) and a few amendments give a later document to compare. Most fields are therefore rated not_enough_evidence with amended_count 0, which should not be read as durability. Redacted values are unknown, not zero: [***] appears frequently for prices, volume schedules, liability caps, fees, and insurance limits. R1805 contains two separate product supply agreements (C244 aftermarket, C245 first-fit), not a base agreement and amendment, so they are counted separately. C250 contains three amendments in one exhibit, so the same term can appear several times in one contract id.",
+  "templates": [
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_services_description",
+       "specifications_and_quality_standards",
+       "purchase_order_mechanism",
+       "territory",
+       "minimum_purchase_commitment",
+       "volume_forecast",
+       "safety_stock",
+       "supply_continuity_obligation",
+       "affiliate_scope"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "contract_term_length",
+       "renewal_type",
+       "renewal_term_length",
+       "nonrenewal_notice_days",
+       "termination_for_breach_cure_days",
+       "termination_for_insolvency",
+       "force_majeure",
+       "post_termination_transition_supply",
+       "effect_of_termination_survival"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "base_price",
+       "price_adjustment_index",
+       "minimum_annual_commitment",
+       "take_or_pay_penalty",
+       "rebate_mechanism",
+       "payment_terms_days",
+       "currency",
+       "taxes_responsibility"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_period",
+       "warranty_remedy",
+       "liability_cap",
+       "consequential_damages_waiver",
+       "indemnity_scope",
+       "ip_ownership",
+       "audit_rights",
+       "insurance_required",
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law",
+       "dispute_resolution",
+       "compliance_sanctions",
+       "tooling_ownership"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "goods_supply"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_services_description",
+       "territory",
+       "inventory_ownership",
+       "exclusivity_status",
+       "brand_license",
+       "specifications_and_quality_standards"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "contract_term_length",
+       "renewal_type",
+       "renewal_term_length",
+       "nonrenewal_notice_days",
+       "termination_for_convenience",
+       "termination_for_breach_cure_days",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "base_price",
+       "discount_from_list",
+       "payment_terms_days",
+       "currency",
+       "taxes_responsibility"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_period",
+       "indemnity_scope",
+       "ip_ownership",
+       "audit_rights",
+       "insurance_required",
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "distribution_resale"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_services_description",
+       "facility_site_list",
+       "capacity_or_demand",
+       "specifications_and_quality_standards",
+       "affiliate_scope",
+       "change_order_process",
+       "local_hiring_goal",
+       "diverse_supplier_requirement"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "contract_term_length",
+       "renewal_type",
+       "renewal_term_length",
+       "nonrenewal_notice_days",
+       "termination_for_convenience",
+       "termination_for_breach_cure_days",
+       "termination_for_insolvency",
+       "suspension_right",
+       "force_majeure",
+       "effect_of_termination_survival",
+       "performance_termination_threshold"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "base_price",
+       "cost_reimbursement",
+       "management_fee",
+       "incentive_fee",
+       "mobilization_fee",
+       "payment_terms_days",
+       "currency",
+       "late_payment_interest",
+       "taxes_responsibility"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_period",
+       "warranty_remedy",
+       "liability_cap",
+       "consequential_damages_waiver",
+       "indemnity_scope",
+       "ip_ownership",
+       "ip_license",
+       "audit_rights",
+       "insurance_required",
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law",
+       "dispute_resolution",
+       "compliance_sanctions",
+       "non_solicit"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "services_management"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_services_description",
+       "exclusivity_status",
+       "exclusivity_term",
+       "territory",
+       "brand_license",
+       "sublicensing_right",
+       "specifications_and_quality_standards"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "contract_term_length",
+       "termination_for_breach_cure_days",
+       "termination_for_insolvency",
+       "sell_off_period",
+       "effect_of_termination_survival"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "royalty_rate",
+       "minimum_royalty",
+       "payment_terms_days",
+       "currency",
+       "late_payment_interest",
+       "taxes_responsibility"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "ip_ownership",
+       "ip_license",
+       "indemnity_scope",
+       "liability_cap",
+       "consequential_damages_waiver",
+       "audit_rights",
+       "insurance_required",
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "brand_license_copacking"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_services_description",
+       "capacity_or_demand",
+       "facility_site_list",
+       "exclusivity_status",
+       "volume_forecast",
+       "specifications_and_quality_standards"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "contract_term_length",
+       "renewal_type",
+       "renewal_term_length",
+       "termination_for_convenience",
+       "force_majeure",
+       "effect_of_termination_survival"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "base_price",
+       "reservation_fee",
+       "payment_terms_days",
+       "currency",
+       "price_adjustment_index"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "rofr",
+       "mfn_clause",
+       "audit_rights",
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law",
+       "dispute_resolution",
+       "liability_cap",
+       "consequential_damages_waiver"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "energy_power"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_services_description",
+       "exclusivity_status",
+       "territory",
+       "facility_site_list"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "contract_term_length",
+       "renewal_type",
+       "renewal_term_length",
+       "termination_for_convenience",
+       "effect_of_termination_survival"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "payment_terms_days",
+       "currency",
+       "taxes_responsibility"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "rofr",
+       "confidentiality",
+       "governing_law",
+       "dispute_resolution",
+       "assignment_restriction"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "recycling_waste"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_services_description",
+       "specifications_and_quality_standards",
+       "purchase_order_mechanism"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "contract_term_length",
+       "force_majeure",
+       "termination_for_insolvency"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "base_price",
+       "prepayment_required",
+       "payment_terms_days",
+       "currency",
+       "late_payment_interest",
+       "taxes_responsibility"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_period",
+       "warranty_remedy",
+       "liability_cap",
+       "consequential_damages_waiver",
+       "ip_ownership",
+       "ip_license",
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law",
+       "dispute_resolution",
+       "compliance_sanctions"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "equipment_sale"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_services_description",
+       "facility_site_list",
+       "exclusivity_status",
+       "rofr"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "contract_term_length",
+       "termination_notice_due_date",
+       "effect_of_termination_survival"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "base_price",
+       "minimum_annual_commitment",
+       "one_time_license_fee",
+       "payment_terms_days",
+       "price_adjustment_cap"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "mfn_clause",
+       "rofr",
+       "audit_rights",
+       "assignment_restriction",
+       "confidentiality",
+       "governing_law"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "amendment_loi"
+   }
+  ],
+  "transaction_types": [
+   {
+    "definition": "A contract for the manufacture and sale of goods, where the buyer orders products and the supplier must meet quality, delivery, and often exclusivity or volume terms.",
+    "example_contract_ids": [
+     "C244",
+     "C245",
+     "C257"
+    ],
+    "name": "goods_supply"
+   },
+   {
+    "definition": "An arrangement under which one party holds, sells, or redistributes another party's products, often with inventory, branding, or fee terms.",
+    "example_contract_ids": [
+     "C246",
+     "C254"
+    ],
+    "name": "distribution_resale"
+   },
+   {
+    "definition": "A contract for ongoing operational, engineering, laboratory, telecom, or management services rather than the sale of goods.",
+    "example_contract_ids": [
+     "C252",
+     "C255",
+     "C260"
+    ],
+    "name": "services_management"
+   },
+   {
+    "definition": "A license of trademarks or technology combined with manufacturing, co-packing, or distribution rights.",
+    "example_contract_ids": [
+     "C249"
+    ],
+    "name": "brand_license_copacking"
+   },
+   {
+    "definition": "A power, electric-service, or energy offtake arrangement, including LOIs for future power purchase agreements.",
+    "example_contract_ids": [
+     "C243",
+     "C253"
+    ],
+    "name": "energy_power"
+   },
+   {
+    "definition": "A services or collaboration agreement for recycling, waste handling, or battery scrap processing.",
+    "example_contract_ids": [
+     "C241"
+    ],
+    "name": "recycling_waste"
+   },
+   {
+    "definition": "A sale of equipment or hardware, often with shipping, warranty, and payment terms attached.",
+    "example_contract_ids": [
+     "C242"
+    ],
+    "name": "equipment_sale"
+   },
+   {
+    "definition": "A letter of intent, amendment, or side document that changes or frames an existing commercial relationship rather than creating a complete new deal.",
+    "example_contract_ids": [
+     "C247",
+     "C248",
+     "C250",
+     "C251",
+     "C256"
+    ],
+    "name": "amendment_loi"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1984 @@
+{
+ "batch": 9,
+ "contract_ids": [
+  "C161",
+  "C162",
+  "C163",
+  "C164",
+  "C165",
+  "C166",
+  "C167",
+  "C168",
+  "C169",
+  "C170",
+  "C171",
+  "C172",
+  "C173",
+  "C174",
+  "C175",
+  "C176",
+  "C177",
+  "C178",
+  "C179",
+  "C180"
+ ],
+ "call": {
+  "label": "B1-batch09",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjh4esm_6c4s9f",
+  "started": "2026-12-11T12:53:05",
+  "seconds": 658.7,
+  "prompt_tokens": 243384,
+  "completion_tokens": 43935,
+  "reasoning_tokens": 32292,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.0463,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B1",
+  "batch": 9,
+  "contracts": 20
+ },
+ "result": {
+  "co_occurrence": [
+   {
+    "contract_count": 5,
+    "example_contract_ids": [
+     "C164",
+     "C167",
+     "C171",
+     "C173",
+     "C177"
+    ],
+    "field_names": [
+     "renewal_mechanism",
+     "non_renewal_notice_period",
+     "renewal_term_length"
+    ],
+    "pattern": "Where a contract auto-renews, it pairs the renewal with an express non-renewal notice period, usually 9-15 months."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C164",
+     "C168",
+     "C169",
+     "C173"
+    ],
+    "field_names": [
+     "termination_for_convenience_right",
+     "termination_charges_or_early_termination_fee"
+    ],
+    "pattern": "A customer convenience-termination right almost always comes with a settlement mechanic (termination charge, cost reimbursement, or purchase option)."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C167",
+     "C171",
+     "C173",
+     "C180"
+    ],
+    "field_names": [
+     "foreground_ip_ownership",
+     "ip_license_to_customer"
+    ],
+    "pattern": "When the customer takes ownership of foreground IP, the supplier simultaneously receives or gives a perpetual license so it can keep operating."
+   },
+   {
+    "contract_count": 5,
+    "example_contract_ids": [
+     "C161",
+     "C167",
+     "C168",
+     "C171",
+     "C173"
+    ],
+    "field_names": [
+     "limitation_of_liability_cap",
+     "supplier_indemnity",
+     "consequential_damages_exclusion"
+    ],
+    "pattern": "Liability caps sit alongside a consequential-damages exclusion, with indemnities carved out of both."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C168",
+     "C177"
+    ],
+    "field_names": [
+     "minimum_volume_or_capacity_commitment",
+     "shortfall_payment"
+    ],
+    "pattern": "Minimum-volume commitments in the set are paired with shortfall or deficiency payments only in the midstream terminaling deal."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C164",
+     "C169",
+     "C171",
+     "C180"
+    ],
+    "field_names": [
+     "audit_rights",
+     "payment_terms_days"
+    ],
+    "pattern": "Audit rights cluster in contracts where charges are time-and-materials, cost-based or unit-rate rather than a single fixed fee."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C164",
+     "C171",
+     "C177"
+    ],
+    "field_names": [
+     "change_of_control_protection",
+     "termination_for_convenience_right"
+    ],
+    "pattern": "Change-of-control termination rights appear where the customer is a regulated or infrastructure buyer and termination is otherwise limited."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C161",
+     "C177"
+    ],
+    "field_names": [
+     "exclusivity_arrangement",
+     "minimum_volume_or_capacity_commitment"
+    ],
+    "pattern": "Dedicated or exclusive capacity tends to be accompanied by minimum capacity commitments."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C161",
+     "C168",
+     "C177"
+    ],
+    "field_names": [
+     "security_interest_or_lien",
+     "supply_assurance_or_business_continuity"
+    ],
+    "pattern": "Supply-continuity protections in these deals are backed by liens, preferred stock or equity pledges."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C164",
+     "C167",
+     "C171",
+     "C173"
+    ],
+    "field_names": [
+     "stated_price_or_rate",
+     "limitation_of_liability_cap"
+    ],
+    "pattern": "Contracts that redact per-unit pricing also tend to redact the liability cap, so both show as frequent redactions."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C168",
+     "C171",
+     "C177"
+    ],
+    "field_names": [
+     "price_adjustment_mechanism",
+     "initial_term_length"
+    ],
+    "pattern": "Long-dated contracts (multi-year to multi-decade) are the ones that carry an index-based price adjustment."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C161",
+     "C168",
+     "C169",
+     "C178"
+    ],
+    "field_names": [
+     "non_solicitation",
+     "publicity_restrictions"
+    ],
+    "pattern": "Non-solicitation and publicity restrictions travel together as a standard protective pair."
+   }
+  ],
+  "fields": [
+   {
+    "allowed_values": [
+     "fixed_price",
+     "unit_rate",
+     "time_and_materials",
+     "cost_reimbursement",
+     "milestone",
+     "index_adjusted",
+     "volume_tiered"
+    ],
+    "amended_count": 4,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "How the supplier is paid: a lump fixed price, a per-unit rate, hourly time and materials, actual costs, completion milestones, an indexed price, or volume-tiered rates. Record every basis the contract uses, as a multi-value field.",
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C168",
+      "quote": "The PO shall specify its Price basis as Firm Fixed Price."
+     },
+     {
+      "contract_id": "C177",
+      "quote": "for the volumes it throughputs at the Terminal of $0.775 per barrel."
+     },
+     {
+      "contract_id": "C169",
+      "quote": "Supplier will invoice and be paid for actual hours charged at labor rates established in the Task Order"
+     }
+    ],
+    "name": "pricing_basis",
+    "observed_in_count": 19,
+    "redaction": "rarely",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "auto_renew",
+     "unilateral_extension_option",
+     "mutual_extension",
+     "year_to_year",
+     "none"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "Whether the agreement renews automatically, is extendable at one party's option, extends only by mutual agreement, rolls year to year, or has no renewal.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C171",
+      "quote": "this Agreement will automatically renew for successive one (1) year terms"
+     },
+     {
+      "contract_id": "C177",
+      "quote": "DKTS shall have a unilateral option to extend this Agreement for an additional period, extending through and including June 30, 2036"
+     },
+     {
+      "contract_id": "C179",
+      "quote": "from year to year thereafter unless terminated on December 31, 2085"
+     }
+    ],
+    "name": "renewal_mechanism",
+    "observed_in_count": 10,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "customer_only",
+     "supplier_only",
+     "either_party",
+     "mutual",
+     "conditional",
+     "not_permitted"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "Who may terminate for convenience (without cause), and whether the right is unconditional, conditional on a phase, or absent. Record 'conditional' if the right depends on a project stage or a payment of settlement costs.",
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C168",
+      "quote": "TerraPower may terminate this Agreement, or any part thereof, at any time for its convenience by giving written notice to Contractor."
+     },
+     {
+      "contract_id": "C164",
+      "quote": "Verizon may, at any time and its sole discretion, terminate Services with respect to any Cell Site(s)."
+     },
+     {
+      "contract_id": "C172",
+      "quote": "Elevance Health may terminate this Agreement or any one or all Statements of Work issued hereunder, in whole or in part, for any or no reason upon three hundred sixty-five (365) days' advance written notice to Supplier."
+     }
+    ],
+    "name": "termination_for_convenience_right",
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "months (integer or range); use 999 for until-terminated agreements"
+    ],
+    "amended_count": 3,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "Stated duration of the initial term from the effective date, in months or as a fixed end date. Record 999 (indefinite) where the contract runs until terminated. Do not count renewal periods.",
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C164",
+      "quote": "The Service Commitment Period for each Cell Site shall initially be seven (7) years from the date of Commercial Service is launched at such Cell Site"
+     },
+     {
+      "contract_id": "C180",
+      "quote": "The term of this Agreement shall commence on the Effective Date and continue in full force and effect for a period of three (3) years"
+     },
+     {
+      "contract_id": "C161",
+      "quote": "The term of this Agreement shall commence on the Effective Date and shall continue until terminated."
+     }
+    ],
+    "name": "initial_term_length",
+    "observed_in_count": 12,
+    "redaction": "often",
+    "section": "term_and_cancellation",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "days (integer)"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "Number of days after an invoice is received that payment is due, per the payment clause (not per statutory or default law). If the contract states only 'net 30' record 30.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C161",
+      "quote": "Payment is due and payable 45 days after the date of receipt of each valid and correct invoice."
+     },
+     {
+      "contract_id": "C180",
+      "quote": "Marker shall pay all undisputed amounts within thirty (30) calendar days of invoice receipt."
+     },
+     {
+      "contract_id": "C167",
+      "quote": "All invoices are payable within thirty (30) days of the date of invoice."
+     }
+    ],
+    "name": "payment_terms_days",
+    "observed_in_count": 8,
+    "redaction": "often",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "supplier_exclusive_to_customer",
+     "customer_non_exclusive",
+     "dedicated_capacity",
+     "customer_exclusive_to_supplier",
+     "not_addressed"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "Any exclusivity or dedication: the supplier agreeing not to sell competing services, the customer agreeing to buy only from it, an express statement that the arrangement is non-exclusive, or assets dedicated to one customer. Pick the primary characterization; note multiple in a text field if present.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C171",
+      "quote": "This Agreement is nonexclusive and does not grant Supplier an exclusive right to provide Elevance Health or its Affiliates with any kind of services"
+     },
+     {
+      "contract_id": "C178",
+      "quote": "This Agreement is not exclusive in any respect"
+     },
+     {
+      "contract_id": "C161",
+      "quote": "during the term of this Agreement, Globalstar will not, nor assist any third party to sell, distribute, market, develop, create, implement, launch, or otherwise offer a Restricted Service"
+     }
+    ],
+    "name": "exclusivity_arrangement",
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "fixed_amount",
+     "fees_paid",
+     "percentage_of_fees",
+     "uncapped",
+     "redacted"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "The measure used for the contractual liability cap: a dollar figure, fees paid in a lookback period, a percentage of fees or profit, or none. Record 'redacted' when the cap is bracketed.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C161",
+      "quote": "in no event will either party's liability for claims arising under this Agreement in connection with the events of any calendar year exceed: (a) $60,000,000 with respect to Partner"
+     },
+     {
+      "contract_id": "C178",
+      "quote": "NEITHER PARTY'S AGGREGATE LIABILITY TO THE OTHER PARTY FOR ANY AND ALL CLAIMS ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT"
+     },
+     {
+      "contract_id": "C168",
+      "quote": "SHALL IN NO EVENT EXCEED AN AMOUNT EQUAL TO (x) IN THE FIRST YEAR OF THE TERM ONLY, FIFTY (50%) PERCENT OF CONTRACTOR'S PROFIT"
+     }
+    ],
+    "name": "liability_cap_basis",
+    "observed_in_count": 9,
+    "redaction": "often",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "supplier_owns",
+     "customer_owns",
+     "jointly_owned",
+     "split_by_derivation",
+     "not_addressed"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "Who owns newly created (foreground) intellectual property made in performing the contract. 'split_by_derivation' means ownership depends on whose background IP the invention derived from.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C171",
+      "quote": "Elevance Health shall be the sole and exclusive owner of all rights in the Deliverables and the Custom IP."
+     },
+     {
+      "contract_id": "C168",
+      "quote": "Contractor reserves all legal rights and retains exclusive ownership of the Work Product"
+     },
+     {
+      "contract_id": "C180",
+      "quote": "Marker shall solely and exclusively own all right, title and interest (including all Intellectual Property) in and to any and (i) all Deliverables"
+     }
+    ],
+    "name": "foreground_ip_ownership",
+    "observed_in_count": 8,
+    "redaction": "often",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "boolean",
+     "plus free text describing carve-outs if present"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "Whether each party excludes indirect, incidental, special, consequential, punitive damages and lost profits, and whether indemnities, confidentiality breaches or gross negligence are carved out.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C168",
+      "quote": "NEITHER PARTY SHALL HAVE ANY LIABILITY WHATSOEVER FOR INDIRECT, CONSEQUENTIAL, EXEMPLARY, SPECIAL OR PUNITIVE DAMAGES"
+     },
+     {
+      "contract_id": "C180",
+      "quote": "IN NO EVENT SHALL EITHER PARTY, ITS DIRECTORS, OFFICERS, EMPLOYEES, AGENTS OR AFFILIATES BE LIABLE TO THE OTHER PARTY FOR ANY LOSS OF PROFIT"
+     },
+     {
+      "contract_id": "C177",
+      "quote": "neither Party shall be liable or responsible to the other Party or such other Party's affiliated Persons for any consequential, punitive, special or exemplary damages"
+     }
+    ],
+    "name": "consequential_damages_exclusion",
+    "observed_in_count": 11,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "boolean"
+   },
+   {
+    "allowed_values": [
+     "delaware",
+     "new_york",
+     "indiana",
+     "texas",
+     "washington",
+     "colorado",
+     "other",
+     "not_specified"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "The state whose law governs the agreement, as named in the governing-law clause.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C171",
+      "quote": "The Agreement shall be governed by and construed in accordance with the laws of the State of Indiana"
+     },
+     {
+      "contract_id": "C168",
+      "quote": "This Agreement shall be interpreted and construed in accordance with the laws of the State of Washington"
+     },
+     {
+      "contract_id": "C177",
+      "quote": "This Agreement shall be subject to and governed by the laws of the State of Texas"
+     }
+    ],
+    "name": "governing_law_state",
+    "observed_in_count": 10,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "litigation",
+     "arbitration",
+     "negotiation_then_litigation",
+     "negotiation_then_arbitration",
+     "not_specified"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "all"
+    ],
+    "definition": "The dispute-resolution path: courts, binding arbitration, or a negotiation/mediation step before one of those. Record the final forum.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C171",
+      "quote": "all disputes that arise from or relate to this Agreement shall be decided exclusively by binding, arbitration under the JAMS Comprehensive Arbitration Rules"
+     },
+     {
+      "contract_id": "C173",
+      "quote": "the matter shall be submitted to arbitration for resolution. Arbitration will be initiated by filing a demand at the New York, New York regional office of the American Arbitration Association"
+     },
+     {
+      "contract_id": "C177",
+      "quote": "shall be resolved through the use of binding arbitration using three arbitrators"
+     }
+    ],
+    "name": "dispute_resolution_mechanism",
+    "observed_in_count": 10,
+    "redaction": "rarely",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   }
+  ],
+  "filters": [
+   {
+    "allowed_values": [
+     "satellite_services",
+     "managed_network_services",
+     "transition_services",
+     "asic_development_supply",
+     "nuclear_fuel_supply",
+     "engineering_manufacturing_services",
+     "healthcare_technology_services",
+     "contract_manufacturing",
+     "marketing_services",
+     "clinical_documentation_services",
+     "midstream_terminalling",
+     "technology_reseller",
+     "wholesale_power_supply",
+     "biomanufacturing_services"
+    ],
+    "definition": "The deal type, assigned from what the supplier is providing and how the agreement is structured.",
+    "how_to_read": "Read the recitals, scope article and title; classify by the supplier's core deliverable (satellite service, manufacturing, fuel supply, etc.) and by whether the document is a master agreement, an order, or an amendment.",
+    "name": "transaction_type"
+   },
+   {
+    "allowed_values": [
+     "amendment",
+     "confirmation",
+     "original",
+     "amended_and_restated"
+    ],
+    "definition": "Whether the document is an original agreement, an amendment, a confirming/clarification letter, or an amended and restated agreement.",
+    "how_to_read": "Look at the title ('Amendment No.', 'First Amendment', 'Confirming Agreement', 'Second Amended and Restated') and at the recitals referring to a prior agreement.",
+    "name": "document_role"
+   },
+   {
+    "allowed_values": [
+     "master",
+     "order_or_sow",
+     "schedule_or_exhibit",
+     "standalone"
+    ],
+    "definition": "Whether the document is a master framework, an order/statement of work under a master, a schedule/exhibit, or a standalone contract.",
+    "how_to_read": "Check whether it says 'under the Key Terms Agreement' or 'Task Order', whether it is a Master Agreement, and whether it refers to incorporated SOWs.",
+    "name": "agreement_level"
+   },
+   {
+    "allowed_values": [
+     "supplier",
+     "customer",
+     "both_or_affiliate"
+    ],
+    "definition": "Which side of the deal the document primarily protects, judged from who drafts obligations and who receives protections.",
+    "how_to_read": "Look at who must perform (supplier) versus who must pay and who gets acceptance, audit, termination and IP assignment rights (customer); many drafts heavily favor the customer.",
+    "name": "filers_side_of_deal"
+   },
+   {
+    "allowed_values": [
+     "satellite_and_aerospace",
+     "telecom",
+     "semiconductor",
+     "nuclear_and_energy",
+     "healthcare",
+     "manufacturing",
+     "software_and_technology",
+     "biotechnology",
+     "other"
+    ],
+    "definition": "Industry of the goods or services being supplied.",
+    "how_to_read": "Infer from the subject matter in the recitals and definitions (satellites, ASICs, uranium enrichment, cell therapy, terminaling, etc.).",
+    "name": "industry_sector"
+   },
+   {
+    "allowed_values": [
+     "goods",
+     "services",
+     "hybrid"
+    ],
+    "definition": "Whether the supplier delivers physical goods, performs services, or both.",
+    "how_to_read": "Check the scope clause and whether there are shipping terms, hardware definitions or service levels.",
+    "name": "goods_or_services"
+   },
+   {
+    "allowed_values": [
+     "days (integer)"
+    ],
+    "definition": "Stated initial term in months for banding into short, medium, long and indefinite deals.",
+    "how_to_read": "Read the term clause and convert years to months; use 999 for until-terminated agreements.",
+    "name": "term_length_months"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the contract contains a minimum purchase, minimum throughput or reserved-capacity commitment.",
+    "how_to_read": "Search for 'minimum', 'committed quantity', 'take or pay', 'shortfall' and 'capacity commitment'.",
+    "name": "has_minimum_commitment"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the contract grants exclusivity or dedicates assets to one party.",
+    "how_to_read": "Search for 'exclusive', 'exclusively', 'dedicated', 'shall not sell' and 'non-exclusive'.",
+    "name": "has_exclusivity"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the contract states an aggregate liability cap.",
+    "how_to_read": "Search 'Limitation of Liability', 'aggregate liability', 'shall not exceed'.",
+    "name": "has_liability_cap"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the text contains redaction markers ([*], [**], [***], ****).",
+    "how_to_read": "Scan for bracketed asterisks or 'certain information has been excluded' notices.",
+    "name": "has_redactions"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "EUR",
+     "RMB",
+     "EUR_or_RMB_permitted",
+     "not_specified"
+    ],
+    "definition": "Currency of payment named in the agreement.",
+    "how_to_read": "Read the payment and price clauses for 'United States dollars' or other currency references.",
+    "name": "currency"
+   },
+   {
+    "allowed_values": [
+     "delaware",
+     "new_york",
+     "indiana",
+     "texas",
+     "washington",
+     "colorado",
+     "other",
+     "not_specified"
+    ],
+    "definition": "Governing law of the agreement.",
+    "how_to_read": "Read the governing law/dispute resolution section.",
+    "name": "governing_law_state"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the document is part of a multi-document relationship (an amendment, order or restatement that refers to a parent agreement).",
+    "how_to_read": "Check the recitals for a named prior agreement, or the title for 'Amendment', 'SOW' or 'Amended and Restated'.",
+    "name": "is_part_of_relationship"
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "example_contract_ids": [
+     "C161",
+     "C168",
+     "C175"
+    ],
+    "explanation": "The set is dominated by large public companies and long-dated infrastructure or technology deals; ordinary mid-market supply contracts for simple goods are almost absent. This skews any 'typical' term toward long terms, heavy protections and complex schedules.",
+    "issue": "Large-company, capital-intensive deals over-represented",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C165",
+     "C169",
+     "C171",
+     "C177"
+    ],
+    "explanation": "Several documents are master agreements, transition services agreements or amendments, not full standalone supply contracts. Their economic terms live in statements of work or schedules that are not in the set.",
+    "issue": "Master agreements and amendments without their orders",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C175"
+    ],
+    "explanation": "One document is a press release announcing a contract, not the contract itself, so it contributes no operative terms and should be excluded from term statistics.",
+    "issue": "Press release included as if it were a contract",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C161",
+     "C164",
+     "C171",
+     "C173"
+    ],
+    "explanation": "Where one party is much larger, the document is usually drafted by that party and gives it acceptance, audit, termination, IP assignment and indemnity advantages. Reading these as neutral 'market' terms overstates customer-favorable positions.",
+    "issue": "Drafts favour the larger or customer side",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C164",
+     "C167",
+     "C171",
+     "C173"
+    ],
+    "explanation": "Per-unit prices, liability caps, volume commitments, insurance limits and cure periods are frequently bracketed. A principal cannot tell from the document whether a term is standard or negotiated away.",
+    "issue": "Economics and risk limits are heavily redacted",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C162",
+     "C166",
+     "C170",
+     "C172"
+    ],
+    "explanation": "Several amendments redact exactly what they changed, leaving only headings like 'Amendment to Section 6 (Warranties) [***]'. Durability ratings for those terms rest on the fact of amendment, not on the content.",
+    "issue": "Amendments redact the substance of the change",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C171",
+     "C173",
+     "C180"
+    ],
+    "explanation": "Quality obligations, pricing schedules and product specifications are often in separate quality agreements, statements of work or price schedules referenced but not included. Those terms will read as absent rather than as 'handled elsewhere'.",
+    "issue": "Quality, pricing and specifications deferred to other documents",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C161",
+     "C168",
+     "C177"
+    ],
+    "explanation": "Terms such as preferred stock, liens, pledges and capital-recovery mechanics are drafted bespoke and are hard to code into a common schema; they will understate how much protection sophisticated buyers actually obtain.",
+    "issue": "Bespoke structural protections resist categorization",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C164",
+     "C171",
+     "C173"
+    ],
+    "explanation": "Public companies file only contracts they deem material, and they file the version that protects them. A new supplier should not assume the filed draft is what the counterparty would sign or that the economics are typical.",
+    "issue": "Filed contracts are selected for materiality and advantage",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C161",
+     "C168",
+     "C177",
+     "C179"
+    ],
+    "explanation": "Related-party or utility-style agreements with very long terms and unusual structures can look like 'market' norms if counted equally with ordinary commercial supply deals. A principal should weight by deal type, not raw frequency.",
+    "issue": "Long-term and related-party deals look like market",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C162",
+     "C163",
+     "C174",
+     "C176"
+    ],
+    "explanation": "A principal may read an amendment as evidence that a term is unstable, when it is often only a commercial renegotiation of fees or term. Durability ratings should be read together with what the amendment actually redacts.",
+    "issue": "Amendments imply instability that may not exist",
+    "level": "user"
+   }
+  ],
+  "notes": "In fields.applies_to, [\"all\"] means every transaction type. Counts are of the 20 documents supplied (C161-C180) and treat a term as observed only where its text is readable; heavily redacted documents therefore undercount. C175 is a press release rather than an executed contract and should be excluded from term statistics. Bracketed values ([*], [**], [***], ****) are unknown and should be stored as null with a redaction flag, never imputed. Amendments in the set (C163, C166, C170, C172, C176, C179) mostly change fees, term, services, payment, warranties and insurance; they rarely touch liability caps, exclusivity or IP ownership, so 'durable' ratings there rest on limited evidence. Order-of-precedence clauses matter: task orders and SOWs usually override the master agreement (C169, C173, C177), so a master-agreement term may not govern a specific order. Several documents embed multiple agreements (C173 contains six amendments; C161 is a conformed copy reflecting amendments through September 7, 2022), so one document can contain both base and amended terms; code the latest effective text and record the amendment separately.",
+  "templates": [
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "goods_or_services_classification",
+       "performance_territory",
+       "exclusivity_arrangement",
+       "minimum_volume_or_capacity_commitment",
+       "forecast_process",
+       "specifications_governing_quality",
+       "service_levels",
+       "acceptance_testing",
+       "change_order_process"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "non_renewal_notice_period",
+       "termination_for_convenience_right",
+       "convenience_termination_notice_period",
+       "termination_for_breach_cure_period",
+       "termination_charges_or_early_termination_fee",
+       "termination_transition_assistance",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "price_adjustment_mechanism",
+       "payment_terms_days",
+       "minimum_purchase_or_take_or_pay",
+       "currency",
+       "tax_allocation",
+       "invoice_dispute_process"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "limitation_of_liability_cap",
+       "consequential_damages_exclusion",
+       "supplier_indemnity",
+       "foreground_ip_ownership",
+       "supply_assurance_or_business_continuity",
+       "security_interest_or_lien",
+       "audit_rights",
+       "insurance_required",
+       "change_of_control_protection",
+       "assignment_restrictions",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "satellite_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "performance_territory",
+       "exclusivity_arrangement",
+       "forecast_process",
+       "specifications_governing_quality",
+       "service_levels",
+       "acceptance_testing",
+       "subcontracting_terms",
+       "change_order_process",
+       "customer_furnished_materials"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "renewal_term_length",
+       "non_renewal_notice_period",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "insolvency_termination_right",
+       "termination_charges_or_early_termination_fee",
+       "termination_transition_assistance",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "payment_terms_days",
+       "tax_allocation",
+       "invoice_dispute_process"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "limitation_of_liability_cap",
+       "supplier_indemnity",
+       "audit_rights",
+       "insurance_required",
+       "supply_assurance_or_business_continuity",
+       "assignment_restrictions",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "managed_network_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "subcontracting_terms",
+       "change_order_process"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "force_majeure",
+       "termination_transition_assistance"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "payment_terms_days",
+       "invoice_dispute_process",
+       "markup_on_pass_through_costs"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "limitation_of_liability_cap",
+       "supplier_indemnity",
+       "foreground_ip_ownership",
+       "audit_rights",
+       "assignment_restrictions",
+       "governing_law_state"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "transition_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "goods_or_services_classification",
+       "forecast_process",
+       "specifications_governing_quality",
+       "acceptance_testing",
+       "subcontracting_terms",
+       "change_order_process",
+       "customer_furnished_materials"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "non_renewal_notice_period",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "termination_charges_or_early_termination_fee",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "payment_terms_days",
+       "nre_or_one_time_charges",
+       "volume_based_pricing_or_discount",
+       "currency",
+       "tax_allocation"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "warranty_duration",
+       "limitation_of_liability_cap",
+       "consequential_damages_exclusion",
+       "supplier_indemnity",
+       "foreground_ip_ownership",
+       "ip_license_to_customer",
+       "background_ip_retained",
+       "supply_assurance_or_business_continuity",
+       "assignment_restrictions",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "asic_development_supply"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "minimum_volume_or_capacity_commitment",
+       "forecast_process",
+       "specifications_governing_quality",
+       "acceptance_testing",
+       "subcontracting_terms",
+       "change_order_process",
+       "customer_furnished_materials"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "termination_transition_assistance",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "price_adjustment_mechanism",
+       "payment_terms_days",
+       "minimum_purchase_or_take_or_pay",
+       "currency",
+       "tax_allocation"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "warranty_duration",
+       "limitation_of_liability_cap",
+       "consequential_damages_exclusion",
+       "supplier_indemnity",
+       "foreground_ip_ownership",
+       "ip_license_to_customer",
+       "audit_rights",
+       "insurance_required",
+       "security_interest_or_lien",
+       "right_of_first_refusal_or_participation",
+       "assignment_restrictions",
+       "regulatory_compliance_covenants",
+       "export_control_obligations",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "nuclear_fuel_supply"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "specifications_governing_quality",
+       "acceptance_testing",
+       "subcontracting_terms",
+       "change_order_process",
+       "customer_furnished_materials"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "insolvency_termination_right",
+       "termination_transition_assistance",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "payment_terms_days",
+       "currency",
+       "tax_allocation",
+       "markup_on_pass_through_costs"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "limitation_of_liability_cap",
+       "customer_indemnity",
+       "foreground_ip_ownership",
+       "background_ip_retained",
+       "audit_rights",
+       "insurance_required",
+       "non_solicitation",
+       "publicity_restrictions",
+       "assignment_restrictions",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "engineering_manufacturing_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "exclusivity_arrangement",
+       "service_levels",
+       "acceptance_testing",
+       "subcontracting_terms",
+       "change_order_process"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "renewal_term_length",
+       "non_renewal_notice_period",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "change_of_control_termination_right",
+       "termination_transition_assistance",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "price_increase_cap",
+       "payment_terms_days",
+       "currency",
+       "tax_allocation"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "limitation_of_liability_cap",
+       "consequential_damages_exclusion",
+       "supplier_indemnity",
+       "customer_indemnity",
+       "foreground_ip_ownership",
+       "ip_license_to_customer",
+       "audit_rights",
+       "insurance_required",
+       "most_favored_customer",
+       "change_of_control_protection",
+       "supply_assurance_or_business_continuity",
+       "data_protection_obligations",
+       "assignment_restrictions",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "healthcare_technology_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "goods_or_services_classification",
+       "forecast_process",
+       "specifications_governing_quality",
+       "acceptance_testing",
+       "customer_furnished_materials"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "renewal_term_length",
+       "non_renewal_notice_period",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "termination_charges_or_early_termination_fee",
+       "termination_transition_assistance"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "payment_terms_days",
+       "nre_or_one_time_charges",
+       "volume_based_pricing_or_discount",
+       "currency",
+       "tax_allocation",
+       "invoice_dispute_process"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "warranty_duration",
+       "limitation_of_liability_cap",
+       "consequential_damages_exclusion",
+       "supplier_indemnity",
+       "foreground_ip_ownership",
+       "ip_license_to_customer",
+       "audit_rights",
+       "insurance_required",
+       "supply_assurance_or_business_continuity",
+       "publicity_restrictions",
+       "assignment_restrictions",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "contract_manufacturing"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "assignment_restrictions",
+       "governing_law_state"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "marketing_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "performance_territory"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "termination_for_convenience_right",
+       "termination_transition_assistance"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "payment_terms_days"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "assignment_restrictions",
+       "governing_law_state"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "clinical_documentation_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "exclusivity_arrangement",
+       "minimum_volume_or_capacity_commitment",
+       "specifications_governing_quality"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "renewal_term_length",
+       "non_renewal_notice_period",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "insolvency_termination_right",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "price_adjustment_mechanism",
+       "payment_terms_days",
+       "minimum_purchase_or_take_or_pay",
+       "shortfall_payment",
+       "currency",
+       "tax_allocation",
+       "capital_expenditure_recovery",
+       "ancillary_or_storage_fees"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "limitation_of_liability_cap",
+       "consequential_damages_exclusion",
+       "supplier_indemnity",
+       "customer_indemnity",
+       "audit_rights",
+       "insurance_required",
+       "assignment_restrictions",
+       "security_interest_or_lien",
+       "supply_assurance_or_business_continuity",
+       "change_of_control_protection",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "midstream_terminalling"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "performance_territory",
+       "exclusivity_arrangement"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "force_majeure"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "payment_terms_days",
+       "late_payment_interest",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "limitation_of_liability_cap",
+       "consequential_damages_exclusion",
+       "supplier_indemnity",
+       "audit_rights",
+       "non_solicitation",
+       "assignment_restrictions",
+       "governing_law_state"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "technology_reseller"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "non_renewal_notice_period"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "wholesale_power_supply"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "scope_of_services",
+       "specifications_governing_quality",
+       "acceptance_testing",
+       "subcontracting_terms",
+       "change_order_process",
+       "customer_furnished_materials"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_length",
+       "renewal_mechanism",
+       "termination_for_convenience_right",
+       "termination_for_breach_cure_period",
+       "insolvency_termination_right",
+       "termination_transition_assistance"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_basis",
+       "stated_price_or_rate",
+       "payment_terms_days",
+       "late_payment_interest",
+       "currency",
+       "tax_allocation"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_provided",
+       "limitation_of_liability_cap",
+       "consequential_damages_exclusion",
+       "supplier_indemnity",
+       "customer_indemnity",
+       "foreground_ip_ownership",
+       "ip_license_to_customer",
+       "background_ip_retained",
+       "audit_rights",
+       "insurance_required",
+       "publicity_restrictions",
+       "assignment_restrictions",
+       "regulatory_compliance_covenants",
+       "data_protection_obligations",
+       "governing_law_state",
+       "dispute_resolution_mechanism"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "biomanufacturing_services"
+   }
+  ],
+  "transaction_types": [
+   {
+    "definition": "A supplier builds and operates a satellite constellation and provides managed connectivity to a customer, typically in phases (feasibility, build, service) with customer elections to proceed.",
+    "example_contract_ids": [
+     "C161",
+     "C162",
+     "C163"
+    ],
+    "name": "satellite_services"
+   },
+   {
+    "definition": "A vendor builds, installs, tests and maintains a wireless network at cell sites for a carrier, which pays monthly recurring costs over a per-site service commitment.",
+    "example_contract_ids": [
+     "C164"
+    ],
+    "name": "managed_network_services"
+   },
+   {
+    "definition": "One company provides services to another for a limited period after a separation or carve-out, under a master agreement plus service schedules.",
+    "example_contract_ids": [
+     "C165",
+     "C166"
+    ],
+    "name": "transition_services"
+   },
+   {
+    "definition": "A customer pays non-recurring engineering for a custom chip and then buys production units from the developer under forecast-driven purchase orders.",
+    "example_contract_ids": [
+     "C167"
+    ],
+    "name": "asic_development_supply"
+   },
+   {
+    "definition": "A buyer commits to purchase enriched uranium product over a multi-year term at an indexed price, with delivery quantities set annually.",
+    "example_contract_ids": [
+     "C168"
+    ],
+    "name": "nuclear_fuel_supply"
+   },
+   {
+    "definition": "A master agreement under which the customer issues task orders for engineering, design and manufacturing of hardware, priced by time and materials or fixed price.",
+    "example_contract_ids": [
+     "C169",
+     "C170"
+    ],
+    "name": "engineering_manufacturing_services"
+   },
+   {
+    "definition": "A health plan engages a technology supplier to deliver healthcare-related technology services under statements of work, subject to health-data regulation.",
+    "example_contract_ids": [
+     "C171",
+     "C172"
+    ],
+    "name": "healthcare_technology_services"
+   },
+   {
+    "definition": "A manufacturer assembles customer-designed products from customer specifications and consigned components, with the customer owning tooling and materials.",
+    "example_contract_ids": [
+     "C173"
+    ],
+    "name": "contract_manufacturing"
+   },
+   {
+    "definition": "A company engages a marketing firm for investor-awareness or promotional services, often compensated partly in equity.",
+    "example_contract_ids": [
+     "C174"
+    ],
+    "name": "marketing_services"
+   },
+   {
+    "definition": "A health system engages a vendor for remote clinical documentation or scribing services under statements of work.",
+    "example_contract_ids": [
+     "C176"
+    ],
+    "name": "clinical_documentation_services"
+   },
+   {
+    "definition": "A terminal or pipeline operator provides throughput, storage and ancillary services to a shipper, which pays unit fees and may owe shortfall payments against minimum commitments.",
+    "example_contract_ids": [
+     "C177"
+    ],
+    "name": "midstream_terminalling"
+   },
+   {
+    "definition": "A technology vendor appoints a partner to market and resell its hardware, software and services to customers in a territory, typically non-exclusively.",
+    "example_contract_ids": [
+     "C178"
+    ],
+    "name": "technology_reseller"
+   },
+   {
+    "definition": "An electric membership corporation buys wholesale electric power from a generation cooperative over a very long term with rolling notice termination.",
+    "example_contract_ids": [
+     "C179"
+    ],
+    "name": "wholesale_power_supply"
+   },
+   {
+    "definition": "A biotech engages a contract manufacturer to produce cell-based drug product under work orders, with a quality agreement and IP assignments.",
+    "example_contract_ids": [
+     "C180"
+    ],
+    "name": "biomanufacturing_services"
+   }
+  ]
+ }
+}

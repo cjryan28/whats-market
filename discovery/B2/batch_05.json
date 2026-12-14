@@ -1,0 +1,848 @@
+{
+ "batch": 5,
+ "contract_ids": [
+  "C081",
+  "C082",
+  "C083",
+  "C084",
+  "C085",
+  "C086",
+  "C087",
+  "C088",
+  "C089",
+  "C090",
+  "C091",
+  "C092",
+  "C093",
+  "C094",
+  "C095",
+  "C096",
+  "C097",
+  "C098",
+  "C099",
+  "C100"
+ ],
+ "call": {
+  "label": "B2-batch05",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjlk0ti_yn68b6",
+  "started": "2026-12-11T14:59:54",
+  "seconds": 496.1,
+  "prompt_tokens": 200996,
+  "completion_tokens": 35792,
+  "reasoning_tokens": 31143,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.038,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B2",
+  "batch": 5,
+  "contracts": 20
+ },
+ "result": {
+  "co_occurrence": [
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C087",
+     "C097",
+     "C100"
+    ],
+    "field_names": [
+     "initial_term",
+     "minimum_purchase_or_take_or_pay",
+     "price_escalation"
+    ],
+    "pattern": "Long contracts (10+ years or open-ended) pair a binding minimum purchase or take-or-pay obligation with a price escalator (CPI, PPI or index formula), so the principal carries a long-dated floor on spend that rises over time."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C090",
+     "C091",
+     "C098"
+    ],
+    "field_names": [
+     "customer_owned_equipment",
+     "deposit_amount",
+     "minimum_purchase_or_take_or_pay"
+    ],
+    "pattern": "Hosting arrangements where the customer owns the equipment (miners) almost always combine a refundable deposit, a minimum monthly fee and a reconciliation/settlement mechanism."
+   },
+   {
+    "contract_count": 8,
+    "example_contract_ids": [
+     "C081",
+     "C092",
+     "C097",
+     "C100"
+    ],
+    "field_names": [
+     "consequential_damages_exclusion",
+     "liability_cap"
+    ],
+    "pattern": "A cap on liability appears together with an exclusion of consequential damages; the cap is usually expressed as fees paid in a prior 12-month period, but occasionally as a fixed figure (C081: $2M) or as a percentage of amounts received (C087: lesser of $50M or 1%)."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C090",
+     "C092",
+     "C098"
+    ],
+    "field_names": [
+     "service_level_target",
+     "credits_and_rebates"
+    ],
+    "pattern": "Where a quantified uptime or availability target exists, a service credit or rebate for missed targets exists alongside it."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C083",
+     "C089",
+     "C091",
+     "C092"
+    ],
+    "field_names": [
+     "indemnification_scope",
+     "insurance_requirements"
+    ],
+    "pattern": "Indemnification obligations are usually backed by an insurance covenant (general liability, product liability or professional cover)."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C091",
+     "C098"
+    ],
+    "field_names": [
+     "termination_for_convenience_right",
+     "termination_compensation"
+    ],
+    "pattern": "Where either party can terminate for convenience mid-term, the terminating party must pay the non-terminating party one month of the theoretical fee."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C081",
+     "C100"
+    ],
+    "field_names": [
+     "assignment_restrictions",
+     "change_of_control"
+    ],
+    "pattern": "Restrictions on assignment are paired with a change-of-control provision: either change of control is carved out of the assignment bar (C081) or it is an express termination right for the counterparty (C100)."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C083",
+     "C087",
+     "C097"
+    ],
+    "field_names": [
+     "exclusivity_arrangement",
+     "initial_term"
+    ],
+    "pattern": "Genuinely exclusive arrangements (exclusive supplier, exclusive strategic partner, 100% requirements) come with long or open-ended terms, in contrast to non-exclusive distribution or IT services deals, which are annual and renewable."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C090",
+     "C091",
+     "C095"
+    ],
+    "field_names": [
+     "warranty_disclaimer",
+     "service_level_target"
+    ],
+    "pattern": "Service contracts that accept an uptime or performance target often simultaneously disclaim all warranties, so the SLA credit is the customer's only performance remedy."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C086",
+     "C099"
+    ],
+    "field_names": [
+     "governing_law",
+     "amendment_scope"
+    ],
+    "pattern": "Amendments typically change one narrow point (a jurisdiction of formation, the identity of authorized representatives) and expressly ratify everything else."
+   }
+  ],
+  "fields": [],
+  "filters": [
+   {
+    "allowed_values": [
+     "supply",
+     "technology_and_it_services",
+     "hosting_and_colocation",
+     "distribution",
+     "strategic_partnership",
+     "outsourced_services",
+     "amendment"
+    ],
+    "definition": "The commercial structure of the document, read from its title, recitals and operative clauses.",
+    "how_to_read": "Read the title and the first recital; if the document is titled 'Amendment No. X to ...', tag amendment plus the underlying type from the base agreement's title recited in the preamble.",
+    "name": "transaction_type"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the document amends, restates or supplements an earlier agreement rather than creating rights afresh.",
+    "how_to_read": "Title begins 'Amendment', 'Amendment and Restatement' or the preamble references an earlier agreement 'as amended'.",
+    "name": "is_amendment"
+   },
+   {
+    "allowed_values": [
+     "base_agreement",
+     "amendment",
+     "amended_and_restated",
+     "master_agreement",
+     "statement_of_work",
+     "order_form"
+    ],
+    "definition": "Where the document sits in the life of the relationship, inferred from its own text and relationship id.",
+    "how_to_read": "From the title and preamble ('as amended through the date hereof', 'entered into ... dated as of August 17, 2018 (as amended ...)'), and from whether it references another agreement as the operative document.",
+    "name": "document_role"
+   },
+   {
+    "allowed_values": [
+     "supplier_host",
+     "customer_client",
+     "distributor",
+     "licensor",
+     "licensee",
+     "amendment_only"
+    ],
+    "definition": "The role the registrant or its named subsidiary plays in the deal.",
+    "how_to_read": "Match the registrant name in the parties recital against the defined terms ('Supplier', 'Host', 'Client', 'Company', 'Distributor', 'Parent').",
+    "name": "registrant_role"
+   },
+   {
+    "allowed_values": [
+     "aviation_engines",
+     "aerospace_manufacturing",
+     "bitcoin_mining_and_hosting",
+     "pharmaceutical_supply",
+     "clinical_research_software",
+     "it_services",
+     "solar_distribution",
+     "mortgage_servicing",
+     "lng_construction",
+     "nuclear_smr",
+     "gpu_compute_and_ai",
+     "hardware_resale",
+     "fintech_technology_services"
+    ],
+    "definition": "The industry of the goods or services, read from the product descriptions and the parties.",
+    "how_to_read": "From the defined terms for the product or service (e.g. 'Engines', 'Hosted Servers', 'sodium hyaluronate', 'Products' meaning solar modules) and from the parties' business descriptions.",
+    "name": "industry_sector"
+   },
+   {
+    "allowed_values": [
+     "Delaware",
+     "New York",
+     "Texas",
+     "California",
+     "Pennsylvania",
+     "Minnesota",
+     "Ontario",
+     "not_stated"
+    ],
+    "definition": "The governing law named in the contract.",
+    "how_to_read": "Search for 'governed by', 'construed in accordance with the laws of' and record the state or province; mark not_stated if the document is an amendment that inherits the base agreement's law.",
+    "name": "governing_law"
+   },
+   {
+    "allowed_values": [
+     "courts",
+     "arbitration",
+     "courts_after_escalation",
+     "not_stated"
+    ],
+    "definition": "The dispute-resolution mechanism.",
+    "how_to_read": "Look for 'exclusive jurisdiction', 'arbitration', 'AAA', 'JAMS', 'LCIA', or an executive-escalation ladder before litigation.",
+    "name": "dispute_mechanism"
+   },
+   {
+    "allowed_values": [
+     "never",
+     "sometimes",
+     "heavily"
+    ],
+    "definition": "How much of the document's economic and technical content is redacted.",
+    "how_to_read": "Count bracketed markers such as [***], [**], [*], [...***...], [ ], and 'CONFIDENTIAL PORTION HAS BEEN OMITTED'; 'heavily' if whole articles, schedules or appendices are redacted.",
+    "name": "redaction_level"
+   },
+   {
+    "allowed_values": [
+     "english",
+     "english_and_other"
+    ],
+    "definition": "Language of the document.",
+    "how_to_read": "C082 prints the same clauses in English and Chinese; all others are English only.",
+    "name": "document_language"
+   },
+   {
+    "allowed_values": [
+     "US dollars",
+     "Canadian dollars",
+     "other"
+    ],
+    "definition": "Currency of payments.",
+    "how_to_read": "Look for '$', 'US$', 'US Dollars', 'Canadian dollars' or an express currency definition clause.",
+    "name": "currency"
+   },
+   {
+    "allowed_values": [
+     "under_12_months",
+     "12_to_24_months",
+     "25_to_36_months",
+     "over_36_months",
+     "open_ended_or_perpetual",
+     "not_stated"
+    ],
+    "definition": "Length of the stated initial term.",
+    "how_to_read": "From the term clause or, for agreements with per-service terms, the longest stated service term; for evergreen agreements mark open_ended_or_perpetual.",
+    "name": "term_length_bucket"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether prices, rates, credits or fees appear as numbers in the document.",
+    "how_to_read": "Check whether any of the pricing fields contain a figure rather than a redaction marker.",
+    "name": "pricing_disclosed"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the operative commercial terms live in an order form, SOW, appendix or incorporated price list rather than the body.",
+    "how_to_read": "Look for 'set forth on Schedule A', 'as set forth in the applicable Service Order', 'attached hereto as Exhibit A' together with a schedule that is redacted or missing.",
+    "name": "has_order_form_or_sow"
+   },
+   {
+    "allowed_values": [
+     "direct",
+     "affiliate_involved",
+     "third_party_reseller"
+    ],
+    "definition": "Whether the deal runs between the named parties directly or through affiliates or resellers.",
+    "how_to_read": "From the parties recital and any 'Affiliates' definition; Dell's CTS, for instance, covers purchases through authorized resellers.",
+    "name": "purchase_channel"
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "example_contract_ids": [
+     "C083",
+     "C096",
+     "C097"
+    ],
+    "explanation": "Every document is an SEC exhibit filed by a public registrant, and many are the counterparty's standard form (Dell's Commercial Terms of Sale, IAE's engine support agreement, Taylor's IT services form). Small suppliers, private companies and startup-to-startup deals are absent.",
+    "issue": "Only public-company filings are represented",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C090",
+     "C091",
+     "C098"
+    ],
+    "explanation": "Three of the twenty documents concern bitcoin mining or hosting, and two more concern digital assets or fintech technology, because the filers are in that sector. A principal in a more traditional industry may over-weight hosting-style terms.",
+    "issue": "Crypto and data-centre hosting is over-represented relative to the wider economy",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C085",
+     "C088",
+     "C094",
+     "C099"
+    ],
+    "explanation": "Several documents are narrow amendments (a jurisdiction fix, an authorized-representatives update, an SLA reinstatement) rather than full agreements, and their base agreements are not in the set. Relationship-stage terms such as renegotiation dynamics can only be glimpsed.",
+    "issue": "Most documents are master agreements or amendments without their base agreement",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C083",
+     "C096",
+     "C095"
+    ],
+    "explanation": "In the supplier-drafted forms the supplier disclaims warranties, caps liability low, requires customer indemnities and reserves price-change rights; in customer-drafted forms (C098, C100) the customer extracts strict hashrate-theft liability, delay compensation and access rights. A principal reading a single example may mistake one side's leverage for market practice.",
+    "issue": "Drafting favour depends on who filed",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C083",
+     "C088",
+     "C094",
+     "C097",
+     "C099",
+     "C100"
+    ],
+    "explanation": "Prices, rates, credits, payment periods, warranty periods and whole schedules are frequently replaced with [***] or [**]. The tool will report presence and structure reliably but not values for these fields.",
+    "issue": "Pricing is routinely redacted",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C092",
+     "C093",
+     "C096",
+     "C097"
+    ],
+    "explanation": "The SOW with the budget appears only in C093, Dell's Exhibit A says 'To be attached', and the Quality Agreement referenced in C097 is not filed. Fields such as unit_price will therefore be missing for reasons unrelated to the deal's nature.",
+    "issue": "Commercial detail lives in schedules, SOWs and quality agreements not included",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C083",
+     "C084",
+     "C085",
+     "C090"
+    ],
+    "explanation": "Redaction markers are inconsistent across filers ('[***]', '[*]', '[...***...]', '[ ]', 'Brackets with triple asterisks'), and some clauses are both redacted and cross-referenced to appendices that are themselves redacted.",
+    "issue": "Redaction markers vary and some fields are unknowable",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C088",
+     "C094",
+     "C099"
+    ],
+    "explanation": "These amendments inherit most terms from an agreement that is not in the set, so many fields will be 'not stated in this document' even though the underlying deal has them.",
+    "issue": "Amendments do not restate the base agreement",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C082",
+     "C090",
+     "C100"
+    ],
+    "explanation": "Material-exhibit filing is selective and driven by disclosure obligations, so the set shows what issuers chose to file, not a random sample of deals. Terms that make a contract 'material' (minimum commitments, exclusivity, equity consideration) are over-represented relative to ordinary purchase orders.",
+    "issue": "Survivorship in what gets filed",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C081",
+     "C087",
+     "C100"
+    ],
+    "explanation": "Several documents are intra-group or strategic-partner deals between related or closely aligned parties (Harley-Davidson and LiveWire post-separation, NuScale and its exclusive partner, Tether and Rumble). Their terms reflect relationship rather than arm's-length bargaining.",
+    "issue": "Related-party or strategic-partner deals look like market terms",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C083",
+     "C087",
+     "C091"
+    ],
+    "explanation": "Durability ratings rest on only six amendments in the whole set, so a principal should not read 'durable' as proven. Many fields are marked not_enough_evidence for this reason.",
+    "issue": "Durability signals are thin",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C096",
+     "C095",
+     "C090"
+    ],
+    "explanation": "Several agreements are evergreen or auto-renewing forms that a supplier uses for all customers (Dell CTS, Taylor services form, BV hosting terms). They show a supplier's default position, not what a well-advised customer negotiated.",
+    "issue": "Standard forms are mistaken for negotiated terms",
+    "level": "user"
+   }
+  ],
+  "notes": "Duplicates: C083/C084 are the same IAE-JetBlue agreement text filed twice, and C092/C093 are the same Prevail-BriaCell agreement (C093 adds SOW 1 and Schedule 1). Counts in this schema are per contract document, so they double-count these deals; dedupe by relationship id before computing percentages. OCR/typography: several documents carry OCR artefacts ('LIABLITY', 'pursuant to the FMP' rendered as 'FMP/FMP'), and curly quotes in section headings do not match the body. Redaction markers are inconsistent: '[***]' (C083, C084, C087, C097), '[*]' (C085), '[**]' (C088), '[...***...]' (C097), '[ ]' (C098, C087), '[er]' (C087), 'Brackets with triple asterisks' (C100) and a trailing no-close-bracket marker in C094. Amendments: C086 changes only the owner's jurisdiction of formation; C099 replaces only the Authorized Representatives section; C085 reinstates and amends SLAs and performance triggers; C088 changes pricing, exclusivity remedies, term end date and adds a mutual termination right; C094 replaces a removal-events and remedies section and is almost entirely redacted. Base agreement text should be kept so amendments can be diffed against it. Bilingual: C082 prints parallel English and Chinese; extract from the English column only. Contracts with no governing law in the document (C088, C094, C099) inherit it and should be marked not_stated rather than guessed. Order of precedence clauses (C098 Appendix I section 7, C100 section 1.1, C092 clause 2, C096 section 2.5) determine which document's value should win when an Order Form or Appendix conflicts with the body.",
+  "templates": [],
+  "transaction_types": [
+   {
+    "definition": "One party manufactures or supplies goods (a pharmaceutical ingredient, aerospace components, equipment) to a buyer under specifications, with quality, inspection, warranty and forecast obligations.",
+    "example_contract_ids": [
+     "C088",
+     "C097",
+     "C099"
+    ],
+    "name": "product_supply_and_manufacturing"
+   },
+   {
+    "definition": "A buyer purchases capital equipment (engines, servers, hardware) together with long-running support, maintenance or parts services from the equipment maker.",
+    "example_contract_ids": [
+     "C083",
+     "C084",
+     "C096"
+    ],
+    "name": "equipment_purchase_and_support"
+   },
+   {
+    "definition": "A provider delivers software, technology platforms, IT operations or transition services to a customer, typically against a service level and a subscription or time-and-materials fee.",
+    "example_contract_ids": [
+     "C081",
+     "C082",
+     "C092",
+     "C095"
+    ],
+    "name": "technology_and_it_services"
+   },
+   {
+    "definition": "A host provides data-centre space, power, networking and physical security for customer-owned computing equipment (bitcoin miners or servers), metered per kWh, with uptime targets and deposits.",
+    "example_contract_ids": [
+     "C090",
+     "C091",
+     "C098"
+    ],
+    "name": "hosting_and_colocation"
+   },
+   {
+    "definition": "A supplier appoints a distributor to buy, market and resell its products in a territory, usually on a non-exclusive basis, under a supplier price list with volume incentives.",
+    "example_contract_ids": [
+     "C089"
+    ],
+    "name": "distribution_and_reseller"
+   },
+   {
+    "definition": "Two parties ally commercially, one supplying technology or content and the other commercialising it, with consideration tied to milestones, sales or royalties rather than simple unit prices.",
+    "example_contract_ids": [
+     "C087",
+     "C100"
+    ],
+    "name": "strategic_partnership_and_licensing"
+   },
+   {
+    "definition": "One party performs an ongoing operational service (mortgage subservicing, regional airline capacity) for another under a long-lived framework that is periodically amended.",
+    "example_contract_ids": [
+     "C085",
+     "C094"
+    ],
+    "name": "outsourced_services"
+   },
+   {
+    "definition": "A document whose operative purpose is to change an earlier agreement, usually by replacing one section, correcting a fact or reinstating a suspended term, while ratifying everything else.",
+    "example_contract_ids": [
+     "C085",
+     "C086",
+     "C088",
+     "C094",
+     "C099"
+    ],
+    "name": "amendment_and_restatement"
+   }
+  ]
+ }
+}

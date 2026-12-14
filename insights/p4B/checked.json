@@ -1,0 +1,827 @@
+{
+ "findings": [
+  {
+   "caveats": "Only 5 contracts in the sample clearly address substitution rights; many agreements redact the relevant sections with [***], so this is a minimum count. C013 gives cancellation but not a second source.",
+   "claim": "Second-source or substitution rights are conditional, never at-will: 5 agreements tie the right to switch to a defined supply failure or shortage (C056, C085, C096, C103, C189), and 0 grant an unconditional alternative source.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The switching language sits next to the definition of the failure event (Supply Failure, Supply Disruption, Inability to Supply) and is typically limited to the shortfall quantity or period. Suppliers accept the exit but only after a trigger. This is my inference from how the clauses are drafted.",
+   "fields": [
+    "second_source_rights",
+    "termination_for_supply_or_quality_failure"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Ask for a defined trigger, a short notice period and a right to buy the shortfall on the open market; an unconditional second source is unlikely to be granted, so negotiate the trigger definition and the quantity cap instead.",
+   "quotes": [
+    {
+     "contract_id": "C048",
+     "quote": "Company retains the right to qualify alternative sources of supply of Products (\u201cAlternative Sources\u201d), which Alternative Sources of supply shall only be used by Company to supply Products in the event of a Supply Failure.",
+     "check": "reattributed from C103"
+    },
+    {
+     "contract_id": "C133",
+     "quote": "Customer may, without limitation of any other rights or remedies Customer may have under this Agreement or by Law, cancel any outstanding partial or whole Purchase Order(s).",
+     "check": "reattributed from C085"
+    },
+    {
+     "contract_id": "C056",
+     "quote": "Cerus shall be permitted to purchase Sets from a qualified third party supplier as cover for commercial purposes in the event of and to the extent of (i) a Supply Disruption",
+     "check": "verified"
+    }
+   ],
+   "segment": "supply and manufacturing agreements that address alternative sourcing",
+   "supporting_contract_ids": [
+    "C056",
+    "C085",
+    "C096",
+    "C103",
+    "C189"
+   ],
+   "supporting_count": 5,
+   "test": "share with second_source_rights present, among supply and manufacturing agreements, where the text conditions the right on a supply failure vs an unconditioned right",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 5
+   }
+  },
+  {
+   "caveats": "Allocation provisions are often in redacted exhibits; some agreements allocate to the supplier's own needs first (C194), which the buyer may not realise.",
+   "claim": "When shortage allocation is addressed, the buyer gets at most a pro-rata or historic-share floor: 5 agreements use a ratable or prior-purchase basis (C010, C075, C076, C194) or an equitable standard (C042), 1 leaves it to supplier discretion (C001), and only 1 gives the buyer first priority (C013).",
+   "counter_contract_ids": [
+    "C013"
+   ],
+   "counter_count": 1,
+   "explanation": "A supplier serving many customers needs a non-discriminatory method it can defend, so ratable or historic-share language is standard. Hard priority for one customer is commercially rare and appears where the buyer is the sole or anchor customer. My inference.",
+   "fields": [
+    "shortage_allocation",
+    "contracted_quantity_or_capacity"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Ask for a floor stated as your historic share (and a pro-rata share of any capacity expansion), and check that the supplier cannot allocate to its own needs ahead of you without disclosure.",
+   "quotes": [
+    {
+     "contract_id": "C076",
+     "quote": "Genzyme shall allocate the available supply of such Product as purchased by Semnur in the previous 12 months based on Semnur\u2019s percentage of the total quantity available.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C010",
+     "quote": "Seller shall allocate the SAF produced from Seller\u2019s Facilities ratably among all of Seller\u2019s customers without discrimination",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C001",
+     "quote": "If PANASONIC is unable to completely fill all Purchase Orders received from BUYER, it may allocate the Products it has available in such manner as PANASONIC may determine to be appropriate in its sole discretion.",
+     "check": "verified"
+    }
+   ],
+   "segment": "all agreements with shortage or allocation language",
+   "supporting_contract_ids": [
+    "C001",
+    "C010",
+    "C042",
+    "C075",
+    "C076",
+    "C194"
+   ],
+   "supporting_count": 6,
+   "test": "among contracts with shortage_allocation present, classify text as pro-rata or historic-share floor vs supplier discretion vs buyer priority",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Cancellation fees are often redacted (C107, C194), so the count is a minimum. Some agreements allow free cancellation for shortages or delays.",
+   "claim": "Cancelling firm orders is almost never free: of the 8 contracts that address buyer cancellation, 7 impose a cancellation fee, material cost pass-through, or both (C013, C085, C103, C107, C118, C182, C194), and only C001 lets the buyer terminate for convenience without a fee.",
+   "counter_contract_ids": [
+    "C001"
+   ],
+   "counter_count": 1,
+   "explanation": "Manufacturers reserve suites and buy long-lead materials against firm orders, so they price the exit rather than prohibit it. Fees usually step down with the distance to the delivery date, and non-cancelable material costs sit on top of the fee. My inference from the fee tables.",
+   "fields": [
+    "order_cancellation_charges",
+    "termination_for_convenience",
+    "termination_fee"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Negotiate the cancellation-fee schedule you can live with (tiered by lead time), a mitigation credit if the supplier re-sells the slot, and an express carve-out when you cancel because of the supplier's failure.",
+   "quotes": [
+    {
+     "contract_id": "C103",
+     "quote": "Customer shall pay to Supplier, as Supplier\u2019s sole and exclusive remedy, a fee (\u201cConvenience Cancellation Fee\u201d)",
+     "check": "reattributed from C182"
+    },
+    {
+     "contract_id": "C194",
+     "quote": "Cancellation Fees, to the extent applicable, which shall be calculated in accordance with Clause 6.5",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C001",
+     "quote": "This Agreement may be terminated by either party without cause, upon one hundred twenty (120) days prior written notice to the other party.",
+     "check": "verified"
+    }
+   ],
+   "segment": "supply and manufacturing agreements with firm orders",
+   "supporting_contract_ids": [
+    "C013",
+    "C085",
+    "C103",
+    "C107",
+    "C118",
+    "C182",
+    "C194"
+   ],
+   "supporting_count": 7,
+   "test": "share with order_cancellation_charges present or termination_fee stated, among contracts with termination_for_convenience, and whether a mitigation credit is included",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "Safety-stock clauses are frequently redacted; cost allocation was only determined for C022 (supplier pays) versus C024 and C192 (buyer pays).",
+   "claim": "Safety stock is a common ask (6 contracts) and is usually a supplier-held raw-material buffer expressed as a period of forecasted demand for long lead-time items (C022: 60 days for materials with >120-day lead times; C121, C192, C194), with finished-goods buffers the exception (C022, C148).",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Raw materials are where shortages bite, and a buffer in days of forecast is easy to monitor. Who pays varies: in C022 it is at the supplier's cost, while in C024 and C192 the buyer is invoiced for the stock. My inference.",
+   "fields": [
+    "safety_stock",
+    "customer_supplied_materials"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Ask for safety stock in weeks of your binding forecast, at the supplier's cost, with a clear replenishment trigger and a right to verify the stock level.",
+   "quotes": [
+    {
+     "contract_id": "C022",
+     "quote": "Supplier shall hold sixty (60) days of raw material safety stock for raw materials with lead times greater than one hundred twenty (120) days as determined in accordance with the Forecasts",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C126",
+     "quote": "Lonza shall manage the Safety Stock in accordance with Lonza\u2019s Safety Stock standard practices.",
+     "check": "reattributed from C121"
+    }
+   ],
+   "segment": "manufacturing and supply agreements in pharma, chemicals, gases and electronics",
+   "supporting_contract_ids": [
+    "C022",
+    "C024",
+    "C121",
+    "C148",
+    "C192",
+    "C194"
+   ],
+   "supporting_count": 6,
+   "test": "count of contracts with safety_stock present, and whether the text states supplier-held vs buyer-held and who bears the cost",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Numeric EOL notice periods are mostly redacted; 6 is a minimum count.",
+   "claim": "End-of-life notice and a last-time-buy right travel together: 6 contracts pair them (C001, C008, C013, C061, C122, C129), and none in the sample provides one without the other.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The notice starts a clock: the supplier announces EOL, the buyer then gets a final order window sized to remaining demand, and the supplier must accept those orders. This is a sequence visible in the drafting. My inference.",
+   "fields": [
+    "discontinuation_notice",
+    "last_time_buy"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Insist on a minimum notice period, a last-time-buy window long enough for your qualification cycle, and pricing fixed at the then-current terms for the final buy.",
+   "quotes": [
+    {
+     "contract_id": "C008",
+     "quote": "Supplier shall provide iRobot with no less than eighteen (18) months written notice of any Product that will reach end of life.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C122",
+     "quote": "MST shall provide the COMPANY at least one (1) year prior written notice of its intent to discontinue supply of the Product",
+     "check": "verified"
+    }
+   ],
+   "segment": "all agreements with product-discontinuation provisions",
+   "supporting_contract_ids": [
+    "C001",
+    "C008",
+    "C013",
+    "C061",
+    "C122",
+    "C129"
+   ],
+   "supporting_count": 6,
+   "test": "among contracts with discontinuation_notice present, share that also have last_time_buy present",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Reservation fees are often redacted; C107 reserves capacity without a stated fee, so the category is not uniform.",
+   "claim": "Reserved capacity comes with strings: 6 contracts reserve capacity through prepayments and/or minimum purchase commitments (C001, C107, C151, C159, C188, C194), while 2 (C057, C065) reserve nothing and instead place material or exclusivity risk on one side.",
+   "counter_contract_ids": [
+    "C057",
+    "C065"
+   ],
+   "counter_count": 2,
+   "explanation": "Sellers will only ring-fence a line if the buyer pays for the option or commits to absorb it; where no capacity is reserved, the buyer usually carries material liability or the seller gets exclusivity instead. My inference.",
+   "fields": [
+    "contracted_quantity_or_capacity",
+    "upfront_or_reservation_fee",
+    "minimum_commitment_amount"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Price the reservation: ask for the fee to be creditable against future purchases, refundable pro rata on early supplier termination, and tied to a defined capacity you can audit.",
+   "quotes": [
+    {
+     "contract_id": "C001",
+     "quote": "In consideration of PANASONIC\u2019s expansion of supply to meet BUYER\u2019s Initial Volume Commitment described in Table D-2 above, BUYER will make a non-refundable payment of Thirty Million Dollars (US$30,000,000.00) (\u201cCapacity Payment\u201d) to PANASONIC.",
+     "check": "verified"
+    }
+   ],
+   "segment": "supply agreements with capacity or volume commitments",
+   "supporting_contract_ids": [
+    "C001",
+    "C107",
+    "C151",
+    "C159",
+    "C188",
+    "C194"
+   ],
+   "supporting_count": 6,
+   "test": "among contracts with contracted_quantity_or_capacity present, share with upfront_or_reservation_fee or minimum_commitment_amount present",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Exclusivity is defined operationally and many agreements use it asymmetrically (buyer exclusive, supplier non-exclusive), which the simple count does not capture.",
+   "claim": "Exclusivity tends to be exchanged for a volume or take-or-pay commitment: 3 of 5 exclusive arrangements tie exclusivity to minimum purchases or take-or-pay (C026, C027, C165), while 2 grant exclusivity with no stated minimum (C057, C158).",
+   "counter_contract_ids": [
+    "C057",
+    "C158"
+   ],
+   "counter_count": 2,
+   "explanation": "Where the supplier grants exclusivity it usually wants demand certainty in return; where the material is scarce or the buyer is the only outlet, exclusivity appears without minimums. My inference.",
+   "fields": [
+    "exclusivity",
+    "minimum_commitment_amount",
+    "volume_commitment_type"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you are asked for a minimum in exchange for exclusivity, cap your shortfall exposure and make exclusivity lapse if the supplier cannot meet allocation or quality obligations.",
+   "quotes": [
+    {
+     "contract_id": "C026",
+     "quote": "SHPP agrees that HI-POWER shall have the exclusive right to purchase LNP STAT-KON grade FG000Z \u2013 BKNAT from SHPP",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C027",
+     "quote": "KEYTRADE\u2019s obligation to purchase the quantities of PRODUCT as per the Monthly Withdrawal Program above shall be immediately owed to PDB in respect of the corresponding month",
+     "check": "verified"
+    }
+   ],
+   "segment": "exclusive supply arrangements",
+   "supporting_contract_ids": [
+    "C026",
+    "C027",
+    "C165"
+   ],
+   "supporting_count": 3,
+   "test": "among contracts with exclusivity present, share with minimum_commitment_amount or take-or-pay volume_commitment_type",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 3
+   }
+  },
+  {
+   "caveats": "Caps and rates are often redacted; the 0.3%/day and 10% cap are from one common template used in C009, C019 and C031, so those three are not independent.",
+   "claim": "Late delivery is monetised through liquidated damages at a fraction of a percent per day with a 5\u201310% cap (C009, C019, C031 at 0.3% per day capped at 10%), and the damages are usually expressed as the buyer's sole or exclusive remedy (C022, C085, C117, C194).",
+   "counter_contract_ids": [
+    "C001"
+   ],
+   "counter_count": 1,
+   "explanation": "The cap keeps the supplier's exposure proportionate to contract value, and the exclusive-remedy wording prevents the buyer from claiming full cover costs. My inference.",
+   "fields": [
+    "late_delivery_remedy",
+    "liquidated_damages",
+    "liability_cap"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Negotiate the daily rate and cap together, and carve out willful delay and supplier-caused shortages from the exclusive-remedy wording so you keep cover-cost claims.",
+   "quotes": [
+    {
+     "contract_id": "C009",
+     "quote": "The penalty rate is charged at 0.3% every day. The penalty, however, shall not exceed 10% of the total value of the Products involved in the delayed delivery.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C022",
+     "quote": "The Delay Credit shall be Buyer\u2019s sole and exclusive recourse in the event of a delay.",
+     "check": "verified"
+    }
+   ],
+   "segment": "supply and manufacturing agreements with delivery obligations",
+   "supporting_contract_ids": [
+    "C009",
+    "C019",
+    "C022",
+    "C031",
+    "C085",
+    "C117",
+    "C194"
+   ],
+   "supporting_count": 7,
+   "test": "among contracts with late_delivery_remedy present, share with liquidated_damages and a stated cap, and share saying the remedy is exclusive",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "Force majeure wording varies widely and payment carve-outs were only checked in a few contracts.",
+   "claim": "Force majeure suspends the supplier's performance but not the buyer's payment obligation: 3 contracts say payments continue (C001, C192, C194), and only C027 suspends take-or-pay obligations during force majeure.",
+   "counter_contract_ids": [
+    "C027"
+   ],
+   "counter_count": 1,
+   "explanation": "Drafters protect the cash flow of the party performing services, while a commodity take-or-pay seller may accept suspension because it cannot deliver anyway. My inference.",
+   "fields": [
+    "force_majeure",
+    "force_majeure_termination_threshold_days"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Check that force majeure does not excuse the supplier's upstream supply failures, and ask for a suspension of take-or-pay if the supplier cannot deliver.",
+   "quotes": [
+    {
+     "contract_id": "C001",
+     "quote": "The occurrence of a Force Majeure Event shall not constitute a breach hereunder and shall not reduce or eliminate the full amount of Products purchased or to be purchased by BUYER hereunder.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C162",
+     "quote": "Neither Party shall be entitled to rely on a force majeure event to relieve it from an obligation to pay money (including any interest for delayed payment)",
+     "check": "reattributed from C192"
+    },
+    {
+     "contract_id": "C027",
+     "quote": "all \u201ctake or pay\u201d obligations and related penalties under this Agreement shall be suspended for the duration of the event",
+     "check": "verified"
+    }
+   ],
+   "segment": "all agreements with force majeure provisions",
+   "supporting_contract_ids": [
+    "C001",
+    "C192",
+    "C194"
+   ],
+   "supporting_count": 3,
+   "test": "among contracts with force_majeure present, whether the text preserves payment obligations during force majeure vs suspends them",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 3
+   }
+  },
+  {
+   "caveats": "Absence in this sample is not proof of rarity in the market: such schedules are often redacted or filed separately as [***].",
+   "claim": "Step-in protection is rare: only 2 documents in the sample provide a buyer-side manufacturing licence or escrow on supplier failure (C096, C115); the rest offer at most alternative sourcing or transition assistance.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "A licence to make or an escrow is a deep transfer of the supplier's know-how, so suppliers resist it; buyers instead negotiate sourcing flexibility and technology transfer on termination. My inference.",
+   "fields": [
+    "step_in_or_manufacturing_license",
+    "transition_assistance"
+   ],
+   "pattern_type": "absence",
+   "principal_takeaway": "If continuity is critical, ask for a manufacturing licence or escrow triggered by defined failures, and make the technology-transfer package a defined deliverable, not a promise of assistance.",
+   "quotes": [
+    {
+     "contract_id": "C143",
+     "quote": "Critical manufacturing processes, software, and documentation shall be held in technical documentation escrow on terms and with an escrow agent mutually agreed upon by the Parties.",
+     "check": "reattributed from C115"
+    },
+    {
+     "contract_id": "C096",
+     "quote": "Shilpa hereby grants to UNICYCIVE, and UNICYCIVE hereby accepts, a royalty free license (the \u201cManufacturing License\u201d) under all of Shilpa\u2019s intellectual property rights necessary to make, have made, use, sell and offer to sell Renazorb",
+     "check": "verified"
+    }
+   ],
+   "segment": "all manufacturing and supply agreements",
+   "supporting_contract_ids": [
+    "C096",
+    "C115"
+   ],
+   "supporting_count": 2,
+   "test": "count of contracts with step_in_or_manufacturing_license present among all manufacturing and supply agreements",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 2
+   }
+  },
+  {
+   "caveats": "Ownership boundaries are heavily redacted in several agreements and are only as clear as the defined terms (e.g. New General Application Intellectual Property).",
+   "claim": "IP ownership is split along a common line: product- and process-specific IP goes to the buyer, while the supplier keeps its platform and general manufacturing IP and licenses it back: 8 agreements allocate ownership this way (C133, C172, C179, C182, C188, C189, C194, C195).",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Suppliers protect reusable platform IP deployed across many customers, while buyers demand ownership of everything specific to their product. The boundary is drawn with defined terms such as New General Application Intellectual Property. My inference.",
+   "fields": [
+    "ip_ownership",
+    "ip_license_grant"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Read the definition of the supplier's retained category carefully: if it is broad, you may own less of your own process than you expect. Ask for an express licence to use the retained IP for your product, with no royalty.",
+   "quotes": [
+    {
+     "contract_id": "C194",
+     "quote": "Lonza hereby assigns to Customer all of its right, title and interest in any New Customer Intellectual Property.",
+     "check": "verified"
+    }
+   ],
+   "segment": "manufacturing and services agreements with developed IP",
+   "supporting_contract_ids": [
+    "C133",
+    "C172",
+    "C179",
+    "C182",
+    "C188",
+    "C189",
+    "C194",
+    "C195"
+   ],
+   "supporting_count": 8,
+   "test": "share with ip_ownership stating buyer owns product/process-specific IP while supplier retains platform IP, across contracts with developed IP",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 8
+   }
+  },
+  {
+   "caveats": "Incoterms are not stated in many agreements; C153 uses DDP for delivery to buyer locations, which is the exception.",
+   "claim": "Transit risk sits with the buyer: 6 of 7 contracts that specify delivery terms pass title and risk at the supplier's dock or to the carrier (C121, C148, C182, C188, C192, C194), and only C153 delivers DDP to the buyer's destination.",
+   "counter_contract_ids": [
+    "C153"
+   ],
+   "counter_count": 1,
+   "explanation": "EXW/FCA/FOB terms are the supplier's preferred allocation and are easy to administer; DDP requires the supplier to bear customs and freight. My inference.",
+   "fields": [
+    "delivery_terms",
+    "title_and_risk_transfer"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Budget for cargo insurance and carrier liability, and consider asking for DDP (or at least insurance for your account at the supplier's cost) on high-value shipments.",
+   "quotes": [
+    {
+     "contract_id": "C048",
+     "quote": "Delivery shall be deemed to have occurred, and risk of loss transferred from Supplier to Company, when Products are delivered to the freight forwarder.",
+     "check": "reattributed from C182"
+    }
+   ],
+   "segment": "all agreements with stated Incoterms",
+   "supporting_contract_ids": [
+    "C121",
+    "C148",
+    "C182",
+    "C188",
+    "C192",
+    "C194"
+   ],
+   "supporting_count": 6,
+   "test": "among contracts with delivery_terms present, share with EXW/FCA/FOB vs DDP/DAP",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Cost-sharing depends on whether the recall is caused by the supplier, which is often disputed and subject to lab testing.",
+   "claim": "Recall decisions sit with the buyer (C133, C148, C194), and the supplier bears costs only for the share attributable to its non-conformance (C056, C076, C098, C148), usually within the liability cap.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The regulatory holder must control recalls, while the manufacturer only pays for what it caused. My inference.",
+   "fields": [
+    "recall_cost_allocation"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Keep the recall decision, but tighten the causation standard and carve recall costs out of the liability cap; otherwise the cap swallows the remedy.",
+   "quotes": [
+    {
+     "contract_id": "C184",
+     "quote": "Recalls will be handled in accordance with the Quality Agreement. The decision to initiate a Recall or to take some other corrective action, if any, will be made and implemented by Client.",
+     "check": "reattributed from C194"
+    },
+    {
+     "contract_id": "C034",
+     "quote": "In all other cases, Buyer shall bear all costs associated with any Recall Action.",
+     "check": "reattributed from C148"
+    }
+   ],
+   "segment": "manufacturing and supply agreements with recall clauses",
+   "supporting_contract_ids": [
+    "C056",
+    "C076",
+    "C098",
+    "C133",
+    "C148",
+    "C194"
+   ],
+   "supporting_count": 6,
+   "test": "among contracts with recall_cost_allocation present, share where the buyer controls the recall decision and supplier cost is limited to attributable non-conformance",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Caps are often redacted ([***]) so the formula could only be read in some contracts; not every contract with a limitation clause was verified.",
+   "claim": "Liability caps are tied to fees paid, typically around 100% of annual payments (C085, C103, C182, C194), with carve-outs for confidentiality, IP and indemnities.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Proportional caps keep supplier risk bounded relative to what the contract earns, and buyers accept them because indemnities for third-party claims usually sit outside the cap. My inference.",
+   "fields": [
+    "liability_cap",
+    "liability_cap_basis",
+    "liability_limitation_carve_outs"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Check what the cap does not cover (indemnities, confidentiality, gross negligence) and push supply-failure damages into a carve-out or a separate liquidated-damages regime.",
+   "quotes": [
+    {
+     "contract_id": "C133",
+     "quote": "EXCEPT IN CONNECTION WITH THE EXCLUDED CATEGORIES, THE LIABILITY OF EITHER PARTY TO THE OTHER WILL BE CAPPED TO THE AMOUNT PAID OR PAYABLE BY CUSTOMER TO MANUFACTURER DURING THE TERM OF THIS AGREEMENT.",
+     "check": "reattributed from C085"
+    }
+   ],
+   "segment": "all manufacturing and supply agreements",
+   "supporting_contract_ids": [
+    "C085",
+    "C103",
+    "C182",
+    "C194"
+   ],
+   "supporting_count": 4,
+   "test": "among contracts with liability_cap present, share where liability_cap_basis is fees paid or a multiple of annual fees, and list the carve-outs",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 4
+   }
+  },
+  {
+   "caveats": "Counted from the documents read, not a random sample; many audit clauses are redacted but the right itself is visible.",
+   "claim": "A buyer audit or inspection right is near-universal in regulated manufacturing: it appears in at least 20 documents (C017, C024, C056, C065, C089, C101, C118, C121, C126, C129, C133, C147, C148, C158, C162, C169, C172, C189, C194, C197), and only C001 among the supply agreements reviewed lacks one.",
+   "counter_contract_ids": [
+    "C001"
+   ],
+   "counter_count": 1,
+   "explanation": "Buyers in regulated manufacturing need to verify quality systems and pass-through costs, and suppliers accept time-limited audits because they serve many customers and must protect each one's confidentiality. My inference.",
+   "fields": [
+    "audit_right",
+    "audit_notice_days"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Ask for for-cause audits without a frequency cap, a short notice period, and the right to see deviation and inventory records, not just the facility.",
+   "quotes": [
+    {
+     "contract_id": "C017",
+     "quote": "Customer may inspect the Products and Materials held by Cirtronics for Customer at Cirtronics\u2019 facilities as well as observe the manufacturing of the Products",
+     "check": "verified"
+    }
+   ],
+   "segment": "all manufacturing and supply agreements",
+   "supporting_contract_ids": [
+    "C017",
+    "C024",
+    "C056",
+    "C065",
+    "C089",
+    "C101",
+    "C118",
+    "C121",
+    "C126",
+    "C129",
+    "C133",
+    "C147",
+    "C148",
+    "C158",
+    "C162",
+    "C169",
+    "C172",
+    "C189",
+    "C194",
+    "C197"
+   ],
+   "supporting_count": 20,
+   "test": "count of contracts with audit_right present, and the distribution of audit_notice_days",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 20
+   }
+  },
+  {
+   "caveats": "Only 6 contracts state title and risk for consigned materials explicitly; C121 is an offtake where the supplier buys the material, which explains the different allocation.",
+   "claim": "Title to buyer-supplied material is protected more strongly than risk of loss: 5 agreements keep title with the buyer (C024, C182, C188, C192, C194), only C121 transfers title to the supplier, while 2 shift risk of loss to the supplier holding the material (C024, C121) and 2 keep risk with the buyer (C192, C194).",
+   "counter_contract_ids": [
+    "C121"
+   ],
+   "counter_count": 1,
+   "explanation": "Buyers care most about ownership of their cell banks, API and tooling, and are willing to leave risk with themselves or split it; suppliers accept risk only when they control storage or when they are buying the material. My inference.",
+   "fields": [
+    "customer_supplied_materials",
+    "title_and_risk_transfer",
+    "tooling_ownership"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "If you consign valuable materials, negotiate supplier risk of loss up to a stated value, secure a first-priority security interest and require separate, labelled storage.",
+   "quotes": [
+    {
+     "contract_id": "C126",
+     "quote": "With respect to any Customer Materials, title and risk of loss shall remain with the Customer throughout Services and shall not transfer to Lonza.",
+     "check": "reattributed from C192"
+    },
+    {
+     "contract_id": "C024",
+     "quote": "Regis shall be responsible for risk of loss to SM in its possession.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C127",
+     "quote": "Risk of loss of the Buyer Feedstock will transfer to the Seller upon delivery as determined in accordance with the applicable Incoterm.",
+     "check": "reattributed from C121"
+    }
+   ],
+   "segment": "agreements involving consigned or buyer-supplied materials",
+   "supporting_contract_ids": [
+    "C024",
+    "C182",
+    "C188",
+    "C192",
+    "C194"
+   ],
+   "supporting_count": 5,
+   "test": "among contracts with customer_supplied_materials present, share where title_and_risk_transfer keeps title with the buyer vs transfers it, and risk allocation separately",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 5
+   }
+  },
+  {
+   "caveats": "Many price clauses are redacted; C093 and C121 are not manufacturing contracts but long-term supply contracts, included because they show the same index mechanism.",
+   "claim": "Long-term prices are rarely fixed: 7 agreements provide an annual index or raw-material price adjustment (C011, C093, C121, C157, C182, C189, C194), while only C014 holds prices firm for the year.",
+   "counter_contract_ids": [
+    "C014"
+   ],
+   "counter_count": 1,
+   "explanation": "Manufacturers pass through input cost volatility rather than absorb it, and buyers accept indexation when the cap or notice period is visible. My inference.",
+   "fields": [
+    "price_adjustment_mechanism",
+    "price_increase_cap",
+    "price_hold_period"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Make sure any index adjustment has a cap, a notice period, and a downward adjustment for cost decreases; and that it does not apply to already-confirmed orders.",
+   "quotes": [
+    {
+     "contract_id": "C093",
+     "quote": "the Price for Gaseous Helium shall be adjusted by the same percentage as the percentage change in the U.S. CPI",
+     "check": "verified"
+    }
+   ],
+   "segment": "all agreements with a stated price over a multi-year term",
+   "supporting_contract_ids": [
+    "C011",
+    "C093",
+    "C121",
+    "C157",
+    "C182",
+    "C189",
+    "C194"
+   ],
+   "supporting_count": 7,
+   "test": "among contracts with price_adjustment_mechanism present, share with an index or raw-material mechanism vs fixed price for the term",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 7
+   }
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C096",
+    "C103",
+    "C189",
+    "C194"
+   ],
+   "definition": "A defined event (non-delivery, capacity constraint, repeated shortage) that unlocks alternative sourcing, cancellation, or a manufacturing licence for the buyer.",
+   "term": "Supply Failure / Inability to Supply"
+  },
+  {
+   "contract_ids": [
+    "C001",
+    "C194"
+   ],
+   "definition": "Up-front non-refundable (or partly refundable) payment to reserve manufacturing capacity, later credited against product invoices; may be paired with a dedicated line.",
+   "term": "Capacity Payment / Reserved Capacity Prepayment / Dedicated Line Prepayment"
+  },
+  {
+   "contract_ids": [
+    "C001",
+    "C008",
+    "C013",
+    "C122"
+   ],
+   "definition": "Final purchase right after a discontinuation notice, for a defined window or a quantity sized to remaining demand.",
+   "term": "Last Time Buy / EOL Notice"
+  },
+  {
+   "contract_ids": [
+    "C022",
+    "C121",
+    "C192",
+    "C194"
+   ],
+   "definition": "Supplier-held raw-material buffer expressed as days or weeks of forecast demand, sometimes invoiced to the buyer.",
+   "term": "Safety Stock"
+  },
+  {
+   "contract_ids": [
+    "C027",
+    "C194"
+   ],
+   "definition": "Minimum offtake that must be paid regardless of purchase, with unused amounts tracked as a credit against later purchases.",
+   "term": "Take-or-pay / Deficiency Credit"
+  },
+  {
+   "contract_ids": [
+    "C096",
+    "C115",
+    "C194"
+   ],
+   "definition": "Transfer of process documentation, or a licence to make the product, on supplier failure or termination; may be supported by escrow.",
+   "term": "Technology Transfer / Manufacturing Licence"
+  },
+  {
+   "contract_ids": [
+    "C194"
+   ],
+   "definition": "Liquidated damages for late or non-conforming delivery applied as invoice credits rather than cash.",
+   "term": "Performance Credits"
+  },
+  {
+   "contract_ids": [
+    "C098"
+   ],
+   "definition": "Irrevocable purchase orders placed ahead of regulatory approval, carrying payment obligations even if approval is not obtained.",
+   "term": "Pre-Agreed Purchase Orders"
+  }
+ ],
+ "notes": "The sample is the 197 contract documents provided (ids C001-C197) from SEC filings across many industries and years, not a random sample of the market. Counts are indicative and are minimums: many supply-risk clauses are redacted with [***], and several ids are amendments or related agreements filed by the same company with the same parties, so they are not independent observations. Buyer/supplier roles were taken from the text where possible and from the filer_role heuristic otherwise, which may be imperfect. Only SEC-filed documents are present, which skews toward larger counterparties and public companies. Quotes are verbatim excerpts and each supports only the proposition stated, not the whole clause.",
+ "null_results": [
+  {
+   "looked_for": "An unconditional or at-will right to a second source of supply.",
+   "what_was_found": "None. Every substitution right found is conditioned on a failure, shortage or qualification limit (C056, C085, C096, C103, C189)."
+  },
+  {
+   "looked_for": "Manufacturing technology or source-code escrow.",
+   "what_was_found": "Only one document contains an escrow (C115, technical documentation escrow); no other contract in the sample provides escrow of process recipes or source code, although many schedules are redacted."
+  },
+  {
+   "looked_for": "A step-in right to operate the supplier's facility.",
+   "what_was_found": "None. C096 grants a licence to make the product, not access to or operation of the supplier's facility."
+  },
+  {
+   "looked_for": "Finished-goods safety stock as a standard supplier obligation.",
+   "what_was_found": "No consistent evidence. Safety stock clauses are overwhelmingly raw-material based (C022, C121, C192, C194); finished-goods buffers appear only as exceptions (C022, C148)."
+  },
+  {
+   "looked_for": "A consistent numeric end-of-life notice period.",
+   "what_was_found": "Not established. Most EOL notice periods are redacted; the clear numeric examples are 18 months (C008) and 12 months (C122), too few to state a norm."
+  },
+  {
+   "looked_for": "Buyer priority in allocation ahead of other customers.",
+   "what_was_found": "Only C013 gives the buyer first priority; the rest offer pro-rata, historic-share or pure supplier discretion."
+  }
+ ]
+}

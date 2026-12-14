@@ -1,0 +1,595 @@
+{
+ "findings": [
+  {
+   "caveats": "Many exclusivity provisions are redacted or in omitted attachments; only a few relationships show full product/customer schedules. C004 is a real counterexample, and the filer-role heuristic is unreliable in several of these documents.",
+   "claim": "When exclusivity is actually changed, it is more often narrowed or conditioned than broadened: blanket exclusivity becomes product-, customer- or territory-specific, or is terminated.",
+   "counter_contract_ids": [
+    "C004"
+   ],
+   "counter_count": 1,
+   "explanation": "Exclusivity carries the most market risk of the commercial terms. Later documents commonly carve out products or customers, tie exclusivity to minimum orders, or end it. C004 is the main counterexample: a non-exclusive distribution was changed to exclusive. This is my inference from the changes, not a legal conclusion.",
+   "fields": [
+    "exclusivity",
+    "territory",
+    "products_and_services_scope"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Negotiate the precise scope of any exclusivity up front (products, customers, territory and performance conditions), because later changes tend to narrow or qualify it rather than expand it.",
+   "quotes": [
+    {
+     "contract_id": "C004",
+     "quote": "Swivel appoints the Distributor and the Distributor agrees to serve Swivel as its exclusive distributor of the Products within the Territory."
+    },
+    {
+     "contract_id": "C151",
+     "quote": "the exclusivity rights set forth in Attachment A"
+    },
+    {
+     "contract_id": "C309",
+     "quote": "the exclusivity obligations of Sections 3(c) and 3(d) of the 2022 MSA shall terminate and be deemed null and void and of no further force and effect"
+    }
+   ],
+   "segment": "distribution and supply agreements with a later version",
+   "supporting_contract_ids": [
+    "C111",
+    "C140",
+    "C151",
+    "C309"
+   ],
+   "supporting_count": 4,
+   "test": "Presence and kind of exclusivity are extractable, but narrowing within an exclusive appointment requires manual scope coding; count relationships where the later exclusivity covers fewer named products, customers or territories.",
+   "testable_by_extraction": false
+  },
+  {
+   "caveats": "Some amendments extend a single exhibit rather than the whole agreement (for example C181 and C315). C162 was excluded because its term language is internally ambiguous. Duplicate documents were not counted.",
+   "claim": "Term changes overwhelmingly extend rather than shorten the relationship: in documents that expressly change duration, extensions outnumber early terminations.",
+   "counter_contract_ids": [
+    "C309"
+   ],
+   "counter_count": 1,
+   "explanation": "Commercial supply relationships generally persist while products are supplied. Extensions align with long-lived manufacturing, capacity and distribution needs, while shortening usually appears through a settlement or non-renewal rather than an ordinary amendment. C309 is the main exception because it is a settlement that terminated the MSAs.",
+   "fields": [
+    "initial_term_length",
+    "term_end_trigger",
+    "renewal_mechanism"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Assume the relationship may last longer than the initial term and negotiate renewal, price and termination mechanics accordingly; do not rely on the initial term as the real economic horizon.",
+   "quotes": [
+    {
+     "contract_id": "C321",
+     "quote": "Section 1 of the Agreement is hereby amended by replacing the words \u201cthree (3) years\u201d with the words \u201cten (10) years,\u201d"
+    },
+    {
+     "contract_id": "C313",
+     "quote": "the term of the Agreement shall become effective on January 1, 2025, and will continue for five (5) years"
+    },
+    {
+     "contract_id": "C309",
+     "quote": "The 2022 MSA shall terminate on the latter of the date of final delivery of the 2023 Volumes as set out in Paragraph 5, above, or February 28, 2024."
+    }
+   ],
+   "segment": "relationships with an express term change",
+   "supporting_contract_ids": [
+    "C004",
+    "C013",
+    "C017",
+    "C031",
+    "C062",
+    "C063",
+    "C114",
+    "C153",
+    "C178",
+    "C181",
+    "C301",
+    "C313",
+    "C315",
+    "C317",
+    "C318",
+    "C321",
+    "C323"
+   ],
+   "supporting_count": 17,
+   "test": "For each relationship, compare initial_term_length or the effective end date in the earlier and later document; count extensions versus reductions.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Some replacements are administrative (C028 invoicing) or add products (C029) rather than reprice. Redacted exhibits hide the actual values, so the count is of replacement events, not of price increases.",
+   "claim": "Pricing, fee and supply schedules are the most repeatedly replaced exhibits: the same relationship often has two or more amendments that replace the price or quantity schedule rather than the main body.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Schedules are modular and easier to renegotiate; they also carry the commercial variables (price, volume, product list) most exposed to inflation, capacity and product changes. The main legal terms stay stable while exhibits churn.",
+   "fields": [
+    "unit_price_or_rate",
+    "pricing_basis",
+    "contracted_quantity_or_capacity",
+    "price_adjustment_mechanism"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Pin down the schedule mechanics, version control and change-notice process, not just the main agreement; the schedule is where the economics are most likely to be replaced repeatedly.",
+   "quotes": [
+    {
+     "contract_id": "C100",
+     "quote": "Appendix B of the Agreement is revised to read, in its entirety, as set forthing in Appendix B of this Amendment No 5."
+    },
+    {
+     "contract_id": "C028",
+     "quote": "Section 4.4 to the Supply Agreement is hereby amended and replaced in its entirety with the following:"
+    },
+    {
+     "contract_id": "C134",
+     "quote": "Schedule 5.1 (Supply Price) of the Existing Agreement is hereby deleted in its entirety and replaced with the Revised Schedule 5.1 (Supply Price) annexed to this Amendment."
+    }
+   ],
+   "segment": "relationships with multiple amendments",
+   "supporting_contract_ids": [
+    "C027",
+    "C028",
+    "C029",
+    "C091",
+    "C095",
+    "C096",
+    "C099",
+    "C100",
+    "C128",
+    "C130",
+    "C179",
+    "C181",
+    "C182",
+    "C184",
+    "C307",
+    "C308",
+    "C309"
+   ],
+   "supporting_count": 17,
+   "test": "Within each relationship, count documents that replace an exhibit controlling unit_price_or_rate or contracted_quantity_or_capacity; compare the number of replacements per relationship.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Units differ (barrels per month, tablets, MW), and some commitments are caps rather than minimums. C174 is a credit facility rather than a volume cut. The direction is mixed, so this is not evidence of a single market trend.",
+   "claim": "Minimum-volume and capacity commitments are frequently re-opened and move in both directions: down when a counterparty is exiting or restructuring, up when exclusivity or long-term capacity is being bought.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Commitments allocate market risk. A buyer or supplier seeking an exit wants them cut or converted into credit; a buyer paying for exclusivity or capacity accepts larger commitments. The sample shows both, so there is no uniform direction. This is my inference from the economic positions.",
+   "fields": [
+    "minimum_commitment_amount",
+    "volume_commitment_type",
+    "contracted_quantity_or_capacity",
+    "shortfall_consequence"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "Treat volume commitments as negotiable risk allocation, not fixed boilerplate: ask for reduction or credit mechanics on exit and price them explicitly if you accept an increase.",
+   "quotes": [
+    {
+     "contract_id": "C321",
+     "quote": "Section 2(a) of the Agreement is hereby amended by replacing the words \u201cthirty-three percent (33%)\u201d with the words \u201cseventy percent (70%);\u201d"
+    },
+    {
+     "contract_id": "C052",
+     "quote": "\u201cMinimum Volume Commitment\u201d or \u201cMVC\u201d means 100,000 Barrels of Product per month."
+    },
+    {
+     "contract_id": "C174",
+     "quote": "The Purchaser shall be entitled to an aggregate reduction in the total purchase price of the New Equipment to be purchased under the 2023 Agreements"
+    }
+   ],
+   "segment": "supply, throughput and manufacturing agreements",
+   "supporting_contract_ids": [
+    "C052",
+    "C140",
+    "C153",
+    "C174",
+    "C198",
+    "C309",
+    "C321",
+    "C323"
+   ],
+   "supporting_count": 8,
+   "test": "Compare minimum_commitment_amount and contracted_quantity_or_capacity across versions in the same relationship; classify each change as increase, decrease or restructure (credit/prepayment).",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Caps are often redacted ([***]), and a later document may include a cap that existed in an earlier base document not provided in this corpus. C164 is a restated master agreement, not a narrow amendment.",
+   "claim": "Liability caps and exclusive warranty remedies are commonly added or tightened in later versions, especially where the supplier is taking on manufacturing risk.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "As manufacturing and commercial obligations grow, both sides seek to cap exposure. Later documents often convert open-ended damages into a cap tied to fees paid and make replacement or refund the sole remedy.",
+   "fields": [
+    "liability_cap",
+    "liability_cap_basis",
+    "warranty_remedy_exclusive",
+    "liability_limitation_carve_outs"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Get the liability cap, its basis and the warranty remedy exclusivity right in the base agreement; later versions tend to tighten, not loosen, them.",
+   "quotes": [
+    {
+     "contract_id": "C020",
+     "quote": "CYTODYN\u2019S MAXIMUM LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE AMOUNT PAID BY CPC TO CYTODYN WITHIN NINETY (90) DAYS BEFORE THE EVENT GIVING RISE TO SUCH LIABILITY OCCURRED."
+    },
+    {
+     "contract_id": "C080",
+     "quote": "IN NO EVENT SHALL SUPPLIER\u2019S LIABILITY EXCEED THE GREATER OF (I) THE AMOUNTS PAID BY BUYER FOR PRODUCT(S) IN THE TWELVE MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM OR (II) ONE MILLION DOLLARS ($1,000,000)."
+    },
+    {
+     "contract_id": "C072",
+     "quote": "the Supplier\u2019s total aggregate liability arising out of or in connection with the supply of the Proprietary Equipment under this Amendment shall not exceed one hundred percent (100%) of the Purchase Price of the Proprietary Equipment"
+    }
+   ],
+   "segment": "manufacturing and supply agreements",
+   "supporting_contract_ids": [
+    "C020",
+    "C072",
+    "C080",
+    "C164"
+   ],
+   "supporting_count": 4,
+   "test": "Compare liability_cap and liability_cap_basis between earlier and later documents; count added caps, reduced caps, removed caps and new exclusivity of warranty remedies.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Only two unambiguous payment-term changes appear. Many payment terms are redacted or set in schedules. C057 sets a shorter net-21 term for accessory products, but the base payment term is not machine-readable, so it is not counted as a counterexample.",
+   "claim": "Where payment terms are expressly changed, the clear examples lengthen the buyer\u2019s payment period rather than shorten it.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Later drafts often reflect buyer leverage or cash conservation: 30 to 60 days, or net 90 to net 100/earlier of shipment or retail. Supplier counter-pressure appears as interest or suspension rights rather than shorter terms.",
+   "fields": [
+    "payment_terms_days",
+    "late_payment_interest"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Negotiate payment terms, late interest and suspension rights at the outset; they are revisited, and the documented changes run toward longer buyer payment periods.",
+   "quotes": [
+    {
+     "contract_id": "C004",
+     "quote": "\u201c30 days\u201d shall be deleted and replaced with the words \u201c60 days\u201d"
+    },
+    {
+     "contract_id": "C196",
+     "quote": "Payment terms for Products will be net 100 days from the earlier of the date Products leave the Manufacturer\u2019s facilities to Buyer or Upon Retail."
+    }
+   ],
+   "segment": "supply and distribution agreements with an express payment-term change",
+   "supporting_contract_ids": [
+    "C004",
+    "C196"
+   ],
+   "supporting_count": 2,
+   "test": "Compare payment_terms_days and late_payment_interest between earlier and later documents in each relationship; count increases versus decreases.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Only one before/after pair. The customer changed from Green Chile Ventures LLC to Google LLC, so the change may reflect assignment or a new customer as well as renegotiation. Many figures are redacted.",
+   "claim": "In the large-load utility agreement, the 2026 restatement moved from a fixed 2045 end date to a 20-year term with two five-year renewals and lengthened the termination-payment horizon from the 10th to the 15th anniversary.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The restatement increased the customer\u2019s long-term capacity commitment and the liquidated-damages tail. That is consistent with the utility\u2019s need to recover long-lived infrastructure costs and with a larger customer taking over the original customer\u2019s position. This is my inference.",
+   "fields": [
+    "initial_term_length",
+    "renewal_mechanism",
+    "termination_payment_basis",
+    "termination_fee"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "If you accept a long-lived utility or infrastructure commitment, negotiate the termination-payment horizon and renewal mechanics at the same time as the rate; they can extend the lock-in beyond the nominal term.",
+   "quotes": [
+    {
+     "contract_id": "C323",
+     "quote": "prior to the fifteenth (15th) anniversary of the Load Ramp Completion Date"
+    },
+    {
+     "contract_id": "C322",
+     "quote": "prior to the tenth (10th) anniversary of the Load Ramp Completion Date"
+    },
+    {
+     "contract_id": "C323",
+     "quote": "The Initial Term shall automatically renew for up to two additional five (5) year terms"
+    }
+   ],
+   "segment": "large-load electric utility service",
+   "supporting_contract_ids": [
+    "C322",
+    "C323"
+   ],
+   "supporting_count": 2,
+   "test": "Compare initial_term_length, renewal_mechanism, termination_payment_basis and termination_fee between C322 and C323.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "IP clauses are heavily redacted. C072 is a proprietary-equipment sale, not a pure services deal, which explains the supplier retention. The count is small.",
+   "claim": "Later documents more often clarify or expand technology-transfer and IP-assignment rights in favor of the customer, while the supplier keeps background IP and receives a license back.",
+   "counter_contract_ids": [
+    "C072"
+   ],
+   "counter_count": 1,
+   "explanation": "Customers need freedom to operate and continuity if a supplier stops performing; suppliers resist assigning platform IP. The compromise is customer ownership of project or deliverable IP plus a supplier background license.",
+   "fields": [
+    "ip_ownership",
+    "ip_license_grant",
+    "step_in_or_manufacturing_license"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Ask for an express technology-transfer and step-in package at the start; otherwise you may get IP ownership on paper without the know-how needed to use it.",
+   "quotes": [
+    {
+     "contract_id": "C062",
+     "quote": "and Arrayjet hereby assigns all of the foregoing, and all of Immunome\u2019s right, title and interest therein and thereto, to Immunome"
+    },
+    {
+     "contract_id": "C164",
+     "quote": "Provider shall use [***] to disclose, make available, and conduct a full transfer"
+    },
+    {
+     "contract_id": "C072",
+     "quote": "includes Supplier Proprietary Equipment Background IP"
+    }
+   ],
+   "segment": "manufacturing, development and services agreements",
+   "supporting_contract_ids": [
+    "C062",
+    "C080",
+    "C164"
+   ],
+   "supporting_count": 3,
+   "test": "Compare ip_ownership and ip_license_grant between documents in each relationship; count shifts toward customer ownership or expanded customer license versus shifts toward supplier retention.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Classifying a change as administrative is judgmental. C002 also changes title and risk (commercial), and C156 changes currency and venue as well as adding a party.",
+   "claim": "Administrative changes (party names, addresses, contacts) are common but usually ride along with commercial changes; a purely administrative amendment is the exception.",
+   "counter_contract_ids": [
+    "C311"
+   ],
+   "counter_count": 1,
+   "explanation": "Amendments are negotiated as packages. A party may need to add an entity or correct an address, but it uses the same document to adjust currency, fees, notice details or scope.",
+   "fields": [
+    "parties_and_roles",
+    "payment_terms_days"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Do not assume an amendment is merely administrative because it starts with an address or party change; read the whole document for the commercial riders.",
+   "quotes": [
+    {
+     "contract_id": "C156",
+     "quote": "Evonik US is hereby added as a party to the Agreement."
+    },
+    {
+     "contract_id": "C182",
+     "quote": "update Parties contact names and address in Section 12.2"
+    },
+    {
+     "contract_id": "C311",
+     "quote": "The preamble to the Agreement identifies Sarepta Therapeutics, Inc. as \u201cSarepta,\u201d a Party (as that term is defined in the Agreement) to the Agreement."
+    }
+   ],
+   "segment": "all amendment documents",
+   "supporting_contract_ids": [
+    "C002",
+    "C128",
+    "C156",
+    "C182"
+   ],
+   "supporting_count": 4,
+   "test": "Classify each amendment as administrative-only versus administrative-plus-commercial; parties_and_roles helps, but scope and currency changes require manual review.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Single relationship. Amounts are redacted. No other contract in the sample shows the same structure, so this is suggestive rather than statistically robust.",
+   "claim": "When a later amendment adds buyer funding for a supplier\u2019s manufacturing line, it also adds a rebate or credit of those payments against future purchases.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The buyer is unwilling to fund capacity as a pure subsidy; the supplier gives a credit against commercial supply to make the funding recoverable. This is my inference from the structure.",
+   "fields": [
+    "prepayment_or_deposit",
+    "rebate_discount_or_credit",
+    "cost_pass_through"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you fund a supplier\u2019s capacity, insist on a written rebate or credit mechanism against future purchases and a clear reconciliation date.",
+   "quotes": [
+    {
+     "contract_id": "C153",
+     "quote": "UNICYCIVE agrees to provide funding towards Shilpa\u2019s new manufacturing line construction"
+    },
+    {
+     "contract_id": "C153",
+     "quote": "Shilpa agrees to credit any New Line Construction Support Payment paid by UNICYCIVE in such calendar year against the amount payable under this Agreement for Shilpa\u2019s commercial supply of OLC purchased by UNICYCIVE."
+    }
+   ],
+   "segment": "pharmaceutical contract manufacturing",
+   "supporting_contract_ids": [
+    "C153"
+   ],
+   "supporting_count": 1,
+   "test": "Check whether later documents containing prepayment_or_deposit or capital funding also contain rebate_discount_or_credit against product purchases.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Small numbers and different contexts (mining services versus utility service). Security amounts are redacted. C196 is a product supply agreement, not a utility or mining agreement.",
+   "claim": "Later versions tend to add payment security or set-off rights when one party\u2019s payment exposure grows, while occasionally narrowing the collateral to specific purchased products.",
+   "counter_contract_ids": [
+    "C196"
+   ],
+   "counter_count": 1,
+   "explanation": "Suppliers want recourse if the buyer\u2019s credit deteriorates; buyers want collateral limited to identifiable inventory and not all assets. The documents show both tendencies.",
+   "fields": [
+    "set_off_rights",
+    "performance_security",
+    "prepayment_or_deposit"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Bargain over the scope of any security interest and the trigger for set-off, not just the maximum amount.",
+   "quotes": [
+    {
+     "contract_id": "C198",
+     "quote": "Operating Partner may set off"
+    },
+    {
+     "contract_id": "C323",
+     "quote": "Customer shall provide Company with Customer Credit Support in the amount of the Required Amount."
+    },
+    {
+     "contract_id": "C196",
+     "quote": "all Products purchased under this Agreement as determined by each Product\u2019s unique Vehicle Identification Number (\u201cVIN\u201d)"
+    }
+   ],
+   "segment": "supply and energy agreements",
+   "supporting_contract_ids": [
+    "C198",
+    "C323"
+   ],
+   "supporting_count": 2,
+   "test": "Compare set_off_rights, performance_security and prepayment_or_deposit across versions; count added versus narrowed security.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Only two clear examples. Many security and AI clauses sit in exhibits that are not included. \u201cAI\u201d is not an extraction field, so manual review is required for that part.",
+   "claim": "Later agreements add obligations around artificial intelligence, cybersecurity or data protection that were absent or less detailed in the base agreement.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Regulatory and customer expectations changed over the term. Amendments append AI provisions and security certifications rather than renegotiating the core service description.",
+   "fields": [
+    "data_protection",
+    "responsible_sourcing_esg",
+    "export_control_sanctions"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Expect AI, cyber and privacy terms to be added later; build in a compliance-cost allocation and change-in-law adjustment now rather than absorbing them silently.",
+   "quotes": [
+    {
+     "contract_id": "C035",
+     "quote": "Section 18-Artificial Intelligence provision in Attachment 1 is hereby added to the Agreement."
+    },
+    {
+     "contract_id": "C058",
+     "quote": "Flextronics shall maintain a valid ISO 27001 certification"
+    }
+   ],
+   "segment": "technology and services agreements",
+   "supporting_contract_ids": [
+    "C035",
+    "C058"
+   ],
+   "supporting_count": 2,
+   "test": "Check for presence of data_protection obligations, AI-related free-text terms and security certifications in later versus earlier versions.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Many index values and caps are redacted. Index presence does not show which party bears the risk or whether the index is capped in practice.",
+   "claim": "Index-linked price adjustment mechanisms are common and frequently persist through later versions: raw-material indices, CPI/PPI, GDP deflator and exchange-rate adjustments recur rather than being replaced by fixed pricing.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Long-term supply agreements cannot anticipate commodity and inflation movements. Rather than renegotiating the base price repeatedly, parties update the index, base period or cap. This is my inference from the clause structures.",
+   "fields": [
+    "price_adjustment_mechanism",
+    "price_increase_cap",
+    "price_hold_period",
+    "price_change_notice_period"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Model the index formula and cap before signing; an apparently fixed price can move materially through a raw-material or inflation index.",
+   "quotes": [
+    {
+     "contract_id": "C073",
+     "quote": "Quarterly Price Adjustment for Changes in Raw Material Costs."
+    },
+    {
+     "contract_id": "C315",
+     "quote": "escalated based on the U.S. Gross Domestic Product Implicit Price Deflator"
+    },
+    {
+     "contract_id": "C160",
+     "quote": "Seller may only adjust the price per case of each Product to Buyer using the price adjustment mechanisms in this Purchase Schedule."
+    }
+   ],
+   "segment": "long-term supply and manufacturing agreements",
+   "supporting_contract_ids": [
+    "C065",
+    "C073",
+    "C074",
+    "C159",
+    "C160",
+    "C169",
+    "C170",
+    "C171",
+    "C172",
+    "C315"
+   ],
+   "supporting_count": 10,
+   "test": "Count documents with price_adjustment_mechanism = index (or CPI/PPI/commodity/FX) and compare across versions; check whether the later version retains or removes the mechanism.",
+   "testable_by_extraction": true
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C058",
+    "C171",
+    "C172"
+   ],
+   "definition": "Mechanism by which the supplier claims or allocates advanced manufacturing or production tax credits (for example under the Inflation Reduction Act) and passes the value, or a share of it, to the customer, with true-up based on the tax return, audit or annual estimate.",
+   "term": "IRA production tax credit pass-through"
+  },
+  {
+   "contract_ids": [
+    "C174"
+   ],
+   "definition": "A right to apply prior prepayments or undelivered purchase amounts as a credit against future purchases, often accompanied by a right of first refusal on new equipment.",
+   "term": "Purchase credit facility"
+  },
+  {
+   "contract_ids": [
+    "C241",
+    "C316",
+    "C317",
+    "C318"
+   ],
+   "definition": "Arrangement where the customer supplies feedstock and the supplier processes it, returning finished products and by-products for a processing fee; may include mutual tolling and return-product obligations.",
+   "term": "Tolling / toll return products"
+  },
+  {
+   "contract_ids": [
+    "C004"
+   ],
+   "definition": "Supplier deposits software source code with an escrow agent and the distributor receives release and a license on insolvency or another trigger.",
+   "term": "Source-code escrow"
+  },
+  {
+   "contract_ids": [
+    "C128"
+   ],
+   "definition": "A recurring fee to offset supplier personnel and facility costs when no statement of work is issued for a period while the buyer\u2019s equipment remains stored.",
+   "term": "Idle capacity / line reservation fee"
+  },
+  {
+   "contract_ids": [
+    "C323"
+   ],
+   "definition": "Utility develops clean generation or storage resources for the customer\u2019s load while the customer transfers Zonal Resource Credits or similar capacity attributes under a parallel agreement.",
+   "term": "Clean capacity portfolio / ZRC transfer"
+  }
+ ],
+ "notes": "This is a large, heterogeneous sample. Relationship IDs sometimes group different counterparties or separate agreements (for example R1607, R477 and R2347), so relationship-level \u201cchanges\u201d should be verified against the document text. Many exhibits are redacted with [***], [XXX] or [XXXX], which prevents direction-of-change coding for price, caps, volumes and security amounts. Several later documents are exact duplicates or re-filings rather than renegotiations. The filer-role heuristic is unreliable for many contracts (for example C003/C004 are marked unclear). Counts are manual estimates from the provided text, not machine-extracted values. This is not legal advice.",
+ "null_results": [
+  {
+   "looked_for": "A consistent upward or downward price direction across later versions",
+   "what_was_found": "No consistent direction. C052 raised throughput rates while cutting the minimum volume, C140 shortened exclusivity, C162 waived fees, and C321 raised both the minimum purchase percentage and the term. Later documents both increase and decrease economic burdens."
+  },
+  {
+   "looked_for": "A stable first-amendment timing after the base agreement",
+   "what_was_found": "No stable timing. C020 came four days after C019, C080 about two weeks after C079, C058 came in 2023 under a 2009 base MSA, and C142 is a 2017 supply agreement while C141 is a 2022 amendment to a different agreement. The sample is too uneven to support a fixed \u201cfirst change after N months\u201d pattern."
+  },
+  {
+   "looked_for": "Whether exclusivity is generally added over time",
+   "what_was_found": "No. Among clear changes only C004 added exclusivity; C111, C140, C151 and C309 narrowed, limited or ended it."
+  },
+  {
+   "looked_for": "Whether later re-filed documents represent renegotiation",
+   "what_was_found": "No. C050 vs C049, C078 vs C077, C102 vs C101, C109 vs C108, C148 vs C147, C155 vs C154, C176 vs C175, C201 vs C200, C203 vs C202, C215 vs C214, C224 vs C222, C239 vs C237, C261 vs C260, C263 vs C262 and C274 vs C273 repeat the same text. Treating every later document as a renegotiation would overstate change."
+  },
+  {
+   "looked_for": "Whether indemnity or governing-law terms are the most frequently amended",
+   "what_was_found": "No. Price/fee schedules, product or supply schedules and term changes appear more often. Indemnity and governing-law revisions are usually embedded in larger amendments (for example C156 on governing law) rather than being the main repeated target."
+  }
+ ]
+}

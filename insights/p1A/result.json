@@ -1,0 +1,442 @@
+{
+ "findings": [
+  {
+   "caveats": "Manual count from visible text only; many exclusivity provisions are partly redacted or spread across schedules, and I treated a contract as 'exclusive' only where the text clearly grants an exclusive appointment/licence or 100% requirements. Some agreements have multiple products or phases and were counted once.",
+   "claim": "Exclusivity does not reliably bring a minimum purchase or sales commitment: only 8 of the 32 contracts in this sample with an explicit exclusive appointment, exclusive licence or 100% requirements clause also state a numeric minimum purchase, sales or detail commitment.",
+   "counter_contract_ids": [
+    "C046",
+    "C059",
+    "C069",
+    "C076",
+    "C084",
+    "C090",
+    "C094",
+    "C100",
+    "C101",
+    "C103",
+    "C104",
+    "C106",
+    "C110",
+    "C113",
+    "C119",
+    "C120",
+    "C132",
+    "C137",
+    "C140",
+    "C141",
+    "C142",
+    "C145",
+    "C150",
+    "C155"
+   ],
+   "counter_count": 24,
+   "explanation": "In this sample, exclusivity is often granted in exchange for a different kind of commitment (regulatory effort, development diligence, dedicated capacity, or a fee), not a guaranteed volume. Where a volume floor appears with exclusivity, it is typically in a distribution/reseller or co-promotion arrangement drafted around sales targets. This is an inference from the visible clauses, not a legal conclusion.",
+   "fields": [
+    "exclusivity",
+    "minimum_commitment_amount",
+    "volume_commitment_type",
+    "minimum_order_quantity"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you ask for exclusivity, do not assume a volume floor comes with it; negotiate the minimum, forecast binding, and shortfall remedy separately.",
+   "quotes": [
+    {
+     "contract_id": "C084",
+     "quote": "During the Term of this Agreement, Client hereby appoints Cardinal Health to act as Client\u2019s sole and exclusive distributor of Products within the Territory."
+    },
+    {
+     "contract_id": "C026",
+     "quote": "LiveWire hereby appoints KYMCO as LiveWire\u2019s exclusive manufacturer for the Covered Products"
+    }
+   ],
+   "segment": "supply, distribution, manufacturing and service agreements with an explicit exclusive appointment or 100% requirements clause",
+   "supporting_contract_ids": [
+    "C026",
+    "C030",
+    "C038",
+    "C039",
+    "C060",
+    "C136",
+    "C147",
+    "C149"
+   ],
+   "supporting_count": 8,
+   "test": "Among contracts with exclusivity = exclusive, measure share with minimum_commitment_amount present or volume_commitment_type in (minimum purchase, minimum sales, minimum detail); compare with contracts where exclusivity = non_exclusive; restrict to supply/distribution/manufacturing/service agreements.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Only 20 contracts had a clearly verifiable numeric minimum. Redaction prevented verification in others, and 'shortfall consequence' was counted only where the contract expressly provides a payment, take-or-pay charge, liquidated damages or a purchase-order true-up; a mere right to terminate was not counted as a payment remedy.",
+   "claim": "A numeric minimum purchase or sales commitment is not usually backed by an express pay-shortfall or take-or-pay formula: only 7 of the 20 contracts I could verify with a numeric minimum also contained an explicit shortfall payment, take-or-pay charge or liquidated-damages mechanism.",
+   "counter_contract_ids": [
+    "C030",
+    "C038",
+    "C039",
+    "C060",
+    "C066",
+    "C070",
+    "C092",
+    "C117",
+    "C123",
+    "C136",
+    "C147",
+    "C149",
+    "C153"
+   ],
+   "counter_count": 13,
+   "explanation": "Where a minimum exists but no shortfall formula is stated, the contract typically leaves the consequence to breach/termination, exclusivity loss, carry-over or renegotiation. That is a weaker economic protection for the supplier than a take-or-pay clause. The inference is that principals should distinguish a 'minimum to keep exclusivity' from a 'minimum payment regardless of purchase'.",
+   "fields": [
+    "minimum_commitment_amount",
+    "shortfall_consequence",
+    "volume_commitment_type",
+    "liquidated_damages"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you accept a minimum volume, ask for an express shortfall consequence (take-or-pay, deficiency payment, or liquidated damages with a cap), not just a termination right.",
+   "quotes": [
+    {
+     "contract_id": "C011",
+     "quote": "all obligations of Buyer under a Location Agreement to purchase Fuel shall be on a \u201ctake or pay\u201d basis"
+    },
+    {
+     "contract_id": "C092",
+     "quote": "Buyer shall place Purchase Orders with NGC for no less than 50 kilograms of Cannabis flos"
+    }
+   ],
+   "segment": "contracts with a numeric minimum purchase, sales or volume commitment",
+   "supporting_contract_ids": [
+    "C008",
+    "C011",
+    "C019",
+    "C026",
+    "C049",
+    "C062",
+    "C130"
+   ],
+   "supporting_count": 7,
+   "test": "Among contracts with minimum_commitment_amount present, measure share with shortfall_consequence in (take-or-pay, deficiency payment, liquidated damages, purchase true-up) versus those with only a termination or exclusivity remedy.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Term and price visibility are often redacted; I counted only contracts where the initial term and at least one price-adjustment mechanism were visible. 'Price adjustment' includes indexation, rate schedules, annual review, PPI/CPI, or a formula; a fixed price with no adjustment was treated as a counterexample even if it had a change-order mechanism.",
+   "claim": "Long-term commitments are usually paired with price movement, not a price hold: of 28 contracts with an initial term of five years or more where pricing was visible, 24 contained an index, rate schedule, annual price review or other price-adjustment mechanism.",
+   "counter_contract_ids": [
+    "C011",
+    "C101",
+    "C104",
+    "C156"
+   ],
+   "counter_count": 4,
+   "explanation": "Over a multi-year term, suppliers and buyers typically preserve economic alignment through an index, rate schedule or periodic review, while fixed-price holds are more common in construction or in agreements with negotiated rate certainty. This is an inference from the terms, not a claim that every long-term contract is economically equivalent.",
+   "fields": [
+    "initial_term_length",
+    "price_adjustment_mechanism",
+    "price_hold_period",
+    "price_increase_cap"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you ask for a long term, expect to be asked for an index, rate schedule or annual review; if you want a price hold, expect a shorter term or a specific negotiated cap.",
+   "quotes": [
+    {
+     "contract_id": "C081",
+     "quote": "Danforth reserves the right to an annual increase in rates set forth in the Exhibits of up to 6%, effective January 1 of each year"
+    }
+   ],
+   "segment": "contracts with initial_term_length of five years or more and visible pricing",
+   "supporting_contract_ids": [
+    "C002",
+    "C021",
+    "C026",
+    "C028",
+    "C040",
+    "C048",
+    "C062",
+    "C068",
+    "C069",
+    "C073",
+    "C075",
+    "C078",
+    "C081",
+    "C106",
+    "C110",
+    "C121",
+    "C129",
+    "C131",
+    "C137",
+    "C145",
+    "C148",
+    "C149",
+    "C153",
+    "C155"
+   ],
+   "supporting_count": 24,
+   "test": "Among contracts with initial_term_length >= 5 years, measure share with price_adjustment_mechanism not equal to none or price_hold_period < initial_term_length; compare with contracts < 5 years.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Many liability clauses are redacted; I counted only contracts where the cap formula was legible. I treated a cap as 'fees-based' when it is expressed as fees/payments received over a stated period or contract value, and as 'fixed dollar' only when a specific dollar amount is stated. Some caps combine both.",
+   "claim": "Liability caps are overwhelmingly formula-based rather than fixed-dollar: 16 of the 20 caps I could verify were tied to fees, payments received or contract value, while only 4 used a fixed dollar cap.",
+   "counter_contract_ids": [
+    "C004",
+    "C047",
+    "C056",
+    "C091"
+   ],
+   "counter_count": 4,
+   "explanation": "Formula-based caps keep the supplier\u2019s exposure proportionate to the revenue it receives, and they are the default across supply, services, SaaS and custody agreements. Fixed caps appear where the parties have priced a specific maximum exposure. This is a observed pattern in the sample.",
+   "fields": [
+    "liability_cap",
+    "liability_cap_basis",
+    "total_contract_value"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "If you ask for a higher cap, expect the other side to propose a multiple of fees or contract value, not a fixed dollar number; negotiate the multiple and the look-back period.",
+   "quotes": [
+    {
+     "contract_id": "C074",
+     "quote": "EXCEED THE AMOUNTS ACTUALLY PAID BY CUSTOMER UNDER THIS AGREEMENT DURING THE TWELVE (12) MONTHS PRIOR TO THE DATE ON WHICH THE FIRST CLAIM OR CAUSE OF ACTION GIVING RISE TO LIABILITY UNDER THIS AGREEMENT AROSE."
+    },
+    {
+     "contract_id": "C047",
+     "quote": "IN NO EVENT WILL THE TOTAL COMBINED LIABILITY (WHETHER IN CONTRACT, TORT OR OTHERWISE) OF EXPANSEFT EXCEED $100,000."
+    }
+   ],
+   "segment": "contracts with a stated aggregate liability cap",
+   "supporting_contract_ids": [
+    "C031",
+    "C052",
+    "C067",
+    "C068",
+    "C070",
+    "C072",
+    "C074",
+    "C084",
+    "C089",
+    "C097",
+    "C118",
+    "C129",
+    "C131",
+    "C143",
+    "C151",
+    "C155"
+   ],
+   "supporting_count": 16,
+   "test": "Among contracts with liability_cap present, classify liability_cap_basis as fees-based/contract-value versus fixed-dollar; count each and compare the distribution by transaction type.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "This is a prevalence finding, not a claim that every cap has every carve-out. Some carve-outs are spread between the cap and the consequential-damages exclusion, and redactions may hide others.",
+   "claim": "When a fees-based liability cap is used, it almost always comes with uncapped carve-outs for one or more of indemnification, confidentiality, gross negligence/willful misconduct and intellectual property: all 12 caps I checked in detail had at least one such express exception.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The cap protects ordinary operational claims, while the carve-outs leave the highest-risk categories outside the cap. This is an inference from the structure of the clauses, and it matters because the headline cap can understate the real risk if the principal\u2019s key risks are carved out.",
+   "fields": [
+    "liability_cap",
+    "liability_cap_basis",
+    "liability_limitation_carve_outs",
+    "consequential_damages_exclusion"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Read the carve-outs, not just the cap: if indemnity, confidentiality, IP and gross negligence are uncapped, the headline cap is not the real risk number.",
+   "quotes": [
+    {
+     "contract_id": "C040",
+     "quote": "(I) OF BREACH BY EITHER PARTY OF CLAUSES 11 OR 12"
+    }
+   ],
+   "segment": "contracts with a fees-based cap and detailed limitation-of-liability clause",
+   "supporting_contract_ids": [
+    "C006",
+    "C031",
+    "C040",
+    "C052",
+    "C067",
+    "C070",
+    "C084",
+    "C097",
+    "C129",
+    "C131",
+    "C145",
+    "C151"
+   ],
+   "supporting_count": 12,
+   "test": "Among contracts with liability_cap_basis = fees-based or 12-month fees, measure share with liability_limitation_carve_outs containing indemnification, confidentiality, gross negligence/willful misconduct, or IP; compare with contracts with fixed-dollar caps.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Counted only contracts with an express automatic renewal mechanism and a visible notice period. Contracts that renew only by mutual written agreement were not counted as automatic renewal.",
+   "claim": "Automatic renewal nearly always comes with a non-renewal notice window: in all 12 auto-renewing contracts I checked, the contract states a notice period, commonly 30 to 180 days, before the renewal date.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "An evergreen clause is only workable if one side can stop it, so the notice window is the operational price of automatic renewal. This is a sequence pattern: renewal happens by default unless a calendar-driven notice is given.",
+   "fields": [
+    "renewal_mechanism",
+    "non_renewal_notice_days",
+    "initial_term_length"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "If you accept automatic renewal, calendar the non-renewal notice date immediately; the notice window is the real termination right.",
+   "quotes": [
+    {
+     "contract_id": "C031",
+     "quote": "The Term shall automatically renew for the Renewal Terms set forth in the Cover Page, unless Customer gives Service Provider written notice of non-renewal at least thirty (30) days prior to the end of the then-current Term."
+    }
+   ],
+   "segment": "contracts with renewal_mechanism = automatic",
+   "supporting_contract_ids": [
+    "C002",
+    "C020",
+    "C021",
+    "C023",
+    "C031",
+    "C035",
+    "C036",
+    "C049",
+    "C059",
+    "C066",
+    "C069",
+    "C072"
+   ],
+   "supporting_count": 12,
+   "test": "Among contracts with renewal_mechanism = automatic, measure share with non_renewal_notice_days > 0 and report the distribution of notice days; compare with contracts that renew only by mutual agreement.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Limited to construction, EPC and design-build style contracts in the sample; not every construction contract has an extracted change_request_process, so the count is from visible text rather than a full database query.",
+   "claim": "In construction and EPC agreements, changes to scope travel with a written Change Order that adjusts price and/or schedule: all 6 construction/EPC contracts I checked required written change authorization for price or schedule relief.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "This is a deliberate exchange: the owner gets a controlled scope-change process, and the contractor gets pricing and time relief only through that process. The contracts repeatedly warn that verbal or unapproved changes are at the contractor\u2019s risk.",
+   "fields": [
+    "change_request_process",
+    "price_adjustment_mechanism",
+    "total_contract_value"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you direct a change, issue it in writing with a price/schedule reservation; if you are the contractor, do not proceed without a signed Change Order unless you are prepared to fund the change yourself.",
+   "quotes": [
+    {
+     "contract_id": "C126",
+     "quote": "Contractor is not authorized to make any changes to the Scope of Work"
+    },
+    {
+     "contract_id": "C128",
+     "quote": "A Change Order constitutes a full and complete agreement for all impacts on Contractor of any kind or nature from the Change Order."
+    }
+   ],
+   "segment": "construction, EPC and design-build agreements",
+   "supporting_contract_ids": [
+    "C010",
+    "C057",
+    "C082",
+    "C126",
+    "C128",
+    "C156"
+   ],
+   "supporting_count": 6,
+   "test": "Among construction/EPC contracts with change_request_process present, measure share requiring a written Change Order or amendment before price_adjustment_mechanism applies.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Forecast provisions are often redacted and vary by product, so I counted only contracts where a binding portion of a rolling forecast was expressly stated. 'Binding' includes firm-order or committed-period language, not merely a good-faith estimate.",
+   "claim": "In supply and manufacturing agreements with a rolling forecast, only the near-term horizon is usually binding: 12 of 16 checked contracts made the first one to six months firm (most often three or six months), while the remainder of the 12-24 month forecast stayed non-binding; 4 contracts kept the whole forecast non-binding and relied only on purchase orders.",
+   "counter_contract_ids": [
+    "C002",
+    "C026",
+    "C063",
+    "C076"
+   ],
+   "counter_count": 4,
+   "explanation": "This is a standard allocation of supply-chain risk: the buyer obtains long visibility for planning, while the supplier obtains only a short firm commitment. The pattern is inferred from the forecast clauses and their stated binding periods.",
+   "fields": [
+    "forecast_binding_type",
+    "binding_forecast_period",
+    "forecast_horizon",
+    "minimum_commitment_amount"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you need a longer firm horizon, negotiate it expressly; otherwise assume only the first quarter or two of your forecast is binding to the supplier.",
+   "quotes": [
+    {
+     "contract_id": "C112",
+     "quote": "the Forecast for the first [***] ([***]) months thereof shall constitute a binding and firm order"
+    },
+    {
+     "contract_id": "C063",
+     "quote": "The Parties understand and agree that such forecast is for informational and planning purposes"
+    }
+   ],
+   "segment": "supply and manufacturing agreements with a rolling forecast",
+   "supporting_contract_ids": [
+    "C008",
+    "C015",
+    "C028",
+    "C040",
+    "C048",
+    "C049",
+    "C052",
+    "C073",
+    "C086",
+    "C112",
+    "C123",
+    "C129"
+   ],
+   "supporting_count": 12,
+   "test": "Among supply/manufacturing contracts with forecast_binding_type = binding, report the distribution of binding_forecast_period (months) against forecast_horizon (months); compare with contracts where forecast_binding_type = non_binding.",
+   "testable_by_extraction": true
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C147"
+   ],
+   "definition": "Minimum Detail Requirements: the minimum number and type of in-person Details per quarter, including minimums for [***] Details and [***] Details, assessed as a performance obligation of the co-promoter.",
+   "term": "Minimum Detail Requirements"
+  },
+  {
+   "contract_ids": [
+    "C147"
+   ],
+   "definition": "Market Share Threshold / Performance Bonus: a quarterly market-share threshold above which the co-promoter earns a bonus equal to a fixed percentage of specified net sales multiplied by the excess market share over the threshold.",
+   "term": "Market Share Threshold and Performance Bonus"
+  },
+  {
+   "contract_ids": [
+    "C143",
+    "C151"
+   ],
+   "definition": "Stronghold Self Operation: the host\u2019s self-help right, after an uncured payment default, to redirect mining revenue or retain electricity sales for its own account until the default is cured or the equipment is reconfigured or stored.",
+   "term": "Stronghold Self Operation"
+  },
+  {
+   "contract_ids": [
+    "C142"
+   ],
+   "definition": "Bank-Built Plan: a pre-agreed plan for the supplier to build product or reserve capacity ahead of the buyer\u2019s orders in order to bridge a production-line transfer, with the buyer bearing specified extra packaging or capacity costs.",
+   "term": "Bank-Built Plan"
+  }
+ ],
+ "notes": "This is a manual pattern review across the provided SEC-filed contracts. Many key economic terms are redacted as [***], so counts are based only on visible text and should be treated as directional rather than exhaustive. Where a contract contains multiple products, phases or territories, I counted the contract once. Filer-role and industry labels are not used to decide liability. Nothing here is legal advice; the patterns are negotiation signals for a principal, not conclusions about any specific agreement.",
+ "null_results": [
+  {
+   "looked_for": "Exclusivity paired with minimum purchase commitments",
+   "what_was_found": "No consistent positive association. In explicit exclusivity arrangements, most contracts (24 of 32 checked) stated no numeric minimum purchase, sales or detail commitment. Exclusivity with a minimum appears mainly in distribution/reseller and co-promotion structures (C026, C030, C038, C039, C060, C136, C147, C149)."
+  },
+  {
+   "looked_for": "Take-or-pay or minimum volume paired with allocation priority or supply assurance",
+   "what_was_found": "No consistent association. Most minimum-volume contracts in the sample either keep ordinary non-exclusive or firm service (C011, C019, C049, C130) or are silent as to priority. C062 is the clearest example where a minimum monthly charge is tied to a committed capacity ramp; the other minimum commitments did not buy an express super-priority allocation."
+  },
+  {
+   "looked_for": "Most-favoured-customer pricing paired with volume commitments",
+   "what_was_found": "Too few examples to count. Only C066 contains an express MFN clause, and it also contains a minimum annual purchase obligation; the other volume contracts did not contain an MFN. No pattern can be drawn from one example."
+  },
+  {
+   "looked_for": "Higher liability cap paired with a higher price",
+   "what_was_found": "No evidence of a separate 'pay more, get a higher cap' exchange. Caps are overwhelmingly formulaic and scale automatically with fees or contract value; the negotiated variables were the multiple and the look-back period, not a standalone higher cap."
+  },
+  {
+   "looked_for": "Longer payment terms paired with a lower price",
+   "what_was_found": "No consistent evidence. Extended payment terms (60 days or more) appear in C026, C070, C076, C093, C113, C136, C142 and C145, but they are not systematically paired with lower prices. Several of those contracts instead pair longer terms with late-payment interest, suspension rights or both (C026, C070, C113)."
+  }
+ ]
+}

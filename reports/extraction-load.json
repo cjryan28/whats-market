@@ -1,0 +1,565 @@
+{
+ "in_scope": 3762,
+ "extracted": 3728,
+ "values": 109626,
+ "kept": 106667,
+ "changes": 5177,
+ "changes_kept": 4924,
+ "dropped_unverified": 2959,
+ "stages": {
+  "later agreement": 270,
+  "first agreement": 1811,
+  "amendment": 1489,
+  "order or SOW": 158
+ },
+ "types": {
+  "management_and_professional_services": 738,
+  "supply_and_manufacturing": 1087,
+  "facility_and_hosting_services": 194,
+  "none_fit": 228,
+  "ip_license_and_co_development": 174,
+  "distribution_and_reseller": 373,
+  "equipment_purchase": 122,
+  "construction_epc_services": 178,
+  "sales_agent_representation": 38,
+  "power_and_energy_supply": 110,
+  "transition_services": 70,
+  "strategic_alliance_joint_development": 92,
+  "raw_material_supply": 172,
+  "financial_processing_services": 152
+ },
+ "per_field": {
+  "acceptance_testing": {
+   "values": 1040,
+   "dropped": 32
+  },
+  "anti_corruption": {
+   "values": 581,
+   "dropped": 29
+  },
+  "assignment_restriction": {
+   "values": 1689,
+   "dropped": 46
+  },
+  "attorneys_fees_allocation": {
+   "values": 673,
+   "dropped": 18
+  },
+  "audit_notice_days": {
+   "values": 341,
+   "dropped": 5
+  },
+  "audit_right": {
+   "values": 1104,
+   "dropped": 39
+  },
+  "binding_forecast_period": {
+   "values": 244,
+   "dropped": 2
+  },
+  "breach_cure_period_days": {
+   "values": 1497,
+   "dropped": 21
+  },
+  "business_continuity_plan": {
+   "values": 173,
+   "dropped": 7
+  },
+  "change_of_control": {
+   "values": 644,
+   "dropped": 24
+  },
+  "change_request_process": {
+   "values": 1293,
+   "dropped": 30
+  },
+  "conditions_precedent": {
+   "values": 473,
+   "dropped": 15
+  },
+  "confidentiality_obligation": {
+   "values": 1798,
+   "dropped": 63
+  },
+  "confidentiality_survival_period": {
+   "values": 813,
+   "dropped": 11
+  },
+  "consequential_damages_exclusion": {
+   "values": 1369,
+   "dropped": 48
+  },
+  "contracted_quantity_or_capacity": {
+   "values": 816,
+   "dropped": 13
+  },
+  "contractual_limitation_period": {
+   "values": 143,
+   "dropped": 3
+  },
+  "cost_pass_through": {
+   "values": 663,
+   "dropped": 30
+  },
+  "cost_reduction_commitment": {
+   "values": 45
+  },
+  "currency": {
+   "values": 1832,
+   "dropped": 47
+  },
+  "customer_supplied_materials": {
+   "values": 881,
+   "dropped": 63
+  },
+  "data_protection": {
+   "values": 590,
+   "dropped": 11
+  },
+  "deemed_acceptance": {
+   "values": 448,
+   "dropped": 7
+  },
+  "defect_or_rejection_threshold": {
+   "values": 159,
+   "dropped": 4
+  },
+  "delivery_schedule": {
+   "values": 1017,
+   "dropped": 47
+  },
+  "delivery_terms": {
+   "values": 840,
+   "dropped": 14
+  },
+  "discontinuation_notice": {
+   "values": 141,
+   "dropped": 2
+  },
+  "dispute_resolution": {
+   "values": 1849,
+   "dropped": 44
+  },
+  "document_type": {
+   "values": 3493,
+   "dropped": 31
+  },
+  "effective_date": {
+   "values": 3155,
+   "dropped": 72
+  },
+  "equity_consideration": {
+   "values": 171,
+   "dropped": 6
+  },
+  "exclusivity": {
+   "values": 1080,
+   "dropped": 26
+  },
+  "expense_reimbursement": {
+   "values": 543,
+   "dropped": 24
+  },
+  "export_control_sanctions": {
+   "values": 590,
+   "dropped": 18
+  },
+  "field_of_use": {
+   "values": 578,
+   "dropped": 18
+  },
+  "force_majeure": {
+   "values": 1474,
+   "dropped": 46
+  },
+  "force_majeure_termination_threshold_days": {
+   "values": 644,
+   "dropped": 14
+  },
+  "forecast_binding_type": {
+   "values": 560,
+   "dropped": 14
+  },
+  "forecast_horizon": {
+   "values": 450,
+   "dropped": 2
+  },
+  "governance_committee": {
+   "values": 254,
+   "dropped": 8
+  },
+  "governing_law": {
+   "values": 2192,
+   "dropped": 25
+  },
+  "implied_warranties_disclaimed": {
+   "values": 1012,
+   "dropped": 24
+  },
+  "indemnification": {
+   "values": 1579,
+   "dropped": 31
+  },
+  "initial_term_length": {
+   "values": 2227,
+   "dropped": 48
+  },
+  "inspection_rejection_period": {
+   "values": 649,
+   "dropped": 9
+  },
+  "insurance_minimum_coverage": {
+   "values": 620,
+   "dropped": 6
+  },
+  "insurance_requirement": {
+   "values": 1038,
+   "dropped": 19
+  },
+  "inventory_buyback_on_termination": {
+   "values": 335,
+   "dropped": 8
+  },
+  "invoice_dispute_mechanism": {
+   "values": 599,
+   "dropped": 10
+  },
+  "invoicing_frequency": {
+   "values": 1555,
+   "dropped": 31
+  },
+  "ip_license_grant": {
+   "values": 1113,
+   "dropped": 65
+  },
+  "ip_ownership": {
+   "values": 1195,
+   "dropped": 35
+  },
+  "jury_trial_waiver": {
+   "values": 507,
+   "dropped": 5
+  },
+  "last_time_buy": {
+   "values": 64,
+   "dropped": 3
+  },
+  "late_delivery_remedy": {
+   "values": 534,
+   "dropped": 18
+  },
+  "late_payment_interest": {
+   "values": 834,
+   "dropped": 9
+  },
+  "liability_cap": {
+   "values": 1111,
+   "dropped": 28
+  },
+  "liability_cap_basis": {
+   "values": 1089,
+   "dropped": 30
+  },
+  "liability_limitation_carve_outs": {
+   "values": 866,
+   "dropped": 31
+  },
+  "liquidated_damages": {
+   "values": 316,
+   "dropped": 3
+  },
+  "marketing_promotion_obligation": {
+   "values": 247,
+   "dropped": 3
+  },
+  "milestone_payments": {
+   "values": 242,
+   "dropped": 11
+  },
+  "minimum_commitment_amount": {
+   "values": 531,
+   "dropped": 7
+  },
+  "minimum_order_quantity": {
+   "values": 172,
+   "dropped": 1
+  },
+  "most_favoured_customer": {
+   "values": 105
+  },
+  "non_compete_non_solicit": {
+   "values": 522,
+   "dropped": 20
+  },
+  "non_compete_post_term_period": {
+   "values": 303,
+   "dropped": 3
+  },
+  "non_renewal_notice_days": {
+   "values": 737,
+   "dropped": 7
+  },
+  "nre_and_tooling_charges": {
+   "values": 112,
+   "dropped": 3
+  },
+  "order_cancellation_charges": {
+   "values": 304,
+   "dropped": 7
+  },
+  "order_mechanism": {
+   "values": 1358,
+   "dropped": 47
+  },
+  "packaging_and_labeling": {
+   "values": 625,
+   "dropped": 15
+  },
+  "parties_and_roles": {
+   "values": 3509,
+   "dropped": 183
+  },
+  "pass_through_markup": {
+   "values": 264,
+   "dropped": 5
+  },
+  "payment_terms_days": {
+   "values": 1734,
+   "dropped": 15
+  },
+  "performance_security": {
+   "values": 340,
+   "dropped": 13
+  },
+  "performance_site": {
+   "values": 1307,
+   "dropped": 65
+  },
+  "performance_standard": {
+   "values": 1408,
+   "dropped": 38
+  },
+  "post_production_support": {
+   "values": 341,
+   "dropped": 13
+  },
+  "prepayment_or_deposit": {
+   "values": 482,
+   "dropped": 10
+  },
+  "price_adjustment_mechanism": {
+   "values": 1406,
+   "dropped": 40
+  },
+  "price_change_notice_period": {
+   "values": 268,
+   "dropped": 4
+  },
+  "price_hold_period": {
+   "values": 177
+  },
+  "price_increase_cap": {
+   "values": 182,
+   "dropped": 1
+  },
+  "price_or_technical_dispute_mechanism": {
+   "values": 367,
+   "dropped": 10
+  },
+  "pricing_basis": {
+   "values": 2486,
+   "dropped": 94
+  },
+  "products_and_services_scope": {
+   "values": 3082,
+   "dropped": 97
+  },
+  "publicity_restriction": {
+   "values": 901,
+   "dropped": 24
+  },
+  "qualification_or_pilot_phase": {
+   "values": 83,
+   "dropped": 3
+  },
+  "quality_agreement_reference": {
+   "values": 460,
+   "dropped": 21
+  },
+  "ramp_up_period": {
+   "values": 43,
+   "dropped": 2
+  },
+  "rebate_discount_or_credit": {
+   "values": 168,
+   "dropped": 1
+  },
+  "recall_cost_allocation": {
+   "values": 325,
+   "dropped": 14
+  },
+  "regulatory_responsibility": {
+   "values": 1112,
+   "dropped": 31
+  },
+  "renewal_mechanism": {
+   "values": 1428,
+   "dropped": 38
+  },
+  "renewal_term_length": {
+   "values": 975,
+   "dropped": 16
+  },
+  "responsible_sourcing_esg": {
+   "values": 192,
+   "dropped": 5
+  },
+  "revenue_share_royalty_or_commission_rate": {
+   "values": 343,
+   "dropped": 5
+  },
+  "right_of_first_refusal_or_offer": {
+   "values": 248,
+   "dropped": 5
+  },
+  "safety_stock": {
+   "values": 93,
+   "dropped": 1
+  },
+  "second_source_rights": {
+   "values": 364,
+   "dropped": 3
+  },
+  "sell_off_period": {
+   "values": 63
+  },
+  "service_level_terms": {
+   "values": 379,
+   "dropped": 18
+  },
+  "set_off_rights": {
+   "values": 530,
+   "dropped": 11
+  },
+  "shortage_allocation": {
+   "values": 197,
+   "dropped": 12
+  },
+  "shortfall_consequence": {
+   "values": 460,
+   "dropped": 19
+  },
+  "specific_performance_right": {
+   "values": 801,
+   "dropped": 17
+  },
+  "specifications_reference": {
+   "values": 1632,
+   "dropped": 93
+  },
+  "step_in_or_manufacturing_license": {
+   "values": 234,
+   "dropped": 10
+  },
+  "subcontracting_restriction": {
+   "values": 1010,
+   "dropped": 32
+  },
+  "sublicensing_permitted": {
+   "values": 630,
+   "dropped": 21
+  },
+  "supplier_data_use_rights": {
+   "values": 319,
+   "dropped": 6
+  },
+  "suspension_right": {
+   "values": 854,
+   "dropped": 21
+  },
+  "tax_allocation": {
+   "values": 1226,
+   "dropped": 32
+  },
+  "term_end_trigger": {
+   "values": 2218,
+   "dropped": 47
+  },
+  "termination_fee": {
+   "values": 354,
+   "dropped": 6
+  },
+  "termination_for_convenience": {
+   "values": 1256,
+   "dropped": 33
+  },
+  "termination_for_insolvency": {
+   "values": 1159,
+   "dropped": 24
+  },
+  "termination_for_supply_or_quality_failure": {
+   "values": 384,
+   "dropped": 10
+  },
+  "termination_notice_days": {
+   "values": 937,
+   "dropped": 5
+  },
+  "termination_payment_basis": {
+   "values": 1030,
+   "dropped": 35
+  },
+  "territory": {
+   "values": 820,
+   "dropped": 42
+  },
+  "title_and_risk_transfer": {
+   "values": 821,
+   "dropped": 21
+  },
+  "tooling_ownership": {
+   "values": 254,
+   "dropped": 11
+  },
+  "total_contract_value": {
+   "values": 561,
+   "dropped": 23
+  },
+  "transition_assistance": {
+   "values": 384,
+   "dropped": 3
+  },
+  "unit_price_or_rate": {
+   "values": 1968,
+   "dropped": 27
+  },
+  "upfront_or_reservation_fee": {
+   "values": 165,
+   "dropped": 1
+  },
+  "volume_commitment_type": {
+   "values": 881,
+   "dropped": 29
+  },
+  "warranty_period": {
+   "values": 425,
+   "dropped": 6
+  },
+  "warranty_remedy": {
+   "values": 790,
+   "dropped": 26
+  },
+  "warranty_remedy_exclusive": {
+   "values": 440,
+   "dropped": 5
+  },
+  "warranty_scope": {
+   "values": 1345,
+   "dropped": 39
+  },
+  "wind_down_period": {
+   "values": 170,
+   "dropped": 1
+  }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "label": "2d-p3B",
+ "phase": "2d",
+ "model": "subq-savant-1.4",
+ "id": "chatcmpl-mxm12cpt_jnr154",
+ "started": "2026-12-13T07:40:31",
+ "seconds": 1041.1,
+ "prompt_tokens": 2980163,
+ "completion_tokens": 53120,
+ "reasoning_tokens": 40241,
+ "finish_reason": "stop",
+ "est_cost_usd": 0.3246,
+ "params": {
+  "model": "subq-savant-1.4",
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "insight_result",
+    "strict": true,
+    "schema": {
+     "type": "object",
+     "properties": {
+      "findings": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "claim": {
+          "type": "string"
+         },
+         "pattern_type": {
+          "type": "string",
+          "enum": [
+           "trade_off",
+           "asymmetry",
+           "direction_of_change",
+           "sequence",
+           "prevalence",
+           "absence",
+           "variation_by_segment"
+          ]
+         },
+         "explanation": {
+          "type": "string"
+         },
+         "fields": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "segment": {
+          "type": "string"
+         },
+         "supporting_contract_ids": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "counter_contract_ids": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "supporting_count": {
+          "type": "integer"
+         },
+         "counter_count": {
+          "type": "integer"
+         },
+         "quotes": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "contract_id": {
+             "type": "string"
+            },
+            "quote": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "contract_id",
+            "quote"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "testable_by_extraction": {
+          "type": "boolean"
+         },
+         "test": {
+          "type": "string"
+         },
+         "principal_takeaway": {
+          "type": "string"
+         },
+         "caveats": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "claim",
+         "pattern_type",
+         "explanation",
+         "fields",
+         "segment",
+         "supporting_contract_ids",
+         "counter_contract_ids",
+         "supporting_count",
+         "counter_count",
+         "quotes",
+         "testable_by_extraction",
+         "test",
+         "principal_takeaway",
+         "caveats"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "null_results": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "looked_for": {
+          "type": "string"
+         },
+         "what_was_found": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "looked_for",
+         "what_was_found"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "new_terms": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "term": {
+          "type": "string"
+         },
+         "definition": {
+          "type": "string"
+         },
+         "contract_ids": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "term",
+         "definition",
+         "contract_ids"
+        ],
+        "additionalProperties": false
+       }
+      },
+      "notes": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "findings",
+      "null_results",
+      "new_terms",
+      "notes"
+     ],
+     "additionalProperties": false
+    }
+   }
+  },
+  "reasoning_effort": "high"
+ },
+ "pass": 3,
+ "sample": "B",
+ "contracts": 167,
+ "wall_seconds": 1041.1
+}

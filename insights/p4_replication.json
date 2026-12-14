@@ -1,0 +1,99 @@
+{
+ "matches": [
+  {
+   "a_index": 4,
+   "b_index": 7,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Late-delivery liquidated damages are common in supply agreements, capped at a modest percentage of order value (around 5-10% in the clearest examples), and are usually stated as the buyer's sole remedy.",
+   "note": "A gives a cap range of 5-20% and B gives 5-10% with per-day accrual. The merged claim uses the narrower, commonly supported range."
+  },
+  {
+   "a_index": 13,
+   "b_index": 8,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Force majeure clauses suspend the supplier's delivery or performance obligations but generally do not excuse the buyer's payment obligation.",
+   "note": "A adds that no replacement-supply obligation is imposed. B notes one exception (C027), which suspends take-or-pay obligations."
+  },
+  {
+   "a_index": 6,
+   "b_index": 0,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Second-source or switching rights are triggered by a defined supply failure rather than being available at will.",
+   "note": "A also covers loss of exclusivity and step-in, and specifies a repeated or prolonged failure (60-90 days or 2-4 failures). B only establishes that the rights are conditional on failure or shortage."
+  },
+  {
+   "a_index": 1,
+   "b_index": 9,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Buyer rights to manufacture the product themselves after a supplier failure are rare in supply and manufacturing agreements.",
+   "note": "A combines second-source and manufacturing rights (about 10 contracts) and notes they cluster in strategic sectors. B counts only manufacturing licences or escrow (2 documents)."
+  },
+  {
+   "a_index": 3,
+   "b_index": 5,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Reserved or dedicated supplier capacity is typically given in exchange for buyer volume commitments.",
+   "note": "A adds that the buyer's shortfall remedy is a fee or forecast adjustment. B adds that prepayments are used as consideration, and notes 2 counterexamples."
+  },
+  {
+   "a_index": 0,
+   "b_index": 3,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Safety stock obligations appear in a minority of manufacturing and supply agreements and are often linked to materials supply.",
+   "note": "The framing differs: A says safety stock appears in 'only about one third' of pharma/medtech agreements, while B calls it 'a common ask' (6 contracts) and characterises it as raw-material buffers. Both are consistent with presence in a subset of agreements."
+  }
+ ],
+ "a_only": [
+  2,
+  5,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "b_only": [
+  1,
+  2,
+  4,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "null_matches": [
+  {
+   "a_looked_for": "IP escrow as a market-standard protection.",
+   "b_looked_for": "Manufacturing technology or source-code escrow.",
+   "merged": "Escrow of source code or technical packages is essentially absent; only one agreement in each sample provides it."
+  },
+  {
+   "a_looked_for": "Absolute buyer priority over all other customers during shortage.",
+   "b_looked_for": "Buyer priority in allocation ahead of other customers.",
+   "merged": "Buyer priority in shortage allocation is essentially not granted; the standard is pro-rata, historic-share or fair-share allocation (B found one first-priority exception)."
+  },
+  {
+   "a_looked_for": "Unrestricted technology transfer including the supplier's core manufacturing know-how after a supply failure.",
+   "b_looked_for": "A step-in right to operate the supplier's facility.",
+   "merged": "Where step-in exists, it covers making the product, not access to the supplier's core process or facility."
+  }
+ ],
+ "contradicted_by_null": [
+  {
+   "side": "B",
+   "index": 1,
+   "null_result": "A found no contract granting absolute buyer priority during shortage, while B reports one contract (C013) giving the buyer first priority. This is a minor tension, likely reflecting the difference between 'absolute' and 'first' priority."
+  }
+ ],
+ "summary": "Six findings match across samples, all agreeing in direction. Two are full matches: late-delivery liquidated damages that are capped and sole-remedy, and force majeure that suspends supplier performance but not buyer payment. Four are partial: failure-triggered second-source rights, rarity of manufacturing step-in, capacity reserved in exchange for volume commitments, and safety stock in a subset of agreements. On safety stock the framing differs: A says 'only one third', B says 'common'. Three null results replicate: escrow is near-absent, buyer allocation priority is absent, and step-in excludes the supplier's core process or facility. A minor tension exists between A's null on absolute allocation priority and B's single first-priority example. Many findings are sample-specific and not replicated. In A these include crypto-hardware asymmetry, warranty remedies, the know-how carve-out, tooling, long terms and subcontractors. In B these include end-of-life notice with last-time buy, cancellation fees, IP split, Incoterms, recall, audit, liability caps and price adjustment."
+}

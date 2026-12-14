@@ -1,0 +1,92 @@
+{
+ "name": "B1",
+ "transaction_types": 40,
+ "fields": 106,
+ "fields_by_section": {
+  "scope": 26,
+  "term_and_cancellation": 19,
+  "unit_economics": 28,
+  "strategic_rights_and_protections": 33
+ },
+ "filters": 19,
+ "templates": 9,
+ "co_occurrence": 20,
+ "gaps_and_biases": 19,
+ "examples_total": 269,
+ "examples_verified": 259,
+ "examples_bad_id": 0,
+ "examples_quote_in_other_contract": 3,
+ "examples_quote_not_found_anywhere": 7,
+ "fields_with_amended_count_gt0": 53,
+ "quote_misses": [
+  {
+   "field": "product_scope",
+   "contract_id": "C242",
+   "found_in": [],
+   "quote": "Product(s) means the cryptocurrency mining hardware and other equipment or merchandise that BITMAIN will sell to the Pur"
+  },
+  {
+   "field": "volume_or_capacity_commitment",
+   "contract_id": "C274",
+   "found_in": [],
+   "quote": "00002 Ongoing Cascade Operation and Production of 900 kg minimum of HALEU, Year 1 (Phase 2)"
+  },
+  {
+   "field": "manufacturing_site",
+   "contract_id": "C280",
+   "found_in": [],
+   "quote": "Section 3(b) (Zones). At any particular time, each Scheduled Delivery (or forecasted quantity) is considered to fall int"
+  },
+  {
+   "field": "second_source_rights",
+   "contract_id": "C271",
+   "found_in": [
+    "C124",
+    "C126",
+    "C271"
+   ],
+   "quote": "Appendix D (Qualified Third-Party Suppliers) includes potential Third-Party Suppliers that the Parties agree, as of the "
+  },
+  {
+   "field": "price_adjustment_mechanism",
+   "contract_id": "C026",
+   "found_in": [
+    "C036",
+    "C064"
+   ],
+   "quote": "if the price of any raw materials used in the manufacture of such Product has increased by at least ten percent (10%) re"
+  },
+  {
+   "field": "payment_milestones",
+   "contract_id": "C200",
+   "found_in": [],
+   "quote": "First Payment\uff1aKRW [**********] on May 14, 2026."
+  },
+  {
+   "field": "warranty_scope",
+   "contract_id": "C231",
+   "found_in": [],
+   "quote": "all Product supplied in connection with this Agreement shall be: (1) of merchantable quality, fit for the purpose intend"
+  },
+  {
+   "field": "liability_cap",
+   "contract_id": "C189",
+   "found_in": [
+    "C189"
+   ],
+   "quote": "EACH PARTY\u2019S CUMULATIVE LIABILITY UNDER THIS AGREEMENT WILL NOT IN ANY EVENT EXCEED THREE MILLION DOLLARS ($3,000,000)"
+  },
+  {
+   "field": "insurance_required",
+   "contract_id": "C021",
+   "found_in": [],
+   "quote": "the insurance coverage shall in no event be less than [***] Dollars per loss occurrence and [***] Dollars in the aggrega"
+  },
+  {
+   "field": "specific_performance_right",
+   "contract_id": "C105",
+   "found_in": [],
+   "quote": "granting of an injunction and specific performance"
+  }
+ ]
+}

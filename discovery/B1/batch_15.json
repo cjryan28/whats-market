@@ -1,0 +1,2867 @@
+{
+ "batch": 15,
+ "contract_ids": [
+  "C281",
+  "C282",
+  "C283",
+  "C284",
+  "C285",
+  "C286",
+  "C287",
+  "C288",
+  "C289",
+  "C290",
+  "C291",
+  "C292",
+  "C293",
+  "C294",
+  "C295",
+  "C296",
+  "C297",
+  "C298",
+  "C299",
+  "C300"
+ ],
+ "call": {
+  "label": "B1-batch15",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjif0ff_is92x5",
+  "started": "2026-12-11T13:35:11",
+  "seconds": 306.8,
+  "prompt_tokens": 108843,
+  "completion_tokens": 50406,
+  "reasoning_tokens": 30608,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.0361,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B1",
+  "batch": 15,
+  "contracts": 20
+ },
+ "result": {
+  "transaction_types": [
+   {
+    "name": "contract_manufacturing",
+    "definition": "A supplier manufactures products to the customer's specifications and sells them to the customer, with the contract governing forecasts, capacity, quality, tooling, pricing and warranties rather than a one-off sale.",
+    "example_contract_ids": [
+     "C282",
+     "C288",
+     "C281"
+    ]
+   },
+   {
+    "name": "supply_of_goods",
+    "definition": "The supplier sells finished goods or materials (units, wafers, dry slides, equipment) to the buyer, with the deal turning on price, quantities, delivery and payment rather than on a continuous service relationship.",
+    "example_contract_ids": [
+     "C290",
+     "C298",
+     "C300"
+    ]
+   },
+   {
+    "name": "commercial_services",
+    "definition": "One party provides services (consulting, research, information-agent, compute hosting, outsourcing) to the other, with fees, service scope, term and liability being the core negotiated terms.",
+    "example_contract_ids": [
+     "C289",
+     "C296",
+     "C297"
+    ]
+   },
+   {
+    "name": "distribution",
+    "definition": "A distributor is granted rights to resell or distribute a manufacturer's products in a defined market, often subject to exclusivity, minimum volumes or market protection.",
+    "example_contract_ids": [
+     "C294",
+     "C291"
+    ]
+   },
+   {
+    "name": "ip_license",
+    "definition": "A licensor grants rights to use its intellectual property, trademarks or know-how (often coupled with manufacturing or packaging obligations), in exchange for royalties or other payments.",
+    "example_contract_ids": [
+     "C292"
+    ]
+   },
+   {
+    "name": "co_development_license",
+    "definition": "Two parties jointly develop technology and one licenses its background IP to the other, with ownership of developed IP, license fees, milestones and revenue sharing as central terms.",
+    "example_contract_ids": [
+     "C299"
+    ]
+   },
+   {
+    "name": "equipment_hosting",
+    "definition": "A hosting provider operates or houses equipment for a customer under an order form, charging service and package fees with a minimum monthly charge and a fixed equipment term.",
+    "example_contract_ids": [
+     "C295"
+    ]
+   }
+  ],
+  "fields": [
+   {
+    "name": "subject_matter_description",
+    "section": "scope",
+    "definition": "A short statement of what is being bought, sold, licensed or developed, taken from the recitals or the scope of work clause (not from an exhibit).",
+    "value_type": "text",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 20,
+    "redaction": "rarely",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire desires to exclusively obtain from KYMCO, and KYMCO desires to provide to LiveWire, contract manufacturing and procurement services in relation to the LiveWire\u2019s Slayer Powertrains"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Licensee desires to obtain the right to prepare, package, distribute, market and sell the Products in and throughout the Territories"
+     },
+     {
+      "contract_id": "C299",
+      "quote": "Midjourney is an independent artificial intelligence (\u201cAI\u201d) research lab, and wishes to partner with Butterfly to: (i) [***] (\u201cField of Use\u201d); (ii) purchase Chips from Butterfly"
+     }
+    ]
+   },
+   {
+    "name": "exclusivity_grant",
+    "section": "scope",
+    "definition": "Whether and in what respect the counterparty is exclusive: the clause granting or denying exclusive manufacture, distribution, license or supply rights, recorded as the strongest exclusivity stated.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "exclusive_manufacture",
+     "exclusive_distribution",
+     "exclusive_license",
+     "limited_exclusive",
+     "non_exclusive",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "commercial_services"
+    ],
+    "observed_in_count": 7,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire hereby appoints KYMCO as LiveWire\u2019s exclusive manufacturer for the Covered Products for a period that begins on the date that KYMCO begins manufacturing such Products and ends five (5) years thereafter"
+     },
+     {
+      "contract_id": "C291",
+      "quote": "During the exclusive territory protection period, and consistent with Ayro\u2019s execution to the volume targets, Cenntro shall not promote or sell the Metro 1 / Ayro 411 and 411X to a third party in the US and Canada."
+     },
+     {
+      "contract_id": "C292",
+      "quote": "a limited exclusive (as provided in Section 7(a)(iv) below), nontransferable (except in accordance with the provisions of Section 13(e) below) right (the \u201cLicense\u201d)"
+     }
+    ]
+   },
+   {
+    "name": "exclusive_territory",
+    "section": "scope",
+    "definition": "The geographic or market territory in which exclusivity or distribution rights apply, as stated in the grant or in a territorial clause; leave blank when no territory is specified.",
+    "value_type": "text",
+    "allowed_values": [],
+    "applies_to": [
+     "distribution",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 4,
+    "redaction": "sometimes",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C291",
+      "quote": "Cenntro shall not promote or sell the Metro 1 / Ayro 411 and 411X to a third party in the US and Canada."
+     },
+     {
+      "contract_id": "C292",
+      "quote": "licensed manufacturer and distributor of cannabis products in the State of Colorado and the State of New Mexico (the \u201cTerritories\u201d)"
+     },
+     {
+      "contract_id": "C294",
+      "quote": "The Distribution Agreement shall remain in full force and effect throughout the United States of America through January 31, 2023."
+     }
+    ]
+   },
+   {
+    "name": "specifications_reference",
+    "section": "scope",
+    "definition": "Whether the contract defines specifications, and where they are located: all text, standards, drawings or acceptance criteria listed in the body or in a referenced exhibit, schedule or statement of work.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "specs_in_body",
+     "specs_in_exhibit_or_sow",
+     "reference_to_supplier_documents",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 8,
+    "redaction": "sometimes",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "KYMCO hereby accepts the appointment and agrees to manufacture and supply to LiveWire the Products in accordance with the Specifications"
+     },
+     {
+      "contract_id": "C296",
+      "quote": "shall be memorialized by entering into specific statements of work (\u201cSOW(s)\u201d)"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Licensee covenants to only use Packaging supplied or expressly approved in writing by Licensor in producing the Licensed Products."
+     }
+    ]
+   },
+   {
+    "name": "rolling_forecast_commitment",
+    "section": "scope",
+    "definition": "A forecast obligation: who provides a rolling forecast, its horizon, and whether part of it is firm or binding for orders.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "binding_forecast",
+     "non_binding_forecast",
+     "order_lead_time_only",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution"
+    ],
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire shall provide KYMCO, on a monthly basis in accordance with the SD&I Process, a rolling forecast indicating LiveWire\u2019s monthly Product requirements for the following twelve (12) months (\u201cForecasts\u201d)."
+     },
+     {
+      "contract_id": "C285",
+      "quote": "Immunome shall provide a rolling non-binding forecast of the expected number and type of Screening Cycles anticipated for the [***] ahead, reflected on a quarterly basis."
+     },
+     {
+      "contract_id": "C294",
+      "quote": "Distributor shall place orders according to the forecast it presented the Company, including quantities and time schedules set forth therein."
+     }
+    ]
+   },
+   {
+    "name": "volume_commitment",
+    "section": "scope",
+    "definition": "A stated minimum purchase, annual reservation or volume target the buyer commits to, whether by units or wafers, separately from a minimum monetary fee.",
+    "value_type": "text",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "distribution"
+    ],
+    "observed_in_count": 3,
+    "redaction": "often",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire agrees to order, each year during the term, an amount of each Product that meets or exceeds the Minimum Annual Volume Commitment for such Product."
+     },
+     {
+      "contract_id": "C291",
+      "quote": "is subject to Ayro\u2019s product orders and production shipments for the Metro 1 / 411 and 411X, of not less than [***] units"
+     },
+     {
+      "contract_id": "C298",
+      "quote": "Customer\u2019s annual reservation for 2025 will be {J wafers."
+     }
+    ]
+   },
+   {
+    "name": "minimum_order_quantity",
+    "section": "scope",
+    "definition": "The smallest quantity the buyer may order in a single order, whether stated in the body or in an exhibit.",
+    "value_type": "text",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing"
+    ],
+    "observed_in_count": 1,
+    "redaction": "sometimes",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "\u201cMinimum Order Quantity\u201d means, with respect to a Product, the minimum number of units that LiveWire must order when it places an Order for such Product, as specified in Exhibit A"
+     }
+    ]
+   },
+   {
+    "name": "capacity_reservation",
+    "section": "scope",
+    "definition": "A commitment by the supplier to reserve, hold or maintain manufacturing capacity for the buyer, or a buyer reservation of capacity by period.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "supplier_must_maintain_capacity",
+     "buyer_reserves_capacity",
+     "both",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods"
+    ],
+    "observed_in_count": 2,
+    "redaction": "often",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C298",
+      "quote": "the Parties wish to amend the quantity of wafers of manufacturing capacity reserved for 2025 and 2026 under the Agreement"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "KYMCO shall: (i) maintain sufficient manufacturing capacity to meet the forecasted volumes for each Product"
+     }
+    ]
+   },
+   {
+    "name": "subcontracting_restriction",
+    "section": "scope",
+    "definition": "Whether and on what conditions the supplier may subcontract or use third parties to perform, including consent requirements.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "subcontracting_prohibited",
+     "subcontracting_with_consent",
+     "subcontracting_permitted",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services"
+    ],
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "KYMCO may subcontract its obligations hereunder, provided that, during the exclusivity period for the Covered Products, KYMCO may not engage subcontractors to manufacture Covered Products without LiveWire\u2019s prior written consent"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "The Licensee shall manufacture the Licensed Products only at Licensee\u2019s Facility in accordance with Applicable Law and shall not utilize third parties to manufacture the Licensed Products except as expressly agreed in writing by Licensor."
+     }
+    ]
+   },
+   {
+    "name": "delivery_terms",
+    "section": "scope",
+    "definition": "The stated delivery point, risk transfer and Incoterms (or equivalent shipping arrangement) for goods delivered.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "incoterm_named",
+     "delivery_at_named_location",
+     "customer_pickup",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "ip_license"
+    ],
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "All Products will be delivered by KYMCO to LiveWire FOB Kaohsiung."
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Licensor shall deliver the Packaging EXW (Incoterms 2010) at 4715 N. Colorado Blvd., Denver, CO 80216"
+     },
+     {
+      "contract_id": "C290",
+      "quote": "The Seller shall deliver the Goods to the location specified by the Buyer here:"
+     }
+    ]
+   },
+   {
+    "name": "acceptance_or_inspection_procedure",
+    "section": "scope",
+    "definition": "The process and period for the buyer to inspect, test and accept or reject delivered goods, services or deliverables.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "express_acceptance_test",
+     "deemed_acceptance_after_period",
+     "inspection_only",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "co_development_license"
+    ],
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C292",
+      "quote": "Licensee shall inspect the Packaging within ten (10) days of receipt of such Packaging (\u201cInspection Period\u201d)"
+     },
+     {
+      "contract_id": "C290",
+      "quote": "The Buyer shall conduct acceptance test of Goods within [ ] business days from the date of delivery"
+     },
+     {
+      "contract_id": "C285",
+      "quote": "Acceptance Criteria: The criteria agreed upon by Arrayjet and Immunome that determine the acceptable level of slide and spot failure."
+     }
+    ]
+   },
+   {
+    "name": "quality_standards",
+    "section": "scope",
+    "definition": "Whether the contract sets quality standards, specifications for incoming materials, or requires a separate quality agreement.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "quality_standards_in_body",
+     "separate_quality_agreement_required",
+     "supplier_quality_system_reference",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "ip_license"
+    ],
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C285",
+      "quote": "Quality Standards: an agreed and documented set of standards for all reagents received from Immunome and amended from time to time with the written agreement from both parties."
+     },
+     {
+      "contract_id": "C296",
+      "quote": "the Parties will to enter into a quality agreement (\u201cQuality Agreement\u201d)"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "will be free from defects in workmanship and will conform to the Specifications"
+     }
+    ]
+   },
+   {
+    "name": "initial_term",
+    "section": "term_and_cancellation",
+    "definition": "The length or end date of the first term of the agreement, recorded in years/months or as an end date; where the term is expressed in an exhibit or is redacted, record as unknown.",
+    "value_type": "duration",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 16,
+    "redaction": "sometimes",
+    "amended_count": 3,
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C286",
+      "quote": "The initial term of this Agreement shall commence on the Effective Date and continue until 31 December 2040."
+     },
+     {
+      "contract_id": "C300",
+      "quote": "Unless terminated earlier pursuant to the terms of this Agreement, this Agreement continues through December 31, 2044"
+     },
+     {
+      "contract_id": "C283",
+      "quote": "This Agreement shall commence on the Effective Date and remain in effect until the end date specified in the Order (the \u201cInitial Term\u201d)."
+     }
+    ]
+   },
+   {
+    "name": "renewal_mechanism",
+    "section": "term_and_cancellation",
+    "definition": "How the agreement continues after the initial term: automatic renewal, mutual written extension, an option held by one party, or continuation subject to a non-extension notice.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "automatic_renewal",
+     "mutual_written_extension",
+     "option_to_extend",
+     "non_extension_notice",
+     "no_renewal"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 7,
+    "redaction": "rarely",
+    "amended_count": 2,
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "this Agreement shall automatically renew for successive five (5) year periods (each, a \u201cRenewal Term\u201d)"
+     },
+     {
+      "contract_id": "C288",
+      "quote": "Following the expiration of the Initial Term this Agreement may be renewed for additional one (1) year periods upon a mutual, executed written extension between 374Water and Manufacturer."
+     },
+     {
+      "contract_id": "C300",
+      "quote": "if either Party sends the other Party a notice of non-extension prior to or on [**] (\u201cNon-Extension Notice\u201d)"
+     }
+    ]
+   },
+   {
+    "name": "renewal_term_length",
+    "section": "term_and_cancellation",
+    "definition": "The length of each renewal period when renewal is automatic or optional.",
+    "value_type": "duration",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "ip_license"
+    ],
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C283",
+      "quote": "this Agreement shall automatically renew for successive three (3) month terms (each, a \u201cRenewal Term\u201d)"
+     },
+     {
+      "contract_id": "C286",
+      "quote": "this Agreement shall automatically renew for successive one (1)-year periods"
+     }
+    ]
+   },
+   {
+    "name": "non_renewal_notice_period",
+    "section": "term_and_cancellation",
+    "definition": "The notice period a party must give to prevent renewal or extension of the term.",
+    "value_type": "duration",
+    "allowed_values": [],
+    "applies_to": [
+     "commercial_services",
+     "supply_of_goods"
+    ],
+    "observed_in_count": 3,
+    "redaction": "sometimes",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C286",
+      "quote": "unless either Party provides written notice of termination to the other Party at least three (3) months prior to the expiration of the then-current term"
+     },
+     {
+      "contract_id": "C288",
+      "quote": "unless either 374Water or Manufacturer provide the other party sixty (60) day prior written of non-renewal of the Original Agreement"
+     }
+    ]
+   },
+   {
+    "name": "termination_for_convenience",
+    "section": "term_and_cancellation",
+    "definition": "Whether a party may terminate without cause, and which party holds that right (either party, customer only, supplier only, or none).",
+    "value_type": "categorical",
+    "allowed_values": [
+     "either_party",
+     "customer_only",
+     "supplier_only",
+     "none"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services"
+    ],
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C288",
+      "quote": "Performance of work under this Contract may be terminated by 374Water or the Manufacturer in accordance with this clause, in whole or in part, whenever either party shall determine that such termination is in the best interest of their respective interests."
+     },
+     {
+      "contract_id": "C285",
+      "quote": "Notwithstanding the foregoing, Immunome may terminate this Supporting Document upon [***] written notice to Arrayjet."
+     },
+     {
+      "contract_id": "C297",
+      "quote": "Either party may terminate this Agreement or the Scope of Services at any time for its convenience upon thirty (30) days of written notice to the other party."
+     }
+    ]
+   },
+   {
+    "name": "convenience_notice_period",
+    "section": "term_and_cancellation",
+    "definition": "The notice period required for a termination for convenience.",
+    "value_type": "duration",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services"
+    ],
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C283",
+      "quote": "Either Party may terminate this Agreement for any reason at any time after the conclusion of the Initial Term by providing ninety (90) days\u2019 written notice of termination to the other Party."
+     },
+     {
+      "contract_id": "C297",
+      "quote": "Either party may terminate this Agreement or the Scope of Services at any time for its convenience upon thirty (30) days of written notice to the other party."
+     }
+    ]
+   },
+   {
+    "name": "termination_for_breach_cure_period",
+    "section": "term_and_cancellation",
+    "definition": "The cure period after notice of a material breach before the non-breaching party may terminate; where different periods apply to payment and other breaches, record both.",
+    "value_type": "duration",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 9,
+    "redaction": "sometimes",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "such breach is not cured within thirty (30) days, in the event such breach involves the payment of money, or within ninety (90) days, with respect to any other breach"
+     },
+     {
+      "contract_id": "C299",
+      "quote": "fails to promptly remedy that breach within thirty (30) days of written notice from the non-breaching Party"
+     },
+     {
+      "contract_id": "C286",
+      "quote": "Material breach of this Agreement by the other Party that remains uncured after fourteen 14 days\u2019 written notice."
+     }
+    ]
+   },
+   {
+    "name": "termination_on_insolvency",
+    "section": "term_and_cancellation",
+    "definition": "Whether insolvency, bankruptcy or similar proceedings give a right to terminate.",
+    "value_type": "boolean",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C299",
+      "quote": "upon the other Party\u2019s liquidation, commencement of dissolution proceedings or assignment of substantially all of its assets for the benefit of creditors"
+     },
+     {
+      "contract_id": "C297",
+      "quote": "if the other party becomes or is likely to become insolvent or makes an assignment for the benefit of creditors"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "becomes insolvent; (iii) enters bankruptcy, receivership, liquidation, composition of creditors, dissolution or similar proceeding"
+     }
+    ]
+   },
+   {
+    "name": "termination_on_change_of_control",
+    "section": "term_and_cancellation",
+    "definition": "Whether a change of control of a party triggers a termination right (or is treated as an assignment event).",
+    "value_type": "boolean",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "ip_license"
+    ],
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "undergoes a Change of Control Event"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Either Licensee or Licensor may terminate this Agreement without cause upon ninety (90) days\u2019 prior written notice (i) if a Change of Control of either of the Parties shall have occurred"
+     }
+    ]
+   },
+   {
+    "name": "termination_payments_or_charges",
+    "section": "term_and_cancellation",
+    "definition": "Whether termination triggers a payment (termination charges, unpaid fees, wind-down costs) and on what basis.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "termination_charges_calculated",
+     "accrued_fees_only",
+     "no_payment_provided"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services"
+    ],
+    "observed_in_count": 3,
+    "redaction": "often",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire shall be liable for any Termination Charges related to the terminated Product(s)"
+     },
+     {
+      "contract_id": "C285",
+      "quote": "then all fees which have not already been paid by Immunome in Schedule 1 shall be immediately due and payable to Arrayjet upon such termination"
+     }
+    ]
+   },
+   {
+    "name": "post_termination_transition_or_selloff",
+    "section": "term_and_cancellation",
+    "definition": "The obligations after termination: transition assistance, return or destruction of materials/data, or a sell-off period for inventory.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "transition_assistance",
+     "return_or_destroy",
+     "sell_off_period",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "ip_license"
+    ],
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C292",
+      "quote": "Licensee shall be permitted a period not to exceed ninety (90) days following the date of receipt of a termination notice from Licensor (the \u201cTermination Date\u201d) to sell all Licensed Products on hand"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "KYMCO shall use commercially reasonable efforts to assist, at LiveWire\u2019s cost, with LiveWire\u2019s transition of the manufacture of Products to LiveWire or its designee"
+     },
+     {
+      "contract_id": "C283",
+      "quote": "the Customer shall, at Boost Run\u2019s discretion, either return or destroy all Boost Run Property, including Boost Run\u2019s Confidential Information"
+     }
+    ]
+   },
+   {
+    "name": "pricing_structure",
+    "section": "unit_economics",
+    "definition": "The pricing mechanism used: fixed fee, per-unit price, cost-plus, royalty, revenue share, per-call or time-based.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "fixed_fee",
+     "unit_price",
+     "cost_plus",
+     "royalty",
+     "revenue_share",
+     "per_call_or_usage",
+     "time_and_materials"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 17,
+    "redaction": "rarely",
+    "amended_count": 3,
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "\u201cActual Cost\u201d means, with respect to the manufacture and delivery of a Product, KYMCO\u2019s actual direct costs, without mark-up, to manufacture and deliver such product, plus a reasonable allocation of overhead"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Licensee shall pay to Licensor a royalty (the \u201cLicense Fee\u201d) equal twelve percent (12%) of Net Wholesale Sales"
+     },
+     {
+      "contract_id": "C299",
+      "quote": "Midjourney shall pay to Butterfly a one-time fee of fifteen million dollars ($15,000,000)"
+     }
+    ]
+   },
+   {
+    "name": "contract_value_or_unit_price",
+    "section": "unit_economics",
+    "definition": "The headline monetary amount: total contract value, annual fee, or price per unit, in the stated currency.",
+    "value_type": "text",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 15,
+    "redaction": "often",
+    "amended_count": 4,
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C299",
+      "quote": "Midjourney shall pay Butterfly an annual license fee of ten million dollars ($10,000,000) payable in equal quarterly installments during the Term"
+     },
+     {
+      "contract_id": "C286",
+      "quote": "The total fees for the Services under this Agreement shall be USD 126,422,499.26 (\u201cFixed Service Fee\u201d)"
+     },
+     {
+      "contract_id": "C289",
+      "quote": "EQ Fund Solutions agrees to complete the work described above for a base fee of $14,500."
+     }
+    ]
+   },
+   {
+    "name": "price_adjustment_mechanism",
+    "section": "unit_economics",
+    "definition": "How prices may change after signing: periodic review, index or cost adjustment, hardship renegotiation, or a price list amendment.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "periodic_review",
+     "cost_or_hardship_adjustment",
+     "price_schedule_amendment",
+     "performance_based_adjustment",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "amended_count": 2,
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "The Parties will review the Product Prices every three (3) months from the Effective Date."
+     },
+     {
+      "contract_id": "C286",
+      "quote": "the Service Provider may invoke hardship by written notice to the Developer (\u201cHardship Notice\u201d)"
+     },
+     {
+      "contract_id": "C287",
+      "quote": "The Monthly Fee shall be increased to $44,250 USD per month, exclusive of all applicable taxation."
+     }
+    ]
+   },
+   {
+    "name": "minimum_purchase_or_take_or_pay",
+    "section": "unit_economics",
+    "definition": "A minimum monetary commitment the buyer must pay regardless of actual purchases, including minimum service fees or order-deficit fees.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "minimum_volume_with_deficit_fee",
+     "minimum_monthly_fee",
+     "minimum_spend",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "distribution",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 3,
+    "redaction": "sometimes",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "If at the end of each year during the Term, there is a Product Order Deficit, then KYMCO will issue LiveWire an invoice for the Order Deficit Impact Fee"
+     },
+     {
+      "contract_id": "C295",
+      "quote": "Customer shall pay a minimum service fee monthly in advance equal to seventy percent (70%) of the Expected Monthly Service Fee (the \u201cMinimum Service Fee\u201d) based on the Anticipated Daily Rate. The Minimum Service Fee is nonrefundable."
+     }
+    ]
+   },
+   {
+    "name": "payment_period",
+    "section": "unit_economics",
+    "definition": "The number of days after invoice (or the payment schedule) within which undisputed amounts are due.",
+    "value_type": "duration",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 9,
+    "redaction": "sometimes",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire shall pay invoices (other than amounts disputed in good faith) within sixty (60) days after the receipt date of such invoice"
+     },
+     {
+      "contract_id": "C299",
+      "quote": "The NRE Fee shall be invoiced and payable within thirty (30) days of the Effective Date."
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Licensee agrees pay to Licensor the Remaining Payment for each Delivered Order within thirty (30) days after receipt of the applicable Delivery Invoice."
+     }
+    ]
+   },
+   {
+    "name": "prepayment_or_deposit",
+    "section": "unit_economics",
+    "definition": "Any amount payable before services or delivery begin: prepayment, initial deposit, down payment or prepaid credits.",
+    "value_type": "text",
+    "allowed_values": [],
+    "applies_to": [
+     "commercial_services",
+     "supply_of_goods",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 4,
+    "redaction": "sometimes",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C286",
+      "quote": "The Developer shall prepay the first twelve (12) months of Services for the Swedish Project in the amount of USD 385,439.25 (\u201cPrepayment\u201d)"
+     },
+     {
+      "contract_id": "C295",
+      "quote": "Initial Deposit is due upon execution of this Order Form."
+     },
+     {
+      "contract_id": "C290",
+      "quote": "Down payment of [ ] percent ([ ]%) of the Purchase Price is due within [ ] days from the effectiveness date of this Agreement."
+     }
+    ]
+   },
+   {
+    "name": "late_payment_interest",
+    "section": "unit_economics",
+    "definition": "The interest or late fee charged on overdue amounts, expressed as a rate and period.",
+    "value_type": "percentage",
+    "allowed_values": [],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 7,
+    "redaction": "sometimes",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C286",
+      "quote": "the Developer shall pay an administrated late fee of five percent (5 %) of the outstanding balance and an interest fee on the overdue amount at a rate of one percent (1 %) per month"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "late fees on such undisputed amount, computed at the rate of 18% per annum on the unpaid amount"
+     },
+     {
+      "contract_id": "C295",
+      "quote": "Late payments will incur interest at the lesser of 1.5% per month (18% annum) or the maximum amount allowed under applicable law."
+     }
+    ]
+   },
+   {
+    "name": "currency",
+    "section": "unit_economics",
+    "definition": "The currency or currencies in which amounts are quoted and payable.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "USD",
+     "EUR",
+     "TWD",
+     "SEK",
+     "other",
+     "not_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 9,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "All payments will be made in United States Dollars."
+     },
+     {
+      "contract_id": "C283",
+      "quote": "The Fees are quoted and payable in United States dollars"
+     },
+     {
+      "contract_id": "C287",
+      "quote": "The Monthly Fee shall be increased to $44,250 USD per month"
+     }
+    ]
+   },
+   {
+    "name": "tax_allocation",
+    "section": "unit_economics",
+    "definition": "Which party bears sales, use, VAT and other indirect taxes, and whether fees are stated inclusive or exclusive of tax.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "customer_bears_indirect_taxes",
+     "supplier_bears_indirect_taxes",
+     "fees_exclusive_of_tax",
+     "fees_inclusive_of_tax",
+     "not_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire shall be responsible for all sales, use and goods and services, value-added, and any other similar Taxes, duties and charges (\u201cIndirect Taxes\u201d)"
+     },
+     {
+      "contract_id": "C285",
+      "quote": "Prices are exclusive of UK Value Added Tax (VAT) and any local taxes."
+     },
+     {
+      "contract_id": "C297",
+      "quote": "All fees payable by Client are exclusive of applicable taxes and duties, including, without limitation, VAT, excise taxes, sales and transaction taxes, and gross receipts taxes (\u201cIndirect Taxes\u201d)."
+     }
+    ]
+   },
+   {
+    "name": "royalty_or_revenue_share",
+    "section": "unit_economics",
+    "definition": "A royalty or revenue-share percentage (or formula) payable on sales, net revenue or wholesale sales.",
+    "value_type": "percentage",
+    "allowed_values": [],
+    "applies_to": [
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 2,
+    "redaction": "often",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C299",
+      "quote": "Butterfly shall be entitled to receive [***] of the Net Revenue derived from sales of such Commercial Products"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "No later than the last day of each calendar month, Licensee shall pay to Licensor the License Fee earned by Licensor for the previous calendar month."
+     }
+    ]
+   },
+   {
+    "name": "milestone_payments",
+    "section": "unit_economics",
+    "definition": "Payments (cash or shares) triggered by achieving defined development, installation or commercial milestones.",
+    "value_type": "text",
+    "allowed_values": [],
+    "applies_to": [
+     "commercial_services",
+     "co_development_license"
+    ],
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C299",
+      "quote": "Upon acceptance or deemed acceptance of a Milestone, Midjourney shall pay the corresponding Milestone payment within thirty (30) days of such acceptance."
+     },
+     {
+      "contract_id": "C286",
+      "quote": "Upon (i) the commencement of operations at the site of the Envisaged Project and (ii) when revenue is first obtained from the site of the Envisaged Project, Nuvve shall issue 814,532 shares of Nuvve\u2019s Common Stock"
+     }
+    ]
+   },
+   {
+    "name": "expense_reimbursement",
+    "section": "unit_economics",
+    "definition": "Whether and how out-of-pocket expenses, travel or pass-through costs are reimbursed, including any approval threshold.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "reimbursable_with_cap",
+     "reimbursable_without_cap",
+     "pre_approval_required",
+     "not_reimbursable"
+    ],
+    "applies_to": [
+     "commercial_services"
+    ],
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C289",
+      "quote": "Out-of-pocket expenses incurred by EQ Fund Solutions in providing the services described above shall be reimbursed by the Client"
+     },
+     {
+      "contract_id": "C297",
+      "quote": "Client shall reimburse True North for True North\u2019s reasonable out-of-pocket expenses incurred during such travel"
+     },
+     {
+      "contract_id": "C296",
+      "quote": "Company shall pay Penn for an amount equal to its expenditures and applicable overhead incurred by or on behalf of Penn in the conduct of each SOW"
+     }
+    ]
+   },
+   {
+    "name": "supplier_warranty",
+    "section": "strategic_rights_and_protections",
+    "definition": "An express warranty by the seller, manufacturer or licensor about quality, conformance to specifications, title or authority.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "conforms_to_specifications",
+     "free_from_defects",
+     "quiet_title_no_lien",
+     "authority_and_organization",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "distribution",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "KYMCO warrants to LiveWire, its successors and assigns for the duration of the Warranty Period that the Products delivered to LiveWire in accordance with the terms and conditions of this Agreement (i) will be free from defects in workmanship"
+     },
+     {
+      "contract_id": "C291",
+      "quote": "Cenntro warrants that the Metro 1 / Ayro 411 and Ayro 411X will meet commercial quality standards and will be free of epidemic failures."
+     },
+     {
+      "contract_id": "C290",
+      "quote": "Goods delivered are warranted to be free from defects in materials or workmanship."
+     }
+    ]
+   },
+   {
+    "name": "warranty_disclaimer",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether implied warranties (merchantability, fitness for purpose) are disclaimed and whether services are provided as-is.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "all_implied_warranties_disclaimed",
+     "partial_disclaimer",
+     "no_disclaimer",
+     "as_is_service"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "co_development_license"
+    ],
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C283",
+      "quote": "Boost Run makes no representations, warranties, covenants, undertakings, or guarantees of any kind to Customer or any User, whether express, implied, statutory, or otherwise"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "KYMCO EXPRESSLY DISCLAIMS TO THE FULL EXTENT PERMISSIBLE BY LAW ANY WARRANTIES"
+     },
+     {
+      "contract_id": "C296",
+      "quote": "PENN AND COMPANY MAKE NO REPRESENTATIONS AND WARRANTIES, WHETHER EXPRESS OR IMPLIED, AS TO ANY MATTER WHATSOEVER"
+     }
+    ]
+   },
+   {
+    "name": "liability_cap",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether a party's aggregate liability is capped, and the basis of the cap (fees paid in a period, a fixed dollar amount, or monthly fees).",
+    "value_type": "categorical",
+    "allowed_values": [
+     "cap_at_fees_paid_12_months",
+     "cap_at_fixed_amount",
+     "cap_per_month",
+     "no_cap_stated",
+     "cap_redacted"
+    ],
+    "applies_to": [
+     "commercial_services",
+     "co_development_license",
+     "supply_of_goods"
+    ],
+    "observed_in_count": 6,
+    "redaction": "sometimes",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C283",
+      "quote": "IN NO EVENT SHALL BOOST RUN\u2019S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT, WHETHER IN CONTRACT, TORT OR UNDER ANY OTHER THEORY OF LIABILITY, EXCEED THE AMOUNTS ACTUALLY PAID BY CUSTOMER"
+     },
+     {
+      "contract_id": "C299",
+      "quote": "Each Party\u2019s maximum aggregate liability for any and all claims and damages arising out of or related to this Agreement shall not exceed twenty million dollars ($20,000,000)."
+     },
+     {
+      "contract_id": "C286",
+      "quote": "The Service Provider\u2019s maximum liability for any calendar month shall not exceed the monthly service fee payable by the Developer for that month"
+     }
+    ]
+   },
+   {
+    "name": "consequential_damages_exclusion",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether indirect, special, incidental or consequential damages (including lost profits) are excluded, and any carve-outs.",
+    "value_type": "boolean",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "neither kymco nor livewire shall be liable under this agreement to the other for any consequential, special, indirect, or incidental damages arising in connection with the transactions contemplated hereby"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "NEITHER PARTY SHALL BE LIABLE FOR ANY INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE, OR CONSEQUENTIAL DAMAGES OF ANY KIND"
+     },
+     {
+      "contract_id": "C283",
+      "quote": "IN NO EVENT SHALL BOOST RUN HAVE ANY LIABILITY TO CUSTOMER OR TO ANY THIRD PARTY FOR: (i) ANY LOST PROFITS, LOSS OF USE OR DATA"
+     }
+    ]
+   },
+   {
+    "name": "indemnification",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether a party must defend and indemnify the other for third-party claims (IP infringement, breach, negligence), and the scope of the indemnity.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "mutual_indemnity",
+     "one_way_customer_indemnified",
+     "one_way_supplier_indemnified",
+     "ip_infringement_only",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 8,
+    "redaction": "sometimes",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire shall defend, indemnify and hold KYMCO, its officers, directors, employees and agents harmless from any and all Losses suffered or incurred by KYMCO"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Licensor shall indemnify, defend, and hold harmless Licensee"
+     },
+     {
+      "contract_id": "C283",
+      "quote": "The Customer will indemnify, defend, and hold Boost Run and its affiliates"
+     }
+    ]
+   },
+   {
+    "name": "ip_ownership_of_developments",
+    "section": "strategic_rights_and_protections",
+    "definition": "Who owns inventions, deliverables and improvements created under the agreement (including joint ownership).",
+    "value_type": "categorical",
+    "allowed_values": [
+     "customer_owns",
+     "supplier_owns",
+     "joint_ownership",
+     "each_owns_its_own_background",
+     "not_addressed"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 6,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C299",
+      "quote": "shall be owned exclusively by Midjourney, but excluding all Butterfly Background IP and Butterfly Improvements"
+     },
+     {
+      "contract_id": "C297",
+      "quote": "shall be considered works made for hire under the United States copyright laws and shall be the exclusive property of Client"
+     },
+     {
+      "contract_id": "C296",
+      "quote": "Ownership of all Deliverables shall belong solely to Company."
+     }
+    ]
+   },
+   {
+    "name": "ip_license_grant",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether the agreement grants a license to use the other party's IP or technology, and whether it is exclusive or non-exclusive.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "exclusive_license",
+     "non_exclusive_license",
+     "no_license_granted"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 6,
+    "redaction": "sometimes",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C299",
+      "quote": "Butterfly grants to Midjourney a non-transferable, non-sublicensable (except as otherwise set forth in this Agreement): (a) license to access and use the Chip Technology, on an exclusive basis within the Field of Use"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "LiveWire hereby grants to KYMCO, or undertakes to ensure that KYMCO is granted, as the case may be, a non-exclusive, non-transferable right to use all patents, technical information and other forms of intellectual property rights associated with the Products"
+     },
+     {
+      "contract_id": "C296",
+      "quote": "Penn agrees to grant to Company a nonexclusive license to use and practice Penn Materials incorporated within the Product"
+     }
+    ]
+   },
+   {
+    "name": "audit_right",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether a party may inspect or audit the other's records, premises or compliance, and on what notice.",
+    "value_type": "boolean",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 5,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C292",
+      "quote": "to conduct an inspection and audit of the records of Licensee relating to the sales of Licensed Products"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "such Party shall provide to the other Party reasonable access to such Party\u2019s premises"
+     },
+     {
+      "contract_id": "C289",
+      "quote": "allow the Client Affiliates, at their expense, the right to audit EQ Fund Solutions\u2019 compliance"
+     }
+    ]
+   },
+   {
+    "name": "assignment_restriction",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether assignment or transfer is restricted, and whether consent is required or exceptions exist for affiliates or mergers.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "consent_required",
+     "consent_required_with_affiliate_exception",
+     "free_assignment",
+     "not_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 9,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C288",
+      "quote": "No party may without written approval of the other party, such approval not to be unreasonably withheld, assign this Agreement or transfer its interest or any part thereof under this Agreement to any third party."
+     },
+     {
+      "contract_id": "C299",
+      "quote": "Neither Party may assign or transfer this Agreement in whole or in part, by operation of law or otherwise, without the prior written consent of the other Party"
+     },
+     {
+      "contract_id": "C283",
+      "quote": "Neither Party may assign this Agreement or its rights or obligations under this Agreement without the prior written consent of the other Party"
+     }
+    ]
+   },
+   {
+    "name": "confidentiality_obligation",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether the agreement contains a confidentiality covenant covering the other party's information and the terms of the agreement.",
+    "value_type": "boolean",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 9,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "any Confidential Information of the other Party received in the course of performance under this Agreement shall be kept strictly confidential"
+     },
+     {
+      "contract_id": "C297",
+      "quote": "Both parties acknowledge that either party may receive (the \u201cReceiving Party\u201d) Confidential Information from the other Party"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Each Party and its employees, agents, and representatives (collectively, the \u201cReceiving Party\u201d) may receive or have access to Confidential Information"
+     }
+    ]
+   },
+   {
+    "name": "force_majeure",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether non-performance is excused for force majeure events, and whether payment obligations are excluded from the excuse.",
+    "value_type": "boolean",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 8,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C290",
+      "quote": "All events or circumstances which are beyond the reasonable control of both parties such as but not limited to strike, lockouts, riot, civil commotion, fires, earthquake, floods, typhoons, explosions, epidemics, Acts of God, acts of government"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "In case a Party shall be hindered, delayed or prevented from performing its obligations under this Agreement (other than its payment obligation)"
+     },
+     {
+      "contract_id": "C286",
+      "quote": "For purposes of this Agreement, \u201cForce Majeure\u201d means any event or circumstance that is beyond the reasonable control of a Party"
+     }
+    ]
+   },
+   {
+    "name": "governing_law",
+    "section": "strategic_rights_and_protections",
+    "definition": "The jurisdiction whose law governs the agreement, as stated in the governing law clause; record not_stated where absent.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "Delaware",
+     "Illinois",
+     "New York",
+     "California",
+     "Colorado",
+     "Pennsylvania",
+     "Sweden",
+     "United_Kingdom",
+     "other",
+     "not_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "observed_in_count": 10,
+    "redaction": "rarely",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "shall be governed by and construed and interpreted in accordance with the laws of the State of Delaware"
+     },
+     {
+      "contract_id": "C286",
+      "quote": "This Agreement shall be governed by Swedish law"
+     },
+     {
+      "contract_id": "C299",
+      "quote": "The laws of the State of California shall govern this Agreement without giving effect to the choice of law provisions thereof."
+     }
+    ]
+   },
+   {
+    "name": "data_protection_terms",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether the agreement addresses personal data, privacy laws, data processing roles, cross-border transfers or security measures.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "processor_controller_terms",
+     "data_transfer_restriction",
+     "security_measures_required",
+     "privacy_law_compliance_only",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "commercial_services"
+    ],
+    "observed_in_count": 7,
+    "redaction": "rarely",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "KYMCO shall comply with the provisions of Exhibit B and otherwise ensure appropriate protection and handling of LiveWire Data."
+     },
+     {
+      "contract_id": "C283",
+      "quote": "If Customer Property includes Personal Data, Boost Run is considered a \u201cservice provider\u201d or \u201cprocessor\u201d"
+     },
+     {
+      "contract_id": "C293",
+      "quote": "it will not transmit any AssetMark client personal data outside the United States"
+     }
+    ]
+   },
+   {
+    "name": "non_solicit_or_non_compete",
+    "section": "strategic_rights_and_protections",
+    "definition": "Restrictions on hiring the other party's personnel or on competing with the other party.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "non_solicit",
+     "non_compete",
+     "both",
+     "none_stated"
+    ],
+    "applies_to": [
+     "co_development_license",
+     "contract_manufacturing",
+     "commercial_services"
+    ],
+    "observed_in_count": 3,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C299",
+      "quote": "Each Party agrees, during the Term and for a period of one year after the end of the Term, not to directly or indirectly solicit or induce for employment"
+     },
+     {
+      "contract_id": "C282",
+      "quote": "execute a non-compete agreement that would prohibit them from working with any other motorcycle OEM for a duration of twelve (12) months"
+     },
+     {
+      "contract_id": "C283",
+      "quote": "Access or utilize any part of the Services for the purpose of developing a similar or competing product or service"
+     }
+    ]
+   },
+   {
+    "name": "insurance_requirement",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether a party must carry specified insurance (general liability, products liability, clinical trials) and name the other as additional insured.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "general_liability_required",
+     "products_liability_required",
+     "clinical_trials_insurance_required",
+     "none_stated"
+    ],
+    "applies_to": [
+     "commercial_services",
+     "ip_license"
+    ],
+    "observed_in_count": 2,
+    "redaction": "often",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C296",
+      "quote": "Company, at its sole cost and expense, must insure its activities in connection with the exercise of its rights under this Agreement"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Licensee shall obtain and maintain a policy of insurance with insurance carriers reasonably satisfactory to Licensor with respect to products liability"
+     }
+    ]
+   },
+   {
+    "name": "guarantee_or_parent_support",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether a parent or guarantor guarantees the counterparty's payment or performance obligations.",
+    "value_type": "boolean",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "applies_to": [
+     "commercial_services"
+    ],
+    "observed_in_count": 1,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C286",
+      "quote": "The Guarantor unconditionally and irrevocably guarantees to the Service Provider the due and punctual payment and performance of all obligations of the Developer under this Agreement."
+     }
+    ]
+   },
+   {
+    "name": "supply_assurance_obligation",
+    "section": "strategic_rights_and_protections",
+    "definition": "An obligation to maintain capacity, business continuity or a reserved supply commitment so the buyer is not cut off.",
+    "value_type": "categorical",
+    "allowed_values": [
+     "business_continuity_plan",
+     "capacity_reservation",
+     "second_source_required",
+     "none_stated"
+    ],
+    "applies_to": [
+     "contract_manufacturing",
+     "supply_of_goods"
+    ],
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "amended_count": 1,
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C282",
+      "quote": "maintain business continuity and risk mitigation strategies substantially similar to those that KYMCO provides to its own other businesses"
+     },
+     {
+      "contract_id": "C298",
+      "quote": "Capacity Reservation and Wafer Supply Commitment Agreement No. 00054240"
+     }
+    ]
+   },
+   {
+    "name": "publicity_restriction",
+    "section": "strategic_rights_and_protections",
+    "definition": "Whether public announcements or press releases about the relationship require the other party's consent.",
+    "value_type": "boolean",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "applies_to": [
+     "commercial_services",
+     "ip_license",
+     "co_development_license"
+    ],
+    "observed_in_count": 4,
+    "redaction": "rarely",
+    "amended_count": 0,
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C299",
+      "quote": "The Parties shall mutually agree in writing on the timing and content of any press release"
+     },
+     {
+      "contract_id": "C292",
+      "quote": "Neither Party shall issue or distribute any press releases or make any announcements relating to the other Party or this Agreement without the prior written consent of the other Party"
+     }
+    ]
+   }
+  ],
+  "filters": [
+   {
+    "name": "document_stage",
+    "definition": "Whether the document is a base agreement, an amendment, a supplemental agreement, a letter agreement or an order form.",
+    "allowed_values": [
+     "base_agreement",
+     "amendment",
+     "supplemental_agreement",
+     "letter_agreement",
+     "order_form"
+    ],
+    "how_to_read": "From the title and preamble: words such as 'First Amendment', 'Amendment No. 7', 'Supplemental', 'Letter Agreement' or 'Order Form'; amendments also recite an 'Original Agreement' or prior agreement date."
+   },
+   {
+    "name": "transaction_type",
+    "definition": "The kind of deal the contract documents, using the transaction type list.",
+    "allowed_values": [
+     "contract_manufacturing",
+     "supply_of_goods",
+     "commercial_services",
+     "distribution",
+     "ip_license",
+     "co_development_license",
+     "equipment_hosting"
+    ],
+    "how_to_read": "From the title (Manufacturing, Sale of Goods, Services, License, Distribution, Co-Development, Order Form) and the operative verbs in the first recital (manufacture, sell, provide services, license, distribute, host)."
+   },
+   {
+    "name": "industry_of_goods_or_services",
+    "definition": "The commercial sector of the subject matter, read from the product or service description.",
+    "allowed_values": [
+     "medical_device",
+     "electric_vehicles",
+     "semiconductor",
+     "cannabis",
+     "biotech_research",
+     "data_center_or_compute",
+     "crypto_mining",
+     "financial_services",
+     "consulting",
+     "cloud_software",
+     "battery_energy",
+     "other"
+    ],
+    "how_to_read": "From defined product names and recitals, e.g. 'printed circuit board assemblies', 'Slayer Powertrains', 'wafer', 'hybridoma', 'BESS', 'GPU Type'."
+   },
+   {
+    "name": "exclusivity_present",
+    "definition": "Whether any exclusivity is granted in the contract.",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "how_to_read": "Search for 'exclusive', 'exclusivity' or a clause restricting the counterparty from selling to third parties."
+   },
+   {
+    "name": "volume_commitment_present",
+    "definition": "Whether the buyer commits to volumes, capacity reservations or minimum fees.",
+    "allowed_values": [
+     "yes",
+     "no"
+    ],
+    "how_to_read": "Look for 'Minimum Annual Volume', 'annual reservation', 'minimum service fee', 'take or pay' or unit targets."
+   },
+   {
+    "name": "price_disclosed",
+    "definition": "Whether the price or contract value can be read from the document, or is redacted or left to an exhibit.",
+    "allowed_values": [
+     "fully_disclosed",
+     "partially_disclosed",
+     "redacted",
+     "no_price_stated"
+    ],
+    "how_to_read": "Check the fees section and pricing exhibits for [***], [**] or blank amounts; if the only figure is a rate with a redacted multiplier, mark partially_disclosed."
+   },
+   {
+    "name": "governing_law",
+    "definition": "The law stated in the governing law clause.",
+    "allowed_values": [
+     "Delaware",
+     "Illinois",
+     "New York",
+     "California",
+     "Colorado",
+     "Pennsylvania",
+     "Sweden",
+     "United_Kingdom",
+     "other",
+     "not_stated"
+    ],
+    "how_to_read": "From the 'Governing Law' clause; if none appears, record not_stated (some documents, such as the sale of goods template, contain none)."
+   },
+   {
+    "name": "relationship_stage",
+    "definition": "Whether the document appears to be the first agreement between the parties or a later document in an existing relationship.",
+    "allowed_values": [
+     "first_agreement",
+     "later_in_relationship"
+    ],
+    "how_to_read": "From recitals referring to an earlier agreement, a relationship id shared with another contract, or language such as 'as amended' or 'Renewal'."
+   },
+   {
+    "name": "term_length_bucket",
+    "definition": "The initial term, bucketed, for filtering by duration.",
+    "allowed_values": [
+     "under_1_year",
+     "1_to_3_years",
+     "3_to_5_years",
+     "5_to_10_years",
+     "over_10_years",
+     "open_ended_or_redacted"
+    ],
+    "how_to_read": "From the term clause, computed from start and end dates or stated years; where the term is [***] or an exhibit field, use open_ended_or_redacted."
+   }
+  ],
+  "templates": [
+   {
+    "transaction_type": "contract_manufacturing",
+    "sections": [
+     {
+      "section": "scope",
+      "field_names": [
+       "subject_matter_description",
+       "specifications_reference",
+       "exclusivity_grant",
+       "rolling_forecast_commitment",
+       "volume_commitment",
+       "capacity_reservation",
+       "subcontracting_restriction",
+       "quality_standards",
+       "delivery_terms",
+       "acceptance_or_inspection_procedure"
+      ]
+     },
+     {
+      "section": "term_and_cancellation",
+      "field_names": [
+       "initial_term",
+       "renewal_mechanism",
+       "renewal_term_length",
+       "termination_for_breach_cure_period",
+       "termination_on_insolvency",
+       "termination_on_change_of_control",
+       "termination_payments_or_charges",
+       "post_termination_transition_or_selloff"
+      ]
+     },
+     {
+      "section": "unit_economics",
+      "field_names": [
+       "pricing_structure",
+       "contract_value_or_unit_price",
+       "price_adjustment_mechanism",
+       "minimum_purchase_or_take_or_pay",
+       "payment_period",
+       "late_payment_interest",
+       "currency",
+       "tax_allocation"
+      ]
+     },
+     {
+      "section": "strategic_rights_and_protections",
+      "field_names": [
+       "supplier_warranty",
+       "warranty_disclaimer",
+       "liability_cap",
+       "consequential_damages_exclusion",
+       "indemnification",
+       "ip_ownership_of_developments",
+       "ip_license_grant",
+       "audit_right",
+       "assignment_restriction",
+       "confidentiality_obligation",
+       "data_protection_terms",
+       "supply_assurance_obligation",
+       "force_majeure",
+       "governing_law"
+      ]
+     }
+    ]
+   },
+   {
+    "transaction_type": "supply_of_goods",
+    "sections": [
+     {
+      "section": "scope",
+      "field_names": [
+       "subject_matter_description",
+       "specifications_reference",
+       "volume_commitment",
+       "capacity_reservation",
+       "rolling_forecast_commitment",
+       "delivery_terms",
+       "acceptance_or_inspection_procedure"
+      ]
+     },
+     {
+      "section": "term_and_cancellation",
+      "field_names": [
+       "initial_term",
+       "renewal_mechanism",
+       "non_renewal_notice_period",
+       "termination_for_breach_cure_period",
+       "post_termination_transition_or_selloff"
+      ]
+     },
+     {
+      "section": "unit_economics",
+      "field_names": [
+       "pricing_structure",
+       "contract_value_or_unit_price",
+       "minimum_purchase_or_take_or_pay",
+       "payment_period",
+       "prepayment_or_deposit",
+       "late_payment_interest",
+       "currency",
+       "tax_allocation"
+      ]
+     },
+     {
+      "section": "strategic_rights_and_protections",
+      "field_names": [
+       "supplier_warranty",
+       "liability_cap",
+       "consequential_damages_exclusion",
+       "indemnification",
+       "assignment_restriction",
+       "confidentiality_obligation",
+       "force_majeure",
+       "governing_law"
+      ]
+     }
+    ]
+   },
+   {
+    "transaction_type": "commercial_services",
+    "sections": [
+     {
+      "section": "scope",
+      "field_names": [
+       "subject_matter_description",
+       "specifications_reference",
+       "rolling_forecast_commitment",
+       "subcontracting_restriction",
+       "acceptance_or_inspection_procedure",
+       "quality_standards"
+      ]
+     },
+     {
+      "section": "term_and_cancellation",
+      "field_names": [
+       "initial_term",
+       "renewal_mechanism",
+       "renewal_term_length",
+       "non_renewal_notice_period",
+       "termination_for_convenience",
+       "convenience_notice_period",
+       "termination_for_breach_cure_period",
+       "termination_on_insolvency",
+       "termination_payments_or_charges",
+       "post_termination_transition_or_selloff"
+      ]
+     },
+     {
+      "section": "unit_economics",
+      "field_names": [
+       "pricing_structure",
+       "contract_value_or_unit_price",
+       "price_adjustment_mechanism",
+       "payment_period",
+       "prepayment_or_deposit",
+       "late_payment_interest",
+       "currency",
+       "tax_allocation",
+       "milestone_payments",
+       "expense_reimbursement"
+      ]
+     },
+     {
+      "section": "strategic_rights_and_protections",
+      "field_names": [
+       "warranty_disclaimer",
+       "liability_cap",
+       "consequential_damages_exclusion",
+       "indemnification",
+       "ip_ownership_of_developments",
+       "ip_license_grant",
+       "audit_right",
+       "assignment_restriction",
+       "confidentiality_obligation",
+       "data_protection_terms",
+       "insurance_requirement",
+       "guarantee_or_parent_support",
+       "force_majeure",
+       "governing_law"
+      ]
+     }
+    ]
+   },
+   {
+    "transaction_type": "distribution",
+    "sections": [
+     {
+      "section": "scope",
+      "field_names": [
+       "subject_matter_description",
+       "exclusivity_grant",
+       "exclusive_territory",
+       "rolling_forecast_commitment",
+       "volume_commitment"
+      ]
+     },
+     {
+      "section": "term_and_cancellation",
+      "field_names": [
+       "initial_term",
+       "termination_for_breach_cure_period",
+       "post_termination_transition_or_selloff"
+      ]
+     },
+     {
+      "section": "unit_economics",
+      "field_names": [
+       "pricing_structure",
+       "contract_value_or_unit_price",
+       "payment_period",
+       "prepayment_or_deposit",
+       "currency"
+      ]
+     },
+     {
+      "section": "strategic_rights_and_protections",
+      "field_names": [
+       "supplier_warranty",
+       "assignment_restriction",
+       "confidentiality_obligation",
+       "governing_law"
+      ]
+     }
+    ]
+   },
+   {
+    "transaction_type": "ip_license",
+    "sections": [
+     {
+      "section": "scope",
+      "field_names": [
+       "subject_matter_description",
+       "exclusivity_grant",
+       "exclusive_territory",
+       "specifications_reference",
+       "subcontracting_restriction",
+       "quality_standards",
+       "delivery_terms",
+       "acceptance_or_inspection_procedure"
+      ]
+     },
+     {
+      "section": "term_and_cancellation",
+      "field_names": [
+       "initial_term",
+       "renewal_mechanism",
+       "renewal_term_length",
+       "termination_for_breach_cure_period",
+       "termination_on_insolvency",
+       "termination_on_change_of_control",
+       "post_termination_transition_or_selloff"
+      ]
+     },
+     {
+      "section": "unit_economics",
+      "field_names": [
+       "pricing_structure",
+       "contract_value_or_unit_price",
+       "royalty_or_revenue_share",
+       "payment_period",
+       "late_payment_interest",
+       "currency",
+       "tax_allocation"
+      ]
+     },
+     {
+      "section": "strategic_rights_and_protections",
+      "field_names": [
+       "supplier_warranty",
+       "warranty_disclaimer",
+       "consequential_damages_exclusion",
+       "indemnification",
+       "ip_ownership_of_developments",
+       "ip_license_grant",
+       "audit_right",
+       "assignment_restriction",
+       "confidentiality_obligation",
+       "insurance_requirement",
+       "non_solicit_or_non_compete",
+       "force_majeure",
+       "governing_law"
+      ]
+     }
+    ]
+   },
+   {
+    "transaction_type": "co_development_license",
+    "sections": [
+     {
+      "section": "scope",
+      "field_names": [
+       "subject_matter_description",
+       "exclusivity_grant",
+       "exclusive_territory",
+       "specifications_reference",
+       "acceptance_or_inspection_procedure"
+      ]
+     },
+     {
+      "section": "term_and_cancellation",
+      "field_names": [
+       "initial_term",
+       "termination_for_breach_cure_period",
+       "termination_on_insolvency",
+       "post_termination_transition_or_selloff"
+      ]
+     },
+     {
+      "section": "unit_economics",
+      "field_names": [
+       "pricing_structure",
+       "contract_value_or_unit_price",
+       "price_adjustment_mechanism",
+       "milestone_payments",
+       "royalty_or_revenue_share",
+       "payment_period",
+       "late_payment_interest",
+       "currency"
+      ]
+     },
+     {
+      "section": "strategic_rights_and_protections",
+      "field_names": [
+       "supplier_warranty",
+       "warranty_disclaimer",
+       "liability_cap",
+       "consequential_damages_exclusion",
+       "indemnification",
+       "ip_ownership_of_developments",
+       "ip_license_grant",
+       "audit_right",
+       "assignment_restriction",
+       "confidentiality_obligation",
+       "non_solicit_or_non_compete",
+       "publicity_restriction",
+       "governing_law"
+      ]
+     }
+    ]
+   },
+   {
+    "transaction_type": "equipment_hosting",
+    "sections": [
+     {
+      "section": "scope",
+      "field_names": [
+       "subject_matter_description",
+       "specifications_reference",
+       "capacity_reservation",
+       "acceptance_or_inspection_procedure"
+      ]
+     },
+     {
+      "section": "term_and_cancellation",
+      "field_names": [
+       "initial_term"
+      ]
+     },
+     {
+      "section": "unit_economics",
+      "field_names": [
+       "pricing_structure",
+       "contract_value_or_unit_price",
+       "minimum_purchase_or_take_or_pay",
+       "prepayment_or_deposit",
+       "payment_period",
+       "late_payment_interest",
+       "currency"
+      ]
+     },
+     {
+      "section": "strategic_rights_and_protections",
+      "field_names": [
+       "warranty_disclaimer",
+       "consequential_damages_exclusion",
+       "confidentiality_obligation"
+      ]
+     }
+    ]
+   }
+  ],
+  "co_occurrence": [
+   {
+    "field_names": [
+     "initial_term",
+     "volume_commitment",
+     "minimum_purchase_or_take_or_pay"
+    ],
+    "pattern": "Long terms (five years or more) tend to be paired with annual volume commitments or a minimum monthly fee, so the buyer's commitment runs as long as the term.",
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C282",
+     "C295",
+     "C298"
+    ]
+   },
+   {
+    "field_names": [
+     "liability_cap",
+     "consequential_damages_exclusion",
+     "indemnification"
+    ],
+    "pattern": "Where a liability cap appears, it is usually accompanied by an exclusion of consequential damages and an indemnity, with the indemnity often carved out of the cap.",
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C283",
+     "C286",
+     "C297",
+     "C299"
+    ]
+   },
+   {
+    "field_names": [
+     "exclusivity_grant",
+     "volume_commitment"
+    ],
+    "pattern": "Exclusivity is usually conditioned on volume or performance targets, so exclusivity can be lost if the targets are missed.",
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C282",
+     "C291",
+     "C299"
+    ]
+   },
+   {
+    "field_names": [
+     "confidentiality_obligation",
+     "data_protection_terms"
+    ],
+    "pattern": "Contracts with a confidentiality clause and personal data flowing between the parties also add data protection or processing terms, often in an exhibit.",
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C282",
+     "C283",
+     "C289",
+     "C296"
+    ]
+   },
+   {
+    "field_names": [
+     "royalty_or_revenue_share",
+     "audit_right"
+    ],
+    "pattern": "Royalty or revenue-share pricing comes with audit and reporting rights over the payer's sales records.",
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C292",
+     "C299"
+    ]
+   },
+   {
+    "field_names": [
+     "termination_for_convenience",
+     "termination_payments_or_charges"
+    ],
+    "pattern": "Termination for convenience is paired with a requirement to pay for work done or costs incurred up to the termination date.",
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C285",
+     "C296",
+     "C297"
+    ]
+   },
+   {
+    "field_names": [
+     "pricing_structure",
+     "price_adjustment_mechanism"
+    ],
+    "pattern": "Cost-plus or indexed pricing is paired with a periodic price review or true-up mechanism.",
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C282",
+     "C299"
+    ]
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "level": "sample",
+    "issue": "SEC filed contracts skew large and strategic",
+    "explanation": "Most documents are exhibits filed by public companies for deals they considered material (a contract manufacturer for a SPAC-backed EV maker, a chip co-development worth tens of millions, a decade-long wafer agreement). Ordinary mid-market supplier deals are underrepresented.",
+    "example_contract_ids": [
+     "C282",
+     "C299",
+     "C300"
+    ]
+   },
+   {
+    "level": "sample",
+    "issue": "Amendments filed without their base agreements",
+    "explanation": "Several documents are amendments or supplements whose original agreement is not in the set (C281, C287, C293, C298, C300), so terms such as liability, indemnity and exclusivity cannot be observed even if they exist in the relationship.",
+    "example_contract_ids": [
+     "C281",
+     "C298",
+     "C300"
+    ]
+   },
+   {
+    "level": "sample",
+    "issue": "Duplicate filing inflates frequencies",
+    "explanation": "C283 and C284 are the same Boost Run compute services agreement filed twice under one relationship id, so every term in that form is counted twice.",
+    "example_contract_ids": [
+     "C283",
+     "C284"
+    ]
+   },
+   {
+    "level": "sample",
+    "issue": "Supplier-drafted forms dominate some categories",
+    "explanation": "Some documents are clearly the supplier's own paper (the Boost Run compute agreement, the information-agent letter, the sale-of-goods template), which tends to be asymmetric toward the drafter.",
+    "example_contract_ids": [
+     "C283",
+     "C289",
+     "C290"
+    ]
+   },
+   {
+    "level": "schema",
+    "issue": "Pricing and volumes are frequently redacted",
+    "explanation": "The most commercially important numbers (unit prices, wafer reservations, license fees) are often replaced by [***] or left in a redacted exhibit, so the schema must record 'redacted' rather than a value.",
+    "example_contract_ids": [
+     "C281",
+     "C282",
+     "C298"
+    ]
+   },
+   {
+    "level": "schema",
+    "issue": "Terms delegated to exhibits, SOWs and quality agreements",
+    "explanation": "Specifications, volumes, payment schedules and quality obligations are often not in the body: they sit in Exhibit A, a Work Order, an SOW or a separate Quality Agreement, which may not be filed.",
+    "example_contract_ids": [
+     "C282",
+     "C288",
+     "C296"
+    ]
+   },
+   {
+    "level": "schema",
+    "issue": "Liability and damages sections heavily redacted",
+    "explanation": "Some liability or damages provisions are almost entirely redacted, so a cap may exist but cannot be compared.",
+    "example_contract_ids": [
+     "C300",
+     "C282"
+    ]
+   },
+   {
+    "level": "schema",
+    "issue": "Inconsistent drafting and numbering",
+    "explanation": "Cross-references are sometimes wrong (the Oelion/Nuvve agreement refers to 'Section 26' for confidentiality while the text is numbered 45), and one document is an unfilled template with blanks, making automated extraction unreliable.",
+    "example_contract_ids": [
+     "C286",
+     "C290"
+    ]
+   },
+   {
+    "level": "user",
+    "issue": "Treating these contracts as 'market' can mislead a principal",
+    "explanation": "The sample reflects what public companies chose to file, not the median deal: it includes a one-page fee amendment and a 17-page compute agreement alongside heavily negotiated manufacturing and licensing deals. A principal should use the distribution of terms, not any single document, as the benchmark.",
+    "example_contract_ids": [
+     "C287",
+     "C283",
+     "C282"
+    ]
+   },
+   {
+    "level": "user",
+    "issue": "Leverage varies enormously between contracts",
+    "explanation": "In some documents the service provider gets a monthly liability cap, a parent guarantee and prepayment (C286), while in others the customer gets broad disclaimers and unilateral suspension rights (C283); the median term hides this spread.",
+    "example_contract_ids": [
+     "C286",
+     "C283"
+    ]
+   },
+   {
+    "level": "user",
+    "issue": "Filing year is not the deal date",
+    "explanation": "Documents are filed years after signature or after several amendments (C281 is a 2020 amendment filed in 2022; C300 is Amendment No. 7 effective 2024 filed in 2025), so 'market' at a filing date may reflect terms negotiated much earlier.",
+    "example_contract_ids": [
+     "C281",
+     "C300"
+    ]
+   }
+  ],
+  "notes": "Redaction markers are inconsistent across the set: [***], [**], [ ] blanks (C290) and even malformed markers such as {J wafers (C298) all denote omitted text, so a parser should treat them uniformly. Several documents are templates or near-templates with unfilled blanks (C290, and the exhibit fields in C283) and should not be treated as negotiated terms. Amendments tend to change exactly the commercial core: C281 changed the term and pricing exhibit, C287 increased the monthly fee, C298 changed wafer quantities, and C300 extended the term and replaced the governing law and damages sections; boilerplate (confidentiality, force majeure, assignment) was left untouched in those amendments, but with so few base agreements paired with their amendments, most durability ratings are not_enough_evidence. The set contains one duplicate pair (C283 and C284 are the same agreement) and many amendments whose base agreements are absent, so frequency counts should be read as counts over documents, not over independent deals. Finally, some contracts state no governing law at all (C290, C295), and some incorporate terms from an unfiled master agreement (C285 relies on an MSA; C281, C293, C298 and C300 amend unfiled originals)."
+ }
+}

@@ -1,0 +1,1022 @@
+{
+ "findings": [
+  {
+   "claim": "An early exit rarely carries a standalone termination fee: among agreements that allow an exit, only about one in five (roughly 18 of ~90 I could verify) set a fee, buy-out or penalty, while the rest owed notice, accrued fees and non-cancellable third-party costs only.",
+   "pattern_type": "prevalence",
+   "explanation": "Most exits are drafted as a wind-down: the terminating party pays for work done and commitments made, rather than paying a liquidated sum. Fees appear mainly where the counterparty has reserved capacity, purchased tooling or given exclusivity, so the contract converts the lost margin into either a fixed fee (C008 Buy-Out, C010 early-termination fee, C104 exit fees, C136, C163) or a cost-reimbursement cap (C014, C124, C162). I read the fee as compensation for reserved capacity, not as a penalty; that is my inference from the recitals and from the fact that fees scale with remaining term.",
+   "fields": [
+    "termination_fee",
+    "termination_payment_basis",
+    "termination_for_convenience"
+   ],
+   "segment": "all types",
+   "supporting_contract_ids": [
+    "C002",
+    "C005",
+    "C008",
+    "C010",
+    "C014",
+    "C049",
+    "C052",
+    "C073",
+    "C082",
+    "C083",
+    "C095",
+    "C097",
+    "C104",
+    "C105",
+    "C124",
+    "C136",
+    "C162",
+    "C163"
+   ],
+   "counter_contract_ids": [
+    "C003",
+    "C009",
+    "C011",
+    "C018",
+    "C021",
+    "C023",
+    "C024",
+    "C026",
+    "C029",
+    "C034",
+    "C035",
+    "C042",
+    "C044",
+    "C045",
+    "C046",
+    "C050",
+    "C051",
+    "C053",
+    "C055",
+    "C058",
+    "C060",
+    "C062",
+    "C063",
+    "C064",
+    "C065",
+    "C066",
+    "C069",
+    "C075",
+    "C077",
+    "C078",
+    "C079",
+    "C081",
+    "C084",
+    "C086",
+    "C087",
+    "C088",
+    "C089",
+    "C090",
+    "C091",
+    "C093",
+    "C094",
+    "C096",
+    "C099",
+    "C100",
+    "C106",
+    "C108",
+    "C111",
+    "C118",
+    "C119",
+    "C120",
+    "C121",
+    "C122",
+    "C126",
+    "C127",
+    "C128",
+    "C131",
+    "C132",
+    "C133",
+    "C135",
+    "C137",
+    "C139",
+    "C140",
+    "C141",
+    "C144",
+    "C145",
+    "C146",
+    "C147",
+    "C149",
+    "C153",
+    "C154",
+    "C156",
+    "C158",
+    "C161",
+    "C165",
+    "C166",
+    "C167",
+    "C168"
+   ],
+   "supporting_count": 18,
+   "counter_count": 78,
+   "quotes": [
+    {
+     "contract_id": "C002",
+     "quote": "Each Statement of Work may provide for termination or cancellation fees for such Statement of Work if Codiak cancels prior to the Commencement Date for such Statement of Work for convenience"
+    },
+    {
+     "contract_id": "C104",
+     "quote": "$5,000, if the termination occurs before the delivery of the first draft of the Phase I application"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "share of contracts with termination_for_convenience present where termination_fee is non-empty, by type",
+   "principal_takeaway": "Negotiate on the cost basis (non-cancellable materials, WIP, severance, space) rather than assuming a fixed exit fee; if the supplier reserves capacity, expect a fee or termination-charge formula.",
+   "caveats": "Counts are approximate given document volume; several fee provisions are redacted ([***]) so their size cannot be verified; I treated 'cancellation charges' in an SOW as a fee provision even where no amount is shown."
+  },
+  {
+   "claim": "Convenience termination is usually a right of the customer/buyer only: I found it one-sided in roughly 45 agreements versus about 35 where both parties had some convenience or no-cause right; mutual rights cluster in transition-services and master-services agreements.",
+   "pattern_type": "asymmetry",
+   "explanation": "Where a supplier dedicates capacity, tooling or an exclusive territory, the drafts give the buyer the walk-away and give the supplier termination only for cause, non-payment or a change of control. In TSAs, where both sides provide and receive services, the exit right is drafted symmetrically (C011, C024, C044, C063, C083, C090, C128, C133, C140, C153). The exceptions where the supplier gets a no-cause right are either services agreements (C002 after two years, C063, C108) or agreements with long notice (C065, C124).",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days",
+    "change_of_control",
+    "suspension_right"
+   ],
+   "segment": "all types; mutual rights concentrated in TSAs and master services agreements",
+   "supporting_contract_ids": [
+    "C003",
+    "C009",
+    "C014",
+    "C018",
+    "C020",
+    "C026",
+    "C029",
+    "C042",
+    "C049",
+    "C051",
+    "C055",
+    "C058",
+    "C059",
+    "C062",
+    "C066",
+    "C075",
+    "C078",
+    "C079",
+    "C081",
+    "C082",
+    "C088",
+    "C093",
+    "C096",
+    "C097",
+    "C099",
+    "C100",
+    "C107",
+    "C111",
+    "C118",
+    "C126",
+    "C128",
+    "C132",
+    "C133",
+    "C135",
+    "C137",
+    "C142",
+    "C144",
+    "C147",
+    "C149",
+    "C153",
+    "C154",
+    "C158",
+    "C161",
+    "C162"
+   ],
+   "counter_contract_ids": [
+    "C010",
+    "C011",
+    "C023",
+    "C024",
+    "C034",
+    "C035",
+    "C036",
+    "C044",
+    "C045",
+    "C046",
+    "C050",
+    "C060",
+    "C063",
+    "C064",
+    "C065",
+    "C069",
+    "C077",
+    "C083",
+    "C084",
+    "C089",
+    "C090",
+    "C091",
+    "C094",
+    "C104",
+    "C106",
+    "C119",
+    "C120",
+    "C121",
+    "C122",
+    "C124",
+    "C131",
+    "C140",
+    "C145",
+    "C156",
+    "C163",
+    "C168"
+   ],
+   "supporting_count": 44,
+   "counter_count": 36,
+   "quotes": [
+    {
+     "contract_id": "C162",
+     "quote": "Acorda may, at its sole option, with or without cause, terminate this Agreement hereunder upon not less than one hundred eighty (180) days\u2019 prior written notice to Manufacturer."
+    },
+    {
+     "contract_id": "C044",
+     "quote": "Either party may terminate this Agreement in its entirety, or for one or more Services, at any time and for any reason upon (i) in the case of Custodian, one hundred and twenty (120) days prior written notice to Client or (ii) in the case of Client, sixty (60) days prior written notice to Custodian."
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "count of contracts where termination_for_convenience holder = buyer vs supplier vs mutual, by type and filer_role",
+   "principal_takeaway": "As a customer you can usually exit on notice; as a supplier, insist on reciprocity or on a fee/notice that compensates reserved capacity.",
+   "caveats": "Some rights are hidden behind redactions or conditional triggers (regulatory action, change of control, minimum-volume failure), so the one-sided/mutual split is approximate; C008 and C143 fall outside both buckets because each side's right is heavily conditioned."
+  },
+  {
+   "claim": "The longer the exclusivity or minimum-volume commitment, the longer the notice or the larger the exit payment: multi-year exclusive supply arrangements carried 90-180 days' notice or a buy-out, while non-exclusive service agreements exited on 30-90 days at cost.",
+   "pattern_type": "trade_off",
+   "explanation": "Contracts that lock the buyer into 100% of requirements or give exclusivity tend to mirror that lock with a correspondingly expensive exit (Buy-Out in C008, $100M in C073, exit fees in C104, 180 days' notice in C137 and C162, Order Deficit Impact Fee in C143, Minimum Purchase Obligation in C168). Agreements with no exclusivity (custody, MSA, hosting) exit on short notice at accrued cost (C044, C045, C050, C065, C090, C128). This reads as an exchange of commitment for protection, which is my inference from the structure of the clauses.",
+   "fields": [
+    "exclusivity",
+    "minimum_commitment_amount",
+    "termination_notice_days",
+    "termination_fee",
+    "termination_payment_basis",
+    "initial_term_length"
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C001",
+    "C008",
+    "C041",
+    "C073",
+    "C086",
+    "C095",
+    "C102",
+    "C104",
+    "C112",
+    "C124",
+    "C126",
+    "C137",
+    "C143",
+    "C148",
+    "C150",
+    "C162",
+    "C166",
+    "C168"
+   ],
+   "counter_contract_ids": [
+    "C011",
+    "C024",
+    "C044",
+    "C045",
+    "C050",
+    "C065",
+    "C090",
+    "C121",
+    "C128",
+    "C145"
+   ],
+   "supporting_count": 18,
+   "counter_count": 10,
+   "quotes": [
+    {
+     "contract_id": "C008",
+     "quote": "Any remaining Distributor inventory of Licensed Products that are good and salable shall be purchased by Company from Distributor, at Distributor\u2019s cost price plus freight"
+    },
+    {
+     "contract_id": "C143",
+     "quote": "Once an order is placed and accepted, it may only be changed or canceled upon mutual agreement of the Parties."
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "median termination_notice_days and share with termination_fee present, among contracts where exclusivity = exclusive vs non_exclusive",
+   "principal_takeaway": "Price the exit at the same time as the commitment; if you accept exclusivity, ask for a notice-and-cost exit, and if you grant exclusivity, ensure the exit fee covers the reserved capacity.",
+   "caveats": "Redactions hide fee sizes; several agreements have exclusivity only in part of the territory (C109, C166), which dilutes the comparison."
+  },
+  {
+   "claim": "Exits follow a standard order: stop work and return materials, true up the final invoice, refund or credit prepayments, then run a transition-assistance period; payment of accrued amounts is almost never excused by termination.",
+   "pattern_type": "sequence",
+   "explanation": "The effects-of-termination clauses consistently first require the supplier to cease work and deliver materials/WIP and records, then require the customer to pay for what was done and for non-cancellable commitments, then reconcile prepayments, and finally require transition help. This sequence appears nearly verbatim across suppliers (C014, C018, C049, C063, C090, C104, C128, C133, C140, C162), which suggests a common house template in the CDMO and data-center segments.",
+   "fields": [
+    "termination_payment_basis",
+    "inventory_buyback_on_termination",
+    "transition_assistance",
+    "wind_down_period",
+    "order_cancellation_charges"
+   ],
+   "segment": "manufacturing, data center, TSA-type agreements",
+   "supporting_contract_ids": [
+    "C014",
+    "C018",
+    "C049",
+    "C063",
+    "C090",
+    "C104",
+    "C124",
+    "C128",
+    "C133",
+    "C140",
+    "C162",
+    "C166"
+   ],
+   "counter_contract_ids": [
+    "C003",
+    "C021",
+    "C065",
+    "C083",
+    "C108",
+    "C145"
+   ],
+   "supporting_count": 12,
+   "counter_count": 6,
+   "quotes": [
+    {
+     "contract_id": "C018",
+     "quote": "transfer title and deliver to Client all API, Material, work-in progress and Finished Product completed prior to the effectiveness of the notice of termination"
+    },
+    {
+     "contract_id": "C014",
+     "quote": "Pacira shall purchase from Patheon at Patheon\u2019s cost, all unpaid Material Costs and Bill Back Items which were ordered, purchased, produced or maintained by Patheon in contemplation of the Manufacture of the Product"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "share of contracts with inventory_buyback_on_termination present where termination_payment_basis = non-cancellable costs",
+   "principal_takeaway": "Budget for the final true-up (materials, WIP, severance, make-good) and keep evidence of non-cancellable commitments; ask for credits for resold or repurposed materials.",
+   "caveats": "The order is inferred from section structure; some contracts split these clauses across separate work-order or quality-agreement documents that are not in the text."
+  },
+  {
+   "claim": "In manufacturing and transition-services exits, a fixed transition-assistance period is standard: I found it in roughly 17 agreements, typically 30-180 days and up to 6-12 months, usually priced separately or at cost.",
+   "pattern_type": "prevalence",
+   "explanation": "Because the buyer must spin up its own supply or a new vendor, the drafts include a defined tail during which the supplier keeps producing or helps migrate: six months' cooperation in C079, a transition term in C007, an Exit Plan and weekly planning in C149, a 180-day Transition Assistance in C153, a Transition Plan of up to 12 months in C124, and technology-transfer duties in C104 and C162. The tail is generally at the buyer's request and at the buyer's cost, which is my inference from the fee clauses attached to it.",
+   "fields": [
+    "transition_assistance",
+    "wind_down_period",
+    "sell_off_period"
+   ],
+   "segment": "manufacturing, TSA and logistics agreements",
+   "supporting_contract_ids": [
+    "C006",
+    "C011",
+    "C014",
+    "C018",
+    "C035",
+    "C063",
+    "C079",
+    "C090",
+    "C104",
+    "C124",
+    "C128",
+    "C133",
+    "C140",
+    "C149",
+    "C153",
+    "C162",
+    "C166"
+   ],
+   "counter_contract_ids": [
+    "C021",
+    "C044",
+    "C065",
+    "C083",
+    "C095",
+    "C108",
+    "C130",
+    "C131",
+    "C141",
+    "C143",
+    "C145",
+    "C158",
+    "C168"
+   ],
+   "supporting_count": 17,
+   "counter_count": 13,
+   "quotes": [
+    {
+     "contract_id": "C006",
+     "quote": "the Manufacturer shall extend this Agreement for a mutually agreed upon period, but in no event less than [***] days, to provide to the Company or its designee (i.e., a successor manufacturer) reasonable termination and transition assistance services"
+    },
+    {
+     "contract_id": "C153",
+     "quote": "The Recipient in its sole discretion shall be entitled to terminate early any of the Services pursuant to this Agreement upon giving the Supplier at least 30 Business Days prior written notice."
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "share of contracts with transition_assistance present, and distribution of wind_down_period, by type",
+   "principal_takeaway": "Secure a transition tail with defined scope, service levels and rates in the exit clause, and avoid open-ended obligations at list rates.",
+   "caveats": "Durations are often redacted or depend on regulatory transfer, so the range is an estimate; some tails (C044) are withdrawal windows rather than assistance."
+  },
+  {
+   "claim": "Residual inventory is bought by the customer in manufacturing/supply agreements, but buyback of distributor stock is optional and capped (or absent) in distribution agreements: about 15 manufacturing agreements put the purchase on the buyer versus 3-4 distribution/licensing agreements that put it on the supplier.",
+   "pattern_type": "asymmetry",
+   "explanation": "A manufacturer holding dedicated materials and WIP has no other market for them, so the customer pays at cost or fully loaded cost (C014, C018, C063, C095, C124, C133, C162). A distributor's stock, by contrast, is often resable, so the supplier either gets no obligation (C024: 'Wiliot shall not be required to accept the return of, or otherwise buy-back, any Wiliot IoT Pixels'), a capped optional buyback (C102, 10,000 EUR with 10% restocking), or a buyback at cost plus freight only for good and salable inventory (C008, C125).",
+   "fields": [
+    "inventory_buyback_on_termination",
+    "sell_off_period",
+    "termination_payment_basis"
+   ],
+   "segment": "manufacturing vs distribution",
+   "supporting_contract_ids": [
+    "C002",
+    "C014",
+    "C018",
+    "C026",
+    "C049",
+    "C063",
+    "C095",
+    "C104",
+    "C120",
+    "C124",
+    "C133",
+    "C138",
+    "C149",
+    "C162",
+    "C163",
+    "C166"
+   ],
+   "counter_contract_ids": [
+    "C008",
+    "C024",
+    "C102",
+    "C125"
+   ],
+   "supporting_count": 16,
+   "counter_count": 4,
+   "quotes": [
+    {
+     "contract_id": "C008",
+     "quote": "Any remaining Distributor inventory of Licensed Products that are good and salable shall be purchased by Company from Distributor, at Distributor\u2019s cost price plus freight"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "share of contracts with inventory_buyback_on_termination present, and holder of the obligation, by type",
+   "principal_takeaway": "As buyer of manufacturing services, expect to buy residual materials; negotiate a cap, exclusions for supplier-caused obsolescence and a right to take the inventory instead of paying for disposal.",
+   "caveats": "The distribution buyback set is small (4 contracts) and one is a one-off termination agreement (C005), so the contrast is directional only."
+  },
+  {
+   "claim": "Continuing past the end of the term is priced at a premium or requires a new signed agreement: extensions carry 10-50% surcharges in a few agreements, and most others require written agreement and a pricing review before any extended service.",
+   "pattern_type": "trade_off",
+   "explanation": "Because the supplier plans to reallocate capacity after the term, holdover is priced to discourage it: C133 adds 25% then a further 25%; C077 adds 10%; C083 charges one and a half times the fees for continued use. Others (C011, C090, C124, C126, C140, C153) instead require a signed extension with a pricing review. This is a deliberate exchange of capacity security for a premium, which I infer from the clauses' linkage to reallocation risk.",
+   "fields": [
+    "renewal_mechanism",
+    "renewal_term_length",
+    "termination_notice_days",
+    "termination_payment_basis"
+   ],
+   "segment": "TSAs, hosting and services agreements",
+   "supporting_contract_ids": [
+    "C077",
+    "C083",
+    "C133"
+   ],
+   "counter_contract_ids": [
+    "C011",
+    "C090",
+    "C124",
+    "C126",
+    "C128",
+    "C140",
+    "C153"
+   ],
+   "supporting_count": 3,
+   "counter_count": 7,
+   "quotes": [
+    {
+     "contract_id": "C133",
+     "quote": "an incremental surcharge of 25%"
+    },
+    {
+     "contract_id": "C083",
+     "quote": "provided that a compensation in an amount equal to Monthly Theoretical Colocation Fee shall be paid by the terminating Party to the non-terminating Party upon termination"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "share of contracts with renewal_mechanism = automatic renewal where termination_notice_days > 90",
+   "principal_takeaway": "Track the term end and the non-renewal deadline; a late decision costs a premium or a full extra term.",
+   "caveats": "Only three contracts show an explicit holdover surcharge; the premium amounts are often redacted."
+  },
+  {
+   "claim": "Restrictive covenants outlive the deal by one to five years in about half the agreements I reviewed, while confidentiality survives two to fifteen years and trade secrets indefinitely.",
+   "pattern_type": "asymmetry",
+   "explanation": "Non-compete and non-solicit tails are drafted to protect the party that shared know-how or personnel: 5-year post-term exclusivity in C001, 12-month non-compete in C102, 3-year restricted periods in C019 and C163, 1-2 year non-solicits in C106, C108, C131, C139, C141, C147, C153, C162 and C166. Confidentiality periods are more standardised (2 years C062; 3 years C099, C141; 5 years C121, C129, C147; 7 years C002, C051; 10 years C093; 15 years C138). The longer tails accompany sensitive process know-how, which is my inference.",
+   "fields": [
+    "non_compete_non_solicit",
+    "non_compete_post_term_period",
+    "confidentiality_survival_period"
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C001",
+    "C013",
+    "C017",
+    "C019",
+    "C036",
+    "C102",
+    "C104",
+    "C106",
+    "C108",
+    "C122",
+    "C124",
+    "C131",
+    "C139",
+    "C141",
+    "C147",
+    "C153",
+    "C155",
+    "C162",
+    "C163",
+    "C166"
+   ],
+   "counter_contract_ids": [
+    "C024",
+    "C044",
+    "C045",
+    "C050",
+    "C060",
+    "C064",
+    "C065",
+    "C083",
+    "C089",
+    "C095",
+    "C121",
+    "C128",
+    "C140",
+    "C145",
+    "C168"
+   ],
+   "supporting_count": 20,
+   "counter_count": 15,
+   "quotes": [
+    {
+     "contract_id": "C001",
+     "quote": "In the event of a termination by Masimo, the exclusivity provision contain in Section 6 shall remain in effect for the duration of period stated in Section 6."
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "share of contracts with non_compete_post_term_period present, and median period, by type",
+   "principal_takeaway": "Check whether exclusivity or non-compete survives termination and for how long; a post-term exclusivity with no support obligation is the costliest tail.",
+   "caveats": "Many survival periods are redacted; 'trade secrets indefinitely' is often implicit rather than stated."
+  },
+  {
+   "claim": "Cure periods for material breach are overwhelmingly 30 days and are drafted mutually even when convenience rights are one-sided: about 75 of 154 agreements use a 30-day cure (ranging 5-180 days).",
+   "pattern_type": "prevalence",
+   "explanation": "The 30-day cure is the default in both supplier-favourable and buyer-favourable drafts, which suggests it is a market convention rather than a bargained allocation. Shorter periods appear for payment defaults (5-15 days: C038, C073, C136, C141) and longer periods for complex manufacturing remediation (90 days C011, C124, C165; 120 days C110).",
+   "fields": [
+    "breach_cure_period_days"
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C003",
+    "C004",
+    "C006",
+    "C008",
+    "C011",
+    "C014",
+    "C018",
+    "C021",
+    "C024",
+    "C026",
+    "C031",
+    "C036",
+    "C042",
+    "C044",
+    "C047",
+    "C049",
+    "C053",
+    "C055",
+    "C056",
+    "C058",
+    "C060",
+    "C063",
+    "C065",
+    "C069",
+    "C073",
+    "C077",
+    "C078",
+    "C083",
+    "C086",
+    "C087",
+    "C088",
+    "C089",
+    "C090",
+    "C091",
+    "C092",
+    "C095",
+    "C097",
+    "C099",
+    "C102",
+    "C104",
+    "C108",
+    "C111",
+    "C114",
+    "C116",
+    "C118",
+    "C119",
+    "C121",
+    "C124",
+    "C126",
+    "C127",
+    "C128",
+    "C130",
+    "C132",
+    "C133",
+    "C135",
+    "C137",
+    "C139",
+    "C140",
+    "C142",
+    "C143",
+    "C144",
+    "C145",
+    "C146",
+    "C147",
+    "C149",
+    "C150",
+    "C151",
+    "C153",
+    "C154",
+    "C155",
+    "C156",
+    "C157",
+    "C158",
+    "C159",
+    "C160",
+    "C161",
+    "C162",
+    "C163",
+    "C164",
+    "C166",
+    "C167",
+    "C168"
+   ],
+   "counter_contract_ids": [
+    "C038",
+    "C073",
+    "C106",
+    "C110",
+    "C136",
+    "C141",
+    "C165"
+   ],
+   "supporting_count": 75,
+   "counter_count": 7,
+   "quotes": [
+    {
+     "contract_id": "C165",
+     "quote": "This Agreement may be terminated: (a) By SK On, if Solid Power Korea materially breaches any term of this Agreement"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "distribution of breach_cure_period_days across all contracts",
+   "principal_takeaway": "Do not treat a 30-day cure as a concession; it is baseline. Push for shorter payment cures and longer technical cures where remediation requires re-manufacture.",
+   "caveats": "Cure periods often differ by breach type within one agreement; I recorded the shortest, per the field definition, so the 30-day count overstates uniform treatment."
+  },
+  {
+   "claim": "Force-majeure exit thresholds are inconsistent and often absent: where a number is stated it ranges from 15 to 180 days (C078 15, C028 20, C043 30, C024 45, C001 60, C011/C014/C145/C162 90, C120 180), and many agreements have no termination right at all.",
+   "pattern_type": "variation_by_segment",
+   "explanation": "Longer thresholds appear in capital-intensive or regulated relationships where the supplier cannot quickly restore service (power, hosting, CDMO), while short thresholds appear in generic commercial services. Where the clause is silent, the contract relies on general breach rules, which effectively gives no clean exit. The clustering by industry is my inference from the surrounding clauses.",
+   "fields": [
+    "force_majeure_termination_threshold_days",
+    "force_majeure"
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C001",
+    "C011",
+    "C014",
+    "C024",
+    "C028",
+    "C043",
+    "C078",
+    "C120",
+    "C145",
+    "C162"
+   ],
+   "counter_contract_ids": [
+    "C018",
+    "C026",
+    "C031",
+    "C053",
+    "C083",
+    "C104",
+    "C108",
+    "C111",
+    "C166"
+   ],
+   "supporting_count": 10,
+   "counter_count": 9,
+   "quotes": [
+    {
+     "contract_id": "C090",
+     "quote": "in no event shall the term, including any Extended Term, of any Service extend beyond December 31, 2027"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "distribution of force_majeure_termination_threshold_days across contracts, and share where the field is empty",
+   "principal_takeaway": "If you need a force-majeure exit, negotiate it explicitly with a stated day count; silence will not give you one.",
+   "caveats": "The C090 quote is a term cap, not a force-majeure threshold; many thresholds are redacted, and my count only reflects clauses I could read."
+  },
+  {
+   "claim": "When the buyer can exit easily, the supplier is protected elsewhere: deposits, prepayments, minimum purchase commitments or letters of credit appear in about a dozen agreements.",
+   "pattern_type": "trade_off",
+   "explanation": "Several drafts pair a customer-friendly termination right with a security mechanism instead of a termination fee: a Deposit equal to a month of fees (C083), prepayment and a Letter of Credit (C095), an $800,000 initial deposit (C106), letter of credit (C168? as referenced), retainage (C088). This is a substitute for an exit fee, which is my inference from the fact that the security is drawn only on non-payment.",
+   "fields": [
+    "prepayment_or_deposit",
+    "performance_security",
+    "minimum_commitment_amount",
+    "termination_fee"
+   ],
+   "segment": "hosting, manufacturing and supply agreements",
+   "supporting_contract_ids": [
+    "C083",
+    "C088",
+    "C095",
+    "C106",
+    "C130",
+    "C141",
+    "C148"
+   ],
+   "counter_contract_ids": [
+    "C003",
+    "C011",
+    "C024",
+    "C044",
+    "C045",
+    "C050",
+    "C065",
+    "C069",
+    "C077",
+    "C089",
+    "C090",
+    "C128",
+    "C133",
+    "C140",
+    "C153",
+    "C168"
+   ],
+   "supporting_count": 7,
+   "counter_count": 16,
+   "quotes": [
+    {
+     "contract_id": "C083",
+     "quote": "provided that a compensation in an amount equal to Monthly Theoretical Colocation Fee shall be paid by the terminating Party to the non-terminating Party upon termination"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "share of contracts with prepayment_or_deposit or performance_security present, among contracts with termination_for_convenience holder = buyer",
+   "principal_takeaway": "As customer, prefer a fee-based exit to a deposit tied to non-payment; as supplier, secure a deposit or LC if you grant a short-notice exit.",
+   "caveats": "Some deposits are operational prepayments rather than exit security; amounts are often redacted."
+  },
+  {
+   "claim": "Non-renewal notice periods cluster at 30-120 days, but for dedicated manufacturing they jump to 6-36 months: half the contracts with an automatic renewal require 30-90 days' notice, while capital-intensive ones require 18-36 months.",
+   "pattern_type": "variation_by_segment",
+   "explanation": "A service that can be turned down in a month gets a short deadline, but reallocating a dedicated manufacturing suite needs long notice: 36 months (C097), 24 months (C018), 18 months (C137), 12 months (C002), 12 months (C008), 9 months (C023), 6 months (C124), 3 months (C147). Short periods appear in hosting, custody and software (C024 30 days, C044 30 days, C050 30 days, C090 90 days). The correlation with capacity reservation is my inference.",
+   "fields": [
+    "non_renewal_notice_days",
+    "renewal_mechanism",
+    "termination_notice_days"
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C008",
+    "C018",
+    "C024",
+    "C043",
+    "C044",
+    "C050",
+    "C090",
+    "C097",
+    "C102",
+    "C106",
+    "C108",
+    "C124",
+    "C135",
+    "C137",
+    "C140",
+    "C143",
+    "C147",
+    "C163"
+   ],
+   "counter_contract_ids": [
+    "C002",
+    "C023",
+    "C045",
+    "C053",
+    "C055",
+    "C060",
+    "C065",
+    "C069",
+    "C077",
+    "C083",
+    "C089",
+    "C091",
+    "C095",
+    "C111",
+    "C116",
+    "C119",
+    "C121",
+    "C126",
+    "C128",
+    "C132",
+    "C133",
+    "C153",
+    "C166",
+    "C168"
+   ],
+   "supporting_count": 18,
+   "counter_count": 24,
+   "quotes": [
+    {
+     "contract_id": "C124",
+     "quote": "either Party may terminate a Work Order: (a) at any time with six (6) months\u2019 advance notice to the other Party"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "distribution of non_renewal_notice_days, by type and initial_term_length",
+   "principal_takeaway": "Diarize the non-renewal deadline at signing; in manufacturing deals it can be years before the term end.",
+   "caveats": "Many contracts have no automatic renewal, so non_renewal_notice_days is absent; some deadlines are stated as calendar dates rather than days."
+  },
+  {
+   "claim": "In long-running relationships, amendments extend the exit date rather than end the deal: the same parties re-papered the term repeatedly (C137 eight amendments; C036 multiple purchase-schedule amendments; C017 three warehouse amendments; C040 contract amendments from 1962 to 2015 pushing the term to 2075).",
+   "pattern_type": "direction_of_change",
+   "explanation": "When operations are embedded, terminating is harder than extending, so the documents are amended to keep the service alive while the counterparty builds alternatives. The repeated dates pushed forward in C137 (term moved to 2024) and C040 (term to 2058, then 2075) show this. That this reflects dependency rather than satisfaction is my inference.",
+   "fields": [
+    "initial_term_length",
+    "term_end_trigger",
+    "document_type"
+   ],
+   "segment": "long-term supply, power and manufacturing",
+   "supporting_contract_ids": [
+    "C017",
+    "C036",
+    "C040",
+    "C044",
+    "C050",
+    "C064",
+    "C137"
+   ],
+   "counter_contract_ids": [
+    "C005",
+    "C073",
+    "C134"
+   ],
+   "supporting_count": 7,
+   "counter_count": 3,
+   "quotes": [
+    {
+     "contract_id": "C137",
+     "quote": "The term of this Agreement shall commence on November 3, 2017, and end on September 1, 2024, unless otherwise agreed upon by the Parties."
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "for relationships with multiple documents, check whether initial_term_length in later documents is longer than in the base agreement",
+   "principal_takeaway": "Treat renewals and extensions as renegotiation moments; the extended term is the moment to reset pricing and exit mechanics.",
+   "caveats": "The sample includes only three relationships with many amendments, so this is a small-count pattern; the C137 quote is from the final amendment, and earlier versions differ."
+  },
+  {
+   "claim": "Termination agreements settle by a negotiated lump sum and an orderly unwind of supply rather than by litigating the exit: the three I reviewed used reverse payments, inventory purchases, releases and liquidated damages for missed installments.",
+   "pattern_type": "sequence",
+   "explanation": "C005 has Rockwell reacquire the distribution rights, pay Baxter by installments with an offset right and buy back remaining inventory up to a cap; C073 has Ingevity pay $100M in two installments, suspend then terminate supply, transition railcars and tanks, grant mutual releases and impose $25M liquidated damages if the second installment is missed, with reinstatement as a remedy; C134 has no payment but provides an API purchase and DMF transfer in exchange for the lapse of obligations. The common sequence is pay/unwind/release, which I read as a way to avoid a contested termination.",
+   "fields": [
+    "termination_fee",
+    "termination_payment_basis",
+    "inventory_buyback_on_termination",
+    "order_cancellation_charges"
+   ],
+   "segment": "termination agreements",
+   "supporting_contract_ids": [
+    "C005",
+    "C073",
+    "C134"
+   ],
+   "counter_contract_ids": [],
+   "supporting_count": 3,
+   "counter_count": 0,
+   "quotes": [
+    {
+     "contract_id": "C073",
+     "quote": "Ingevity shall make payment in the amount of $100,000,000.00 to Georgia-Pacific (the \u201cTermination Payment\u201d) by EFT to the account identified on Exhibit A in two equal installments"
+    },
+    {
+     "contract_id": "C134",
+     "quote": "MediciNova shall purchase from Kissei 7.15kg of the Active Pharmaceutical Ingredient"
+    }
+   ],
+   "testable_by_extraction": true,
+   "test": "for document_type = termination/other, list fields with termination_fee, inventory_buyback_on_termination, order_cancellation_charges populated",
+   "principal_takeaway": "When unwinding, negotiate a single settlement that includes inventory and transition, and tie missed installments to a defined remedy (reinstatement or liquidated damages).",
+   "caveats": "Only three termination agreements are in the sample, and amounts in C005 are redacted, so only C073's $100M figure is verifiable."
+  }
+ ],
+ "null_results": [
+  {
+   "looked_for": "A supplier right to abandon a dedicated-capacity manufacturing deal at will while the buyer still reserves the capacity",
+   "what_was_found": "No such right. Supplier convenience exits exist only in TSAs and services/hosting arrangements, or after a long notice period (C002 after two years with 90 days; C063 with 90 days for the supplier). In dedicated manufacturing the supplier exits only for cause, non-payment, change of control or insolvency (C014, C124, C162, C166)."
+  },
+  {
+   "looked_for": "A standard termination fee as the market default",
+   "what_was_found": "Not borne out: fees are the exception (roughly one exit in five), and many are cancellation charges tied to work in progress rather than liquidated sums."
+  },
+  {
+   "looked_for": "A consistent relationship between initial term length and convenience notice period",
+   "what_was_found": "None. Some 10-year agreements exit on 60-90 days (C011, C090 ranges) while some 3-year agreements require 6-18 months (C124, C137). The notice appears driven by capacity reservation and regulatory transfer, not term length."
+  },
+  {
+   "looked_for": "Supplier buyback of equipment or tooling at term end",
+   "what_was_found": "Almost absent. Tooling and dedicated assets are handled the other way: the customer removes or pays for them (C014 Make Good Costs, C083, C124, C149), except for optional buyback of excess inventory in C102 and C125."
+  },
+  {
+   "looked_for": "Post-termination exclusivity imposed on the supplier with no compensation",
+   "what_was_found": "Only one clear instance: C001 keeps exclusivity alive for five years after term even on termination by Masimo, and C036 carries a non-compete schedule. Most exclusivity ends with the agreement (C011, C024, C044, C050, C065, C083, C090, C128, C140, C153)."
+  },
+  {
+   "looked_for": "A uniform force-majeure termination threshold",
+   "what_was_found": "No standard. Values found ranged from 15 to 180 days, and many agreements provide no exit at all."
+  }
+ ],
+ "new_terms": [
+  {
+   "term": "Holdover / extension surcharge",
+   "definition": "A premium (10%-50%) added to fees if a service continues after the scheduled term, because capacity was assumed to be reallocated.",
+   "contract_ids": [
+    "C077",
+    "C083",
+    "C133"
+   ]
+  },
+  {
+   "term": "Buy-Out",
+   "definition": "Lump sum payable by the supplier to a distributor to reacquire distribution rights, calculated from gross profits of a trailing period (with floors based on prior payments).",
+   "contract_ids": [
+    "C008"
+   ]
+  },
+  {
+   "term": "Termination Charges bucket",
+   "definition": "An enumerated set of end-of-production costs (materials, supplier cancellation, severance, equipment net book value, space) that the customer must fund on early termination.",
+   "contract_ids": [
+    "C013",
+    "C124",
+    "C162"
+   ]
+  },
+  {
+   "term": "Make Good Costs",
+   "definition": "Costs to restore a manufacturing area after removal of customer equipment, payable by the customer.",
+   "contract_ids": [
+    "C014"
+   ]
+  },
+  {
+   "term": "Reinstatement remedy",
+   "definition": "The supplier's right to revive the supply agreement if the termination payment is missed, with prior payments non-refundable.",
+   "contract_ids": [
+    "C073"
+   ]
+  },
+  {
+   "term": "Tail Period",
+   "definition": "A defined post-termination assistance period during which the supplier must keep servicing while the customer migrates.",
+   "contract_ids": [
+    "C153"
+   ]
+  },
+  {
+   "term": "Step-in rights / manufacturing license",
+   "definition": "The buyer's right to take over manufacture (itself or via a third party) on supplier failure, insolvency or supply failure, with a technology-transfer duty.",
+   "contract_ids": [
+    "C063",
+    "C081",
+    "C124"
+   ]
+  },
+  {
+   "term": "Call option purchase fee",
+   "definition": "A non-refundable fee (10% of the option price) paid for a future purchase option, forfeited if not exercised.",
+   "contract_ids": [
+    "C038"
+   ]
+  },
+  {
+   "term": "Equipment readiness damages",
+   "definition": "Liquidated damages per phase for delay in making dedicated equipment GMP-ready, capped per phase.",
+   "contract_ids": [
+    "C119"
+   ]
+  },
+  {
+   "term": "Put agreement over operator equity",
+   "definition": "An equity put right allowing an investor to require a third party to purchase the operator, which the owner consents to.",
+   "contract_ids": [
+    "C160"
+   ]
+  }
+ ],
+ "notes": "This sample of 154 documents is heavy with base agreements (roughly 140), a few amendments and termination agreements, and includes some documents that are not ordinary commercial contracts (a reserves report at C074, platform/letter agreements at C025 and C015). Redactions ([***], [**], ####) are pervasive, especially in pricing, fee amounts, notice periods and payment schedules, so several counts are based on visible clauses only. Contract types and filer roles come from an earlier heuristic and are sometimes wrong (e.g., C108 is a supplier-favourable reseller agreement, C173-style energy deals have unusual roles). Many texts are OCR-degraded, so verbatim quotes were limited to passages whose wording was unambiguous. Dates in text often differ from filing dates, and many agreements are filed years after signing. Counts of supporting and counter contracts are best-effort tallies across a very large corpus; where I say 'roughly' or 'about' I could not verify each instance due to redaction and volume, and the patterns should be treated as directional rather than statistically exact."
+}

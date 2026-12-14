@@ -1,0 +1,610 @@
+{
+ "findings": [
+  {
+   "caveats": "Only filed documents; extensions can also be informal. R924 filings are duplicates of the same agreement with different restatements, so the same text appears several times.",
+   "claim": "Strain first shows up as short, repeated extensions of the end date, and the same amendment may be reissued several times before the contract is restated: in R924 the Tenth Amendment was amended and restated four times, each time extending the term further (6, then 4, 9 and 11 months), and in R133 the term was extended twice before the whole agreement was amended and restated.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Extensions are cheap to paper and leave the core bargain untouched, and they show the parties were not ready to commit to a new long term until a transition was complete. In R924 the customer was transferring manufacturing and kept needing the incumbent supplier; in R133 the pharmacy service was too embedded to stop. This is my inference from the sequence of documents.",
+   "fields": [
+    "document_type",
+    "effective_date",
+    "initial_term_length",
+    "term_end_trigger",
+    "renewal_mechanism"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Treat a request for a short extension as a sign the other side has no ready substitute; price the extension and tie it to a transition milestone instead of granting it open-endedly.",
+   "quotes": [
+    {
+     "contract_id": "C089",
+     "quote": "The Parties wish to extend the term of the Original Agreement by eleven (11) months."
+    },
+    {
+     "contract_id": "C089",
+     "quote": "amends and restates in its entirety that certain Tenth Amendment dated May 2, 2022 (the \u201cOriginal Tenth Amendment\u201d)"
+    },
+    {
+     "contract_id": "C016",
+     "quote": "The Term of the Agreement and the First Task Order is hereby amended to extend to March 31, 2024 (the \u201cTermination Date\u201d)."
+    }
+   ],
+   "segment": "pharma/biotech manufacturing and services relationships with a fixed end date",
+   "supporting_contract_ids": [
+    "C015",
+    "C016",
+    "C017",
+    "C087",
+    "C088",
+    "C089"
+   ],
+   "supporting_count": 6,
+   "test": "document_type = amendment; count amendments per relationship and compare initial_term_length in the base agreement with the cumulative extension period expressed in later amendments",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Most figures are redacted; I classify by the text, not by the numbers. C038 and C070 are expansions of product lists, which may not be the same kind of commitment.",
+   "claim": "Where an amendment changes committed volumes, the change is more often a cut or a re-basing than an increase: 4 relationships went down or were re-based (R456, R943, R2278, R2284) against 2 that added products or scope.",
+   "counter_contract_ids": [
+    "C038",
+    "C070"
+   ],
+   "counter_count": 2,
+   "explanation": "Volumes are cut when actual demand is below the original forecast or when the supplier's capacity is constrained; R2284 is the mirror image, where it was the supplier's manufacturing commitment that was deleted and replaced by a cap. Of the 4 cuts, the buyer was the relieved side in 3 (R456, R943, R2278) and the supplier in 1 (R2284).",
+   "fields": [
+    "volume_commitment_type",
+    "minimum_commitment_amount",
+    "contracted_quantity_or_capacity",
+    "shortfall_consequence"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "If you are the buyer, keep a re-basing mechanism; if you are the supplier, expect the first amendment you are asked to sign to be a volume cut and ask for a fee floor or a longer term in return.",
+   "quotes": [
+    {
+     "contract_id": "C059",
+     "quote": "Flexion has requested to reduce its own volume commitment for the calendar year 2020 and Patheon has agreed to accommodate such request at the conditions reported hereinafter."
+    },
+    {
+     "contract_id": "C262",
+     "quote": "Section 2.1.6 of the Agreement (titled \u201cPost-Approval Stockpile \u2018Put\u2019 Option\u201d) is hereby deleted from the Agreement in its entirety and is replaced by the following amended Section 2.1.6 (titled \u201cSpectrum Options\u201d), including Subsections 2.1.6.1 and 2.1.6.2"
+    },
+    {
+     "contract_id": "C269",
+     "quote": "24.7.2 The monthly commitment as defined in Article 2.2 of the WSA, to manufacture ([***] and [***]) at [***] shall [***], at maximum. Any changes to the maximum capacity must be agreed in writing by both parties."
+    }
+   ],
+   "segment": "supply and manufacturing agreements",
+   "supporting_contract_ids": [
+    "C059",
+    "C091",
+    "C262",
+    "C269"
+   ],
+   "supporting_count": 4,
+   "test": "compare minimum_commitment_amount and contracted_quantity_or_capacity in the base agreement with each amendment",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Only one relationship shows a stop in production, and the discount percentages are redacted.",
+   "claim": "Relief on fixed fees is conditional and partial: in R456 the buyer got manufacturing stopped and its volume commitment reduced, but only a staged Base Fee discount if the suite was not used and the supplier agreed to the non-use.",
+   "counter_contract_ids": [
+    "C278"
+   ],
+   "counter_count": 1,
+   "explanation": "A reserved manufacturing suite carries fixed costs and the supplier will only discount when it can redeploy capacity, so the discount is conditional on its agreement and staged over time. C278 goes the other way: the buyer got a term extension but no fee relief, and prices rose annually.",
+   "fields": [
+    "termination_for_convenience",
+    "termination_fee",
+    "suspension_right",
+    "payment_terms_days",
+    "minimum_commitment_amount"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Ask for the discount schedule and a redeployment credit up front; a no-use clause is worth little if the supplier's agreement is a condition.",
+   "quotes": [
+    {
+     "contract_id": "C059",
+     "quote": "the manufacturing services for Flexion\u2019s Product will be stopped for an extended period, starting from the end of the production activities for the batch [***] and until further notice by Flexion."
+    },
+    {
+     "contract_id": "C060",
+     "quote": "A further amendment to the Manufacturing and Supply Agreement will be required to incorporate agreed changes to certain commercial terms such as the Base Fee and Product Fee."
+    },
+    {
+     "contract_id": "C061",
+     "quote": "provided that Pacira gives notice to Patheon of its intention not to use such Manufacturing Suite and Patheon agrees to such non-use (such agreement not to be unreasonably withheld, conditioned or delayed) (the \u201cAgreed Non-Use\u201d)"
+    }
+   ],
+   "segment": "contract manufacturing (CDMO) agreements",
+   "supporting_contract_ids": [
+    "C059",
+    "C060",
+    "C061"
+   ],
+   "supporting_count": 3,
+   "test": "termination_fee and suspension_right in the base agreement versus any fee-reduction mechanism in amendments",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Prices are redacted in most exhibits; this counts express mechanisms in the text, not dollar amounts.",
+   "claim": "Among amendments with an express price mechanism, upward mechanisms outnumber downward ones 3 to 2: annual escalators or index caps (C016, C269, C278) against two reductions (C059, C214).",
+   "counter_contract_ids": [
+    "C059",
+    "C214"
+   ],
+   "counter_count": 2,
+   "explanation": "Long-term capacity and manufacturing commitments are priced with one-way index clauses, while the reductions occur only in a distressed restructuring: in C059 the buyer stopped production, and in C214 the consideration was cut by 32.5% and the excess converted into the supplier's shares.",
+   "fields": [
+    "price_adjustment_mechanism",
+    "price_increase_cap",
+    "unit_price_or_rate",
+    "volume_commitment_type"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Check whether the index clause works both ways and whether the index base is reset at each amendment; a one-way escalator over a ten-year term matters more than the initial price.",
+   "quotes": [
+    {
+     "contract_id": "C016",
+     "quote": "reflecting a [**] increase to these Base fees beginning January 1, 2023"
+    },
+    {
+     "contract_id": "C278",
+     "quote": "the volume-tiered pricing for each calendar year during the Term after [**]([**]) shall be increased yearly by [**] over the volume-tiered pricing of the respective prior year."
+    },
+    {
+     "contract_id": "C214",
+     "quote": "TGL agrees to pay V Gallant a total consideration of United States Dollar Ten Million Eight Hundred Thousand (US$10,800,000.00)."
+    }
+   ],
+   "segment": "long-term supply and manufacturing agreements",
+   "supporting_contract_ids": [
+    "C016",
+    "C269",
+    "C278"
+   ],
+   "supporting_count": 3,
+   "test": "compare price_adjustment_mechanism and price_increase_cap in the base agreement with each amendment; count one-way versus two-way index clauses",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "The Reserve Account and Deposit mechanics are in one long agreement and several amendments; amounts are redacted.",
+   "claim": "When a deal is restated, the buyer's commitment usually hardens into an absolute floor or take-or-pay with liquidated damages, and credit support is added: R1350 has absolute annual minimums, R943 has annual base quantities with liquidated damages and a $1M standby letter of credit, and R2358 has a reserve account for the deposit.",
+   "counter_contract_ids": [
+    "C214"
+   ],
+   "counter_count": 1,
+   "explanation": "A supplier that has reserved capacity wants a floor that does not move with the buyer's forecast, and a seller or buyer exposed to the other's credit wants cash or a letter of credit. C214 is the exception: the commitment was cut and paid in equity rather than secured.",
+   "fields": [
+    "volume_commitment_type",
+    "minimum_commitment_amount",
+    "shortfall_consequence",
+    "liquidated_damages",
+    "performance_security",
+    "prepayment_or_deposit"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If a floor is unavoidable, negotiate the reduction triggers and whether credit support is released or drawn only after a final determination, not on a disputed invoice.",
+   "quotes": [
+    {
+     "contract_id": "C121",
+     "quote": "Absolute Annual Minimum Commitments (if Baseline Forecast is adjusted, the minimum volumes will not be lower than these numbers)"
+    },
+    {
+     "contract_id": "C092",
+     "quote": "Buyer shall pay Seller liquidated damages equal to [***] of the amount Buyer would have paid for the unpurchased volumes for that year (\u201cLiquidated Damages\u201d)."
+    },
+    {
+     "contract_id": "C279",
+     "quote": "deposit into the Reserve Account assets equal to the ACA Deposit Amount (such assets, the \u201cACA Deposit\u201d)"
+    }
+   ],
+   "segment": "supply, manufacturing and co-location services",
+   "supporting_contract_ids": [
+    "C092",
+    "C121",
+    "C279"
+   ],
+   "supporting_count": 3,
+   "test": "shortfall_consequence and performance_security in base versus restated document per relationship",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "A small set of restatements, and most of the key terms are redacted, so this rests on the few visible clauses.",
+   "claim": "In the restatements visible here, supplier protections were added more often than buyer protections: capacity caps (R2284, R2328), supplier exit rights tied to FDA timing (R1350) or legal changes (R1470), and earlier price adjustment (R1350), while the clearest new buyer right was the option to convert exclusivity into non-exclusivity (R133).",
+   "counter_contract_ids": [
+    "C017"
+   ],
+   "counter_count": 1,
+   "explanation": "Restatements are negotiated when something has gone wrong, and the party whose asset is scarce (the manufacturing slot, the licensed IP or the capacity) uses that moment to cap its exposure. The buyer's gains are mostly continuity and an exit right.",
+   "fields": [
+    "exclusivity",
+    "termination_for_convenience",
+    "contracted_quantity_or_capacity",
+    "price_adjustment_mechanism"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Read a restated agreement for what the supplier can now do (cap supply, exit on a regulatory delay, raise price earlier) rather than only for the headline price.",
+   "quotes": [
+    {
+     "contract_id": "C278",
+     "quote": "during each calendar year during the Term, Ortho shall not be obligated to manufacture or supply more than [**] VETTEST Slides (including Catalyst slides) in the aggregate under both Agreements"
+    },
+    {
+     "contract_id": "C121",
+     "quote": "the FDA does not issue a letter indicating that the application for Regulatory Approval for the Product is approved by December 31, 2024, this Agreement may be terminated by Lonza"
+    }
+   ],
+   "segment": "restated manufacturing, supply and services agreements",
+   "supporting_contract_ids": [
+    "C121",
+    "C141",
+    "C269",
+    "C278"
+   ],
+   "supporting_count": 4,
+   "test": "compare exclusivity holder and termination_for_convenience holder between the base and restated documents in each relationship",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Only the amendments are in the sample, not the merger agreement itself; the second amendment deleted the only acceleration trigger.",
+   "claim": "In R1575 the supplier's receivables were deferred until a merger closed: two amendments postponed monthly service payments and pass-through costs, and the second deleted the IND-clearance acceleration clause.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The buyer had a merger pending and the supplier was an affiliate, so the payments were tied to the financing event; once the merger was done, the acceleration sentence was no longer needed and was removed. This is an inference from the recitals.",
+   "fields": [
+    "payment_terms_days",
+    "invoicing_frequency",
+    "milestone_payments",
+    "upfront_or_reservation_fee"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "If you accept a deferral, tie it to a specific closing date and keep the acceleration trigger; deleting it later gave up the only event-based acceleration.",
+   "quotes": [
+    {
+     "contract_id": "C161",
+     "quote": "the aggregate amount of such charged but unpaid Monthly Payments shall not be due and payable to Estrella until the (x) consummation of the transactions contemplated by that certain Agreement and Plan of Merger"
+    },
+    {
+     "contract_id": "C162",
+     "quote": "Section B of Exhibit A to the Agreement is hereby amended by deleting the last sentence of the second paragraph thereof in its entirety."
+    }
+   ],
+   "segment": "services",
+   "supporting_contract_ids": [
+    "C161",
+    "C162"
+   ],
+   "supporting_count": 2,
+   "test": "payment_terms_days and milestone_payments in C160 versus C161 and C162",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Few contracts, from two filers, and the share prices were fixed at signing rather than independently valued.",
+   "claim": "Cash-constrained counterparties pay in equity: 4 documents in the sample price services in shares (C209, C211, C212, C214), and 2 of those later restate the price with a true-up if the share price falls.",
+   "counter_contract_ids": [
+    "C092"
+   ],
+   "counter_count": 1,
+   "explanation": "The buyer has no cash, so the consideration is its own stock or the supplier's stock; the later amendment in R1794 cut the consideration and swapped the excess into the supplier's shares, which is how a share-based price gets repriced without a cash payment.",
+   "fields": [
+    "equity_consideration",
+    "prepayment_or_deposit",
+    "unit_price_or_rate"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you take shares, get a true-up or price protection; if you issue them, cap the dilution and define how the price is reset.",
+   "quotes": [
+    {
+     "contract_id": "C211",
+     "quote": "Fees shall be payable by TGL to V Gallant and/or its nominees via the issuance of TGL Shares at a determined issuance price of United States Dollar Sixty-Seven Cents (USD0.67) per TGL Share"
+    },
+    {
+     "contract_id": "C214",
+     "quote": "the excess amount of United States Dollar Five Million Two Hundred Thousand (US$5,200,000.00) (\u201cExcess\u201d) shall be converted to V Gallant Limited\u2019s shares (\u201cV Gallant Shares\u201d) based on a price per share of United States Dollar Four (US$4.00)."
+    }
+   ],
+   "segment": "services agreements with a listed buyer",
+   "supporting_contract_ids": [
+    "C209",
+    "C211",
+    "C212",
+    "C214"
+   ],
+   "supporting_count": 4,
+   "test": "equity_consideration present in the base agreement and in the amendment; compare unit_price_or_rate",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "The overrun amount is redacted; only the $40M allocation is visible.",
+   "claim": "When a fixed-price project overruns, the parties renegotiate outside the agreed mechanism: in R1254 the contract said an independent cost evaluation would reassess any overrun, yet 14 months later the parties agreed not to use one and the buyer paid an extra $40M.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "At the moment of the overrun the supplier holds the capacity the buyer needs, so the contractual assessor is traded for speed and certainty; the amendment records the trade explicitly.",
+   "fields": [
+    "total_contract_value",
+    "milestone_payments",
+    "change_request_process"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Negotiate the consequence of an overrun (cap, cost share, who pays the assessor) at signing, because at the time of the overrun the seller has the leverage.",
+   "quotes": [
+    {
+     "contract_id": "C113",
+     "quote": "the Parties have agreed to not select an independent cost evaluation organization to reassess the cost of the F-05-MC Project and have instead negotiated to address any estimated cost of the F-05-MC Project pursuant to this Amendment"
+    },
+    {
+     "contract_id": "C112",
+     "quote": "In case the actual cost of the Project become substantially over the budget of [***], an independent cost evaluation organization mutually agreed by both 89bio and BiBo shall be engaged to reassess the cost."
+    }
+   ],
+   "segment": "manufacturing collaboration",
+   "supporting_contract_ids": [
+    "C112",
+    "C113"
+   ],
+   "supporting_count": 2,
+   "test": "total_contract_value in the collaboration agreement versus the amendment",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "The law in question is redacted ([***]) in the amendment, and the trigger is described in general terms.",
+   "claim": "Legislative or regulatory risk was handled by adding an exit right while extending the term: R1470 added a termination right if law prevents US government contracting or grant funding, and extended the term to March 1, 2036.",
+   "counter_contract_ids": [
+    "C140"
+   ],
+   "counter_count": 1,
+   "explanation": "Where a supplier may become politically restricted, the buyer wants a way out and the supplier wants commitment; the amendment gives both. The earlier version (C140) had a rolling five-year term and no such right.",
+   "fields": [
+    "termination_for_convenience",
+    "initial_term_length",
+    "force_majeure_termination_threshold_days",
+    "regulatory_responsibility"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you depend on a manufacturer that may become politically restricted, ask for an express exit right and a wind-down period; if you are the supplier, ask for the term extension and notice.",
+   "quotes": [
+    {
+     "contract_id": "C141",
+     "quote": "materially prevents Client from being able to enter into or maintain a contract with a United States governmental entity or from receiving grant funds from such a US governmental entity"
+    },
+    {
+     "contract_id": "C141",
+     "quote": "will be valid for an initial period until March 1, 2036"
+    }
+   ],
+   "segment": "pharma manufacturing",
+   "supporting_contract_ids": [
+    "C141",
+    "C142"
+   ],
+   "supporting_count": 2,
+   "test": "termination_for_convenience and initial_term_length in C140 versus C141",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Amounts are redacted and this is a summary of the text, not legal or tax advice.",
+   "claim": "A restatement within four months moved the 45X tax-credit claimant from the supplier to the buyer and converted percentage sharing into a fixed payment with a clawback (R1647).",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The advanced manufacturing credit follows the party the parties designate as claimant under a contract-manufacturing arrangement, and the material-assistance certificate allocates the risk of ineligibility; the A&R reflects that reallocation.",
+   "fields": [
+    "rebate_discount_or_credit",
+    "tax_allocation",
+    "milestone_payments"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If a contract depends on a tax credit, write down who claims it, how it is shared and who bears ineligibility; the later version put the certificate risk on the supplier.",
+   "quotes": [
+    {
+     "contract_id": "C174",
+     "quote": "Company will apply for such 45x Tax Credits to the maximum extent available to Company"
+    },
+    {
+     "contract_id": "C175",
+     "quote": "EG4 shall be the claimant of the tax credit that is available pursuant to Section 45X of the Internal Revenue Code of 1986 (as amended) (the \u201c45x Tax Credits\u201d)."
+    },
+    {
+     "contract_id": "C175",
+     "quote": "If such ineligibility determination is solely caused by inaccuracies in the Company\u2019s Material Assistance Certificate"
+    }
+   ],
+   "segment": "manufacturing and supply",
+   "supporting_contract_ids": [
+    "C174",
+    "C175"
+   ],
+   "supporting_count": 2,
+   "test": "tax_allocation and rebate_discount_or_credit in base versus A&R document",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Amounts are redacted and the tool list is an addendum not contained in the exhibit.",
+   "claim": "Where the supplier's capacity matters, the buyer funds tools or modifications up front and is repaid through per-wafer pricing: R2284 has the buyer paying a modification fee for a capacity increase (C270) and advancing tool cost reimbursed per wafer (C271), and R17 has a buyer prepayment toward purchases (C003).",
+   "counter_contract_ids": [
+    "C269"
+   ],
+   "counter_count": 1,
+   "explanation": "The supplier will not invest in capacity for a single customer without a commitment, so the buyer either pays for the tools or prepays the product. C269 shows the opposite: capacity was capped rather than funded.",
+   "fields": [
+    "nre_and_tooling_charges",
+    "prepayment_or_deposit",
+    "cost_reduction_commitment",
+    "unit_price_or_rate"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you fund the supplier's capex, get a written capacity commitment and a per-unit credit schedule, and check what happens on early termination (in C271 a supplier termination ends the reimbursement).",
+   "quotes": [
+    {
+     "contract_id": "C271",
+     "quote": "PI will advance LAPIS [***]. LAPIS will spend [***] in [***], [***], and [***] for the tools as identified in Addendum A."
+    },
+    {
+     "contract_id": "C271",
+     "quote": "LAPIS will reimburse PI [***] for each [***] delivered and accepted by PI"
+    },
+    {
+     "contract_id": "C270",
+     "quote": "SEIKO EPSON will increase capacity of PI [***]from [***] per month to [***] per month no later than [***]."
+    }
+   ],
+   "segment": "semiconductor wafer supply and pharma supply",
+   "supporting_contract_ids": [
+    "C003",
+    "C270",
+    "C271"
+   ],
+   "supporting_count": 3,
+   "test": "nre_and_tooling_charges and prepayment_or_deposit in base and amendments per relationship",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Type and industry labels come from an earlier classification and are imperfect; some relationships group separate product-level agreements.",
+   "claim": "Restatement comes fast: an amend-and-restate within 24 months of signing appears in at least 5 relationships, 2 of them within 4 months (R1794 after 22 days, R1471 after 2 months, then R1647 after 4 months, R1677 after 12 months and R2278 after 22 months).",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "The first version usually gets the commercial split wrong (volumes, tax credit, hardware scope), and both sides prefer a clean restatement to a chain of amendments once the error is visible.",
+   "fields": [
+    "document_type",
+    "effective_date"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Assume the first signed version is a draft; budget for a second negotiation and keep the first term short or the reduction triggers explicit.",
+   "quotes": [
+    {
+     "contract_id": "C144",
+     "quote": "The Parties have agreed to amend and restate the terms of the Original Framework Agreement on the terms set out in this Agreement. The Parties intend for this Agreement to replace and supersede the Original Framework Agreement in its entirety."
+    },
+    {
+     "contract_id": "C175",
+     "quote": "The Parties desire to amend and restate the Prior Agreement to reflect certain changes in the rights and obligations of the Parties"
+    }
+   ],
+   "segment": "all types",
+   "supporting_contract_ids": [
+    "C143",
+    "C144",
+    "C174",
+    "C175",
+    "C186",
+    "C187",
+    "C211",
+    "C212",
+    "C261",
+    "C262"
+   ],
+   "supporting_count": 10,
+   "test": "difference between effective_date of the base agreement and effective_date of its amend-and-restate document per relationship",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Labels are heuristic and several relationships contain filings of the same document, which inflates the counts; the pharma list rests on the type and industry labels.",
+   "claim": "Amendments cluster in manufacturing and supply relationships, especially pharmaceutical manufacturing: 18 pharma/biotech manufacturing relationships in the sample each have at least one amendment or restatement (C003, C036, C038, C059, C062, C070, C080, C087, C099, C113, C121, C123, C139, C141, C154, C173, C262, C275), while software, telecom and pure services relationships are mostly a single document (C018, C027, C095, C114, C134, C255).",
+   "counter_contract_ids": [
+    "C018",
+    "C027",
+    "C095",
+    "C114",
+    "C134",
+    "C255"
+   ],
+   "counter_count": 6,
+   "explanation": "Manufacturing agreements run for years, reserve capacity and involve quality systems and tooling, so they need to be updated as products, prices and capacity change; software and telecom services contracts in this sample are often signed once and filed once.",
+   "fields": [
+    "document_type",
+    "initial_term_length",
+    "type"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "In a manufacturing deal, build change control, price adjustment and capacity review into the first draft, because you will renegotiate them anyway.",
+   "quotes": [],
+   "segment": "pharma/biotech manufacturing versus software, telecom and services",
+   "supporting_contract_ids": [
+    "C003",
+    "C036",
+    "C038",
+    "C059",
+    "C062",
+    "C070",
+    "C080",
+    "C087",
+    "C099",
+    "C113",
+    "C121",
+    "C123",
+    "C139",
+    "C141",
+    "C154",
+    "C173",
+    "C262",
+    "C275"
+   ],
+   "supporting_count": 18,
+   "test": "count documents per relationship grouped by type and industry; share of manufacturing relationships with document_type = amendment",
+   "testable_by_extraction": true
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C269",
+    "C278"
+   ],
+   "definition": "A ceiling on the quantity a supplier must supply in a period (slides, wafers, batches), above which it has no supply obligation and no liability, often paired with a price or term concession.",
+   "term": "Supplier capacity cap"
+  },
+  {
+   "contract_ids": [
+    "C174",
+    "C175"
+   ],
+   "definition": "Allocation of a statutory manufacturing tax credit (45X) between the parties: who is claimant, how the credit is shared (percentage versus fixed), and repayment or clawback if the claimant is found ineligible, including penalties for an excessive credit transfer.",
+   "term": "Tax-credit claimant and clawback"
+  },
+  {
+   "contract_ids": [
+    "C112",
+    "C113"
+   ],
+   "definition": "A mechanism for a project cost overrun: engagement of an independent cost evaluation organization, the effect of its reassessment, and the parties' ability to waive it and negotiate an extra-budget allocation instead.",
+   "term": "Independent cost evaluation and extra-budget allocation"
+  },
+  {
+   "contract_ids": [
+    "C242"
+   ],
+   "definition": "A formula allocating the power measured by one shared meter among several users of the same metered source, with the customer's share capped as a percentage of its own equipment draw.",
+   "term": "Shared-meter power allocation"
+  },
+  {
+   "contract_ids": [
+    "C223",
+    "C248"
+   ],
+   "definition": "A transfer-volume-of-shipment percentage used to allocate fixed manufacturing absorption costs between a customer and the supplier's other business, with a review and reimbursement if the customer's share rises because the supplier's other volumes fall.",
+   "term": "TVOS cost-sharing adjustment"
+  }
+ ],
+ "notes": "The corpus is a filing sample, not a population. Every contract id cited is one of the documents provided. Many agreements are filed more than once with different redactions (for example C018/C019, C029/C030, C031-C033, C087-C089, C107/C108, C132/C133, C134-C137, C166/C167, C209/C210, C239/C240, C241-C243, C254/C257), so counts are per filed document and duplicates inflate them. Some relationship ids group documents that are not amendments of the same contract: R314 groups dozens of Amphastar product-level agreements and R2085 groups agreements with different customers, so 'later documents' are not always amendments of the opening contract. Most economic terms are redacted ([***] or [**]); where I say a term was cut, capped or increased I rely on the text and structure, not on dollar amounts. filer_role is a heuristic, so I based the who-got-relief statements on the named parties in the text rather than on that field. Only filed documents are visible: side letters, informal waivers, defaults and terminations that were not filed cannot be seen, so the absence of termination evidence is weak. I treated a document as showing strain only where its text shows a cut, deferral, cap, extension, waiver, credit, price change or reallocation; routine auto-renewals and amendments that only add a product are not counted.",
+ "null_results": [
+  {
+   "looked_for": "For-cause termination amendments",
+   "what_was_found": "None. No relationship in the sample ends in a for-cause termination amendment; even the most strained relationships (R456, R924, R133) continue under extended or restated terms. The closest to an exit is the mutual waiver and release in C102, and the partial termination of a task order in C016. This probably reflects what gets filed: a termination notice is not an exhibit, while an extension or restatement is."
+  },
+  {
+   "looked_for": "Downward index mechanisms",
+   "what_was_found": "No index-linked price clause in the sample is expressly two-way. The escalators I saw are written as increases (C269, C278), and the only reductions came from a separate renegotiation (C059, C214)."
+  },
+  {
+   "looked_for": "Outright termination of exclusivity by amendment",
+   "what_was_found": "No amendment in the sample terminates exclusivity outright. The closest are C017, which lets the buyer convert exclusivity to non-exclusivity on notice, C094, which admits a second distributor in the territory, and C097, which adds a new content-provider category."
+  },
+  {
+   "looked_for": "Automatic renegotiation on a volume shortfall",
+   "what_was_found": "None. Volume shortfalls trigger fixed consequences (liquidated damages, an invoice for the untaken volume, or a pro-rata deduction) rather than a duty to renegotiate: see C092, C109, C121 and C073. The only renegotiation trigger I found is for a cost overrun (C112)."
+  },
+  {
+   "looked_for": "Increases in a supplier's firm capacity commitment without buyer funding",
+   "what_was_found": "No amendment increases a supplier's firm capacity commitment without buyer funding. Capacity commitments move down or are capped (C269), or are replaced by capacity funded by the buyer (C270, C271)."
+  }
+ ]
+}

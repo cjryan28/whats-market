@@ -1,0 +1,1550 @@
+{
+ "batch": 4,
+ "contract_ids": [
+  "C061",
+  "C062",
+  "C063",
+  "C064",
+  "C065",
+  "C066",
+  "C067",
+  "C068",
+  "C069",
+  "C070",
+  "C071",
+  "C072",
+  "C073",
+  "C074",
+  "C075",
+  "C076",
+  "C077",
+  "C078",
+  "C079",
+  "C080"
+ ],
+ "call": {
+  "label": "B1-batch04",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjgyxww_dk38mr",
+  "started": "2026-12-11T12:42:18",
+  "seconds": 1050.7,
+  "prompt_tokens": 229292,
+  "completion_tokens": 65124,
+  "reasoning_tokens": 55570,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.0555,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B1",
+  "batch": 4,
+  "contracts": 20
+ },
+ "result": {
+  "co_occurrence": [
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C067",
+     "C068",
+     "C078"
+    ],
+    "field_names": [
+     "exclusivity_status",
+     "minimum_volume_commitment"
+    ],
+    "pattern": "Exclusive rights are almost always paired with a performance target (minimum sales, revenue target or sales-target trigger) that can end the exclusivity."
+   },
+   {
+    "contract_count": 7,
+    "example_contract_ids": [
+     "C064",
+     "C069",
+     "C080"
+    ],
+    "field_names": [
+     "liability_cap",
+     "consequential_damages_exclusion"
+    ],
+    "pattern": "Agreements that cap liability also exclude consequential, special and lost-profit damages, and the cap is usually a multiple of fees or a round number."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C067",
+     "C071",
+     "C076"
+    ],
+    "field_names": [
+     "unit_price_or_rate",
+     "liability_cap"
+    ],
+    "pattern": "Price and liability cap are the two values most often redacted together, so the economics and the risk allocation of the same deal both disappear from the public text."
+   },
+   {
+    "contract_count": 5,
+    "example_contract_ids": [
+     "C061",
+     "C064",
+     "C080"
+    ],
+    "field_names": [
+     "payment_terms",
+     "late_payment_interest"
+    ],
+    "pattern": "Every payment-terms clause is accompanied by a late-payment remedy: interest at a prime-linked rate, suspension of delivery, or both."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C064",
+     "C067"
+    ],
+    "field_names": [
+     "forecast_commitment",
+     "minimum_volume_commitment"
+    ],
+    "pattern": "A rolling forecast whose first months are binding operates as a short-term purchase minimum even where no annual minimum is stated."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C062",
+     "C074",
+     "C078"
+    ],
+    "field_names": [
+     "upfront_or_advance_payment",
+     "equity_based_consideration"
+    ],
+    "pattern": "Where cash is short or the deal is strategic, the upfront payment or price is settled in stock, warrants or an option rather than cash."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C064",
+     "C065",
+     "C069",
+     "C080"
+    ],
+    "field_names": [
+     "exclusivity_status",
+     "minimum_volume_commitment"
+    ],
+    "pattern": "Non-exclusive supply or service agreements tend to contain no purchase minimum at all; the supplier instead limits obligation by capacity or forecast."
+   },
+   {
+    "contract_count": 7,
+    "example_contract_ids": [
+     "C061",
+     "C069",
+     "C075"
+    ],
+    "field_names": [
+     "agreement_term",
+     "renewal_or_extension_option"
+    ],
+    "pattern": "Long relationships are documented as an initial term plus renewal or extension, and the term itself is the field most often amended over the life of the relationship."
+   },
+   {
+    "contract_count": 1,
+    "example_contract_ids": [
+     "C078"
+    ],
+    "field_names": [
+     "audit_right",
+     "mfn_clause"
+    ],
+    "pattern": "Most-favoured-nation pricing appears only where the buyer also has an audit right, because the promise is otherwise unverifiable."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C064",
+     "C067",
+     "C069",
+     "C077"
+    ],
+    "field_names": [
+     "specifications",
+     "warranty_scope"
+    ],
+    "pattern": "Where specifications are detailed, the warranty is drafted as conformity to those specifications, and the remedy is replacement or refund."
+   }
+  ],
+  "fields": [
+   {
+    "allowed_values": [
+     "exclusive_supplier_or_distributor",
+     "exclusive_with_carveouts",
+     "non_exclusive",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "contract_manufacturing",
+     "distribution",
+     "services",
+     "brand_partnership",
+     "strategic_alliance"
+    ],
+    "definition": "Whether the supplier, distributor or service provider is granted exclusivity (or expressly denied it), including carve-outs that let the other party sell directly or through others.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C069",
+      "quote": "This Agreement is not exclusive, meaning that Customer may purchase similar products from manufacturers or suppliers other than Supplier or its affiliates."
+     },
+     {
+      "contract_id": "C067",
+      "quote": "to serve during the term of this Agreement as Capricor\u2019s exclusive (even as to Capricor, subject further to Section 4.1.2) distributor of the Product in the Territory"
+     },
+     {
+      "contract_id": "C065",
+      "quote": "The Parties understand this Agreement is not an exclusive arrangement."
+     }
+    ],
+    "name": "exclusivity_status",
+    "observed_in_count": 11,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "take_or_pay",
+     "minimum_purchase_quantity",
+     "minimum_sales",
+     "production_target",
+     "requirements_output",
+     "none_stated"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "goods_supply",
+     "distribution",
+     "brand_partnership",
+     "power_wholesale"
+    ],
+    "definition": "Any obligation to buy or sell at least a stated quantity, to purchase all requirements, or to hit a sales or production target; coded by the kind of obligation.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C067",
+      "quote": "Distributor shall be required to sell a certain minimum number of Products in the Territory (\u201cMinimum Sales Requirements\u201d) during each calendar year of this Agreement"
+     },
+     {
+      "contract_id": "C062",
+      "quote": "the Company will produce a total of at least six hundred thousand (600,000) tons of graphite refined powder products with a carbon content of 95% or higher"
+     },
+     {
+      "contract_id": "C078",
+      "quote": "Approved Products sold through the Stores must meet minimum revenue targets to be mutually agreed to by the Parties during the Quarterly Review"
+     }
+    ],
+    "name": "minimum_volume_commitment",
+    "observed_in_count": 4,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "non_binding_forecast",
+     "rolling_forecast_with_binding_horizon",
+     "schedule_based",
+     "none_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "distribution",
+     "services",
+     "contract_manufacturing"
+    ],
+    "definition": "How demand forecasts are given and how far into the forecast they bind the customer (for example a rolling forecast whose first months are firm).",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C069",
+      "quote": "Customer shall provide to Supplier a non-binding forecast of the Products that Customer anticipates ordering from Supplier during the following six (6)-month period"
+     },
+     {
+      "contract_id": "C067",
+      "quote": "The first three months of this initial forecast and the first three months of each subsequent updated 12-month forecast delivered hereunder shall be binding on the Parties"
+     },
+     {
+      "contract_id": "C066",
+      "quote": "TODOS will provide PCL with a non-binding rolling monthly forecast of TODOS\u2019s estimated Product purchase requirements over the upcoming six (6) months"
+     }
+    ],
+    "name": "forecast_commitment",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "incoterm_named",
+     "delivery_point_named",
+     "carrier_arranged_by_buyer",
+     "not_stated"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "goods_supply",
+     "power_wholesale",
+     "contract_manufacturing",
+     "distribution",
+     "purchase_order"
+    ],
+    "definition": "Where and on what delivery terms goods are handed over, including the named delivery location and who bears freight, insurance and unloading.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C076",
+      "quote": "All deliveries made pursuant to this Master Agreement will be FOB, Supplier\u2019s facility as defined per the Uniform Commercial Code."
+     },
+     {
+      "contract_id": "C067",
+      "quote": "shall be paid by Capricor pursuant to the DDP (Delivered Duty Paid) the Distribution Warehouse, INCOTERMS 2020"
+     },
+     {
+      "contract_id": "C062",
+      "quote": "The delivery point for Supplier\u2019s graphite ore shall be the warehousing facility at the Company\u2019s production line"
+     }
+    ],
+    "name": "delivery_terms_and_point",
+    "observed_in_count": 7,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "supplier_retains",
+     "customer_owns_deliverables",
+     "joint_ownership",
+     "licensed_not_transferred",
+     "work_for_hire_to_customer",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "contract_manufacturing",
+     "distribution",
+     "development",
+     "services",
+     "brand_partnership"
+    ],
+    "definition": "Who owns the intellectual property in the products, deliverables, modifications and data created or supplied under the agreement.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C071",
+      "quote": "All Background Intellectual Property that is owned by or is controlled by a Party shall remain with such Party"
+     },
+     {
+      "contract_id": "C077",
+      "quote": "Upon full payment, all rights, titles and interest in the Software, including intellectual property rights, will be irrevocably and exclusively transferred to the Client."
+     },
+     {
+      "contract_id": "C069",
+      "quote": "Supplier retains ownership of all rights to designs, technical data, and any other intellectual property relating to the Products"
+     }
+    ],
+    "name": "ip_ownership",
+    "observed_in_count": 11,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "repair",
+     "replace",
+     "refund",
+     "reperform",
+     "sole_and_exclusive_remedy",
+     "no_remedy_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "contract_manufacturing",
+     "distribution",
+     "development"
+    ],
+    "definition": "The remedy for breach of warranty (repair, replacement, refund or re-performance) and whether that remedy is stated to be exclusive.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C064",
+      "quote": "the replacement of such non-conforming Product or a refund of the Price paid by Customer to Supplier for such non-conforming Product"
+     },
+     {
+      "contract_id": "C069",
+      "quote": "Supplier shall at its sole discretion: (i) repair such Damage free of charge to like new condition; (ii) replace the Damaged Products; or (iii) for any Shortage, deliver additional Products to cure same."
+     },
+     {
+      "contract_id": "C067",
+      "quote": "Capricor will replace the Non-Conforming Products at no charge to Distributor"
+     }
+    ],
+    "name": "warranty_remedy",
+    "observed_in_count": 5,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "termination_right_on_any_change_of_control",
+     "termination_right_if_competitor_or_insufficient_capability",
+     "no_change_of_control_right",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "distribution",
+     "services",
+     "contract_manufacturing"
+    ],
+    "definition": "Whether a merger, sale of control or sale of substantially all assets gives the counterparty a termination right, sometimes only where the acquirer is a competitor or lacks capability.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C076",
+      "quote": "if Supplier becomes subject to a change of control and the new owner of Supplier either (i) is a direct competitor to the primary business of Buyer"
+     },
+     {
+      "contract_id": "C080",
+      "quote": "if LiveWire undergoes a Change of Control Event."
+     },
+     {
+      "contract_id": "C072",
+      "quote": "any transaction or series of transactions (whether by merger, consolidation, equity purchase or otherwise) resulting in the sale or transfer, directly or indirectly, of 50% or more of the equity interests of Bridger"
+     }
+    ],
+    "name": "change_of_control_termination",
+    "observed_in_count": 4,
+    "redaction": "sometimes",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "prohibited_without_consent",
+     "permitted_to_affiliates_or_successors",
+     "permitted_with_notice",
+     "not_stated"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "power_wholesale",
+     "contract_manufacturing",
+     "distribution",
+     "development",
+     "services",
+     "strategic_alliance"
+    ],
+    "definition": "Whether assignment of the agreement requires the other party's consent and which exceptions apply (affiliates, successors, lenders).",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C068",
+      "quote": "Neither Party shall assign or delegate this Agreement or any rights, duties or obligations hereunder to any other unaffiliated (i.e. not a parent company or subsidiary company) person and/or entity without prior express written approval of the other Party."
+     },
+     {
+      "contract_id": "C069",
+      "quote": "Neither Party shall, in any way, assign, transfer, or sub-contract its rights and obligations under this Agreement to any third party without the prior written consent of the other Party"
+     },
+     {
+      "contract_id": "C061",
+      "quote": "the Member will not, without the approval in writing of Seller and the Administrator, take or suffer to be taken any steps for reorganization or to consolidate with or merge into any organization"
+     }
+    ],
+    "name": "assignment_restriction",
+    "observed_in_count": 11,
+    "redaction": "sometimes",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "court_litigation",
+     "arbitration_AAA",
+     "arbitration_ICC",
+     "arbitration_WIPO",
+     "arbitration_JAMS",
+     "expert_determination",
+     "mediation_then_arbitration",
+     "negotiation_only",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "contract_manufacturing",
+     "development",
+     "services",
+     "distribution",
+     "brand_partnership",
+     "strategic_alliance"
+    ],
+    "definition": "The mechanism for resolving disputes: courts, arbitration under named rules, expert determination, or negotiation/mediation first.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C069",
+      "quote": "shall be resolved by arbitration under the arbitration rules of the American Arbitration Association then in effect"
+     },
+     {
+      "contract_id": "C068",
+      "quote": "submitted to resolution through WIPO Mediation Rules and/or WIPO Expedited Arbitration Rules"
+     },
+     {
+      "contract_id": "C067",
+      "quote": "binding arbitration under the Rules of Arbitration of the International Chamber of Commerce (\u201cICC Rules\u201d)"
+     }
+    ],
+    "name": "dispute_resolution_forum",
+    "observed_in_count": 14,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "New York",
+     "Delaware",
+     "California",
+     "Colorado",
+     "Utah",
+     "Malaysia",
+     "not_stated"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "contract_manufacturing",
+     "development",
+     "services",
+     "distribution",
+     "brand_partnership",
+     "strategic_alliance"
+    ],
+    "definition": "The state or national law that governs the agreement, as named in its governing-law clause.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C069",
+      "quote": "This Agreement shall be governed by the laws of New York without regard to conflicts of laws provisions thereof."
+     },
+     {
+      "contract_id": "C077",
+      "quote": "This Agreement is governed by Laws of Malaysia."
+     },
+     {
+      "contract_id": "C068",
+      "quote": "The dispute, controversy or claim referred to arbitration shall be decided in accordance with the law of the State of California."
+     }
+    ],
+    "name": "governing_law",
+    "observed_in_count": 14,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "New York",
+     "Delaware",
+     "California",
+     "Colorado",
+     "Utah",
+     "Malaysia",
+     "not_stated"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "contract_manufacturing",
+     "development",
+     "services",
+     "distribution",
+     "brand_partnership",
+     "strategic_alliance"
+    ],
+    "definition": "The state or national law that governs the agreement, as named in its governing-law clause.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C069",
+      "quote": "This Agreement shall be governed by the laws of New York without regard to conflicts of laws provisions thereof."
+     },
+     {
+      "contract_id": "C077",
+      "quote": "This Agreement is governed by Laws of Malaysia."
+     },
+     {
+      "contract_id": "C068",
+      "quote": "The dispute, controversy or claim referred to arbitration shall be decided in accordance with the law of the State of California."
+     }
+    ],
+    "name": "governing_law",
+    "observed_in_count": 14,
+    "redaction": "sometimes",
+    "section": "strategic_rights_and_protections",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "permitted_without_consent",
+     "permitted_with_consent",
+     "prohibited",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "contract_manufacturing",
+     "distribution",
+     "development",
+     "services"
+    ],
+    "definition": "Whether and on what consent terms a party may delegate performance to affiliates, subcontractors or sub-distributors, and who remains liable.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C076",
+      "quote": "Supplier must obtain written approval to enter into any Subcontract with an aggregate value, inclusive of work under all Task Orders, exceeding [***] ($[***])."
+     },
+     {
+      "contract_id": "C066",
+      "quote": "TODOS may appoint sub-agents throughout the Territories as may be required for the efficient marketing of the Products, provided that PCL shall receive notice and approve thereof in advance."
+     },
+     {
+      "contract_id": "C072",
+      "quote": "Bridger does hereby delegate, authorize and permit its wholly-owned subsidiary Albacete to perform the Work obligations in this Agreement"
+     }
+    ],
+    "name": "subcontracting_or_delegation",
+    "observed_in_count": 8,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "annual_rate_review",
+     "index_or_cost_pass_through",
+     "annual_pricing_adjustment",
+     "mfn_repricing",
+     "no_adjustment",
+     "not_stated"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "power_wholesale",
+     "distribution",
+     "brand_partnership"
+    ],
+    "definition": "How prices can change after signing: board rate revisions, annual indexation, raw-material pass-through, or MFN re-pricing.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C061",
+      "quote": "The Board of Directors of the Seller at such intervals as it shall deem appropriate, but in any event not less frequently than once in each calendar year, shall review the rate for electric power and energy furnished hereunder"
+     },
+     {
+      "contract_id": "C064",
+      "quote": "has increased by at least ten percent (10%) relative to the price Supplier or any relevant Subsidiary was paying for such raw material as of the Effective Date"
+     },
+     {
+      "contract_id": "C076",
+      "quote": "Prices shall not be subject to economic price adjustment unless specifically permitted in a Task Order."
+     }
+    ],
+    "name": "price_adjustment_mechanism",
+    "observed_in_count": 6,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "per_unit",
+     "per_kwh",
+     "per_ton",
+     "per_test_kit",
+     "per_hour",
+     "per_milestone",
+     "formula",
+     "not_stated"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "goods_supply",
+     "power_wholesale",
+     "contract_manufacturing",
+     "distribution",
+     "development",
+     "services",
+     "brand_partnership"
+    ],
+    "definition": "The price per unit (per kWh, ton, test, hour, kit or machine) or the rate formula used to compute charges.",
+    "durability": "sometimes_changed",
+    "examples": [
+     {
+      "contract_id": "C062",
+      "quote": "for each metric ton of refined graphite powder output, the Company shall pay Supplier a fixed price of two hundred fifty US dollars ($250), regardless of how many metric tons of graphite ore used as input"
+     },
+     {
+      "contract_id": "C065",
+      "quote": "The Customer agrees to pay the Service Provider based on a price of $0.024/kWh as payment for the Services provided."
+     },
+     {
+      "contract_id": "C078",
+      "quote": "most favored nation\u201d pricing that is equal to or less than the lowest Everyday Price that the Company has made such Approved Products available to any other retailer within the State during the previous three (3) month period"
+     }
+    ],
+    "name": "unit_price_or_rate",
+    "observed_in_count": 14,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "EUR",
+     "USDT",
+     "local_currency",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "contract_manufacturing",
+     "distribution",
+     "development",
+     "services",
+     "purchase_order",
+     "brand_partnership",
+     "strategic_alliance"
+    ],
+    "definition": "The currency or payment medium (including crypto tokens) in which amounts are denominated and paid.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C065",
+      "quote": "And the payment method shall be in the form of USDT."
+     },
+     {
+      "contract_id": "C077",
+      "quote": "All payments shall be made in United States Dollars (USD) via bank transfer to the Developer\u2019s designated bank account"
+     },
+     {
+      "contract_id": "C069",
+      "quote": "The Purchase Order Price, Product Price, and all prices herein are denominated in United States Dollars unless otherwise noted."
+     }
+    ],
+    "name": "currency",
+    "observed_in_count": 12,
+    "redaction": "sometimes",
+    "section": "unit_economics",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "automatic_renewal",
+     "mutual_extension",
+     "unilateral_extension_option",
+     "evergreen_until_terminated",
+     "no_renewal",
+     "not_stated"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "goods_supply",
+     "power_wholesale",
+     "distribution",
+     "services",
+     "contract_manufacturing"
+    ],
+    "definition": "Whether the agreement renews automatically or can be extended, by whom, and for how long.",
+    "durability": "durable",
+    "examples": [
+     {
+      "contract_id": "C064",
+      "quote": "Customer shall have the option, in its sole discretion, to extend the Term by up to six (6) months with respect to the applicable Product"
+     },
+     {
+      "contract_id": "C075",
+      "quote": "will be automatically renewed for each successive Renewal Term specified in the Order Form"
+     },
+     {
+      "contract_id": "C069",
+      "quote": "shall renew for successive one (1) year terms (any such term, a \u201cRenewal Term\u201d and collectively with the Initial Term, the \u201cTerm\u201d) upon written agreement from both Parties"
+     }
+    ],
+    "name": "renewal_or_extension_option",
+    "observed_in_count": 7,
+    "redaction": "sometimes",
+    "section": "term_and_cancellation",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "days"
+    ],
+    "amended_count": 6,
+    "applies_to": [
+     "goods_supply",
+     "power_wholesale",
+     "contract_manufacturing",
+     "distribution",
+     "development",
+     "services",
+     "brand_partnership",
+     "strategic_alliance"
+    ],
+    "definition": "The stated duration of the agreement, in months from the effective date or to a fixed end date, before any renewal or extension.",
+    "durability": "often_changed",
+    "examples": [
+     {
+      "contract_id": "C080",
+      "quote": "This Agreement shall be effective on the Effective Date and shall remain in force for seven (7) years after the Effective Date (the \u201cInitial Term\u201d)"
+     },
+     {
+      "contract_id": "C062",
+      "quote": "shall remain in effect until December 31, 2030"
+     },
+     {
+      "contract_id": "C061",
+      "quote": "This Agreement shall become effective only upon approval in writing by the Administrator and shall remain in effect until January 1, 2002, and thereafter until terminated by either party's giving to the other not less than six months' written notice of its intention to terminate."
+     }
+    ],
+    "name": "agreement_term",
+    "observed_in_count": 18,
+    "redaction": "sometimes",
+    "section": "term_and_cancellation",
+    "value_type": "number"
+   }
+  ],
+  "filters": [
+   {
+    "allowed_values": [
+     "goods_supply",
+     "power_wholesale",
+     "contract_manufacturing",
+     "distribution",
+     "development",
+     "services",
+     "brand_partnership",
+     "strategic_alliance",
+     "purchase_order"
+    ],
+    "definition": "The kind of deal, classified from the title, recitals and operative grant.",
+    "how_to_read": "Start from the document title (Distribution Agreement, Master Supply Agreement, Quality Agreement, Purchase Order, Services Agreement), then confirm from the operative clauses: sale of goods, appointment of a distributor, services under SOWs, or a development programme.",
+    "name": "transaction_type"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the document amends, supplements or restates an earlier agreement rather than creating a new one.",
+    "how_to_read": "Title contains 'Amendment', 'Amendment No. X', 'Supplement', 'Agreement to Revise and Substitute' or 'Amended and Restated', or the recitals refer to an existing agreement being amended.",
+    "name": "is_amendment"
+   },
+   {
+    "allowed_values": [
+     "master_agreement",
+     "statement_of_work",
+     "amendment",
+     "purchase_order",
+     "quality_agreement",
+     "memorandum_of_understanding",
+     "order_form",
+     "letter_agreement"
+    ],
+    "definition": "The documentary role of the document within a relationship.",
+    "how_to_read": "From the title and structure: 'Master ... Agreement', 'Statement of Work (SOW)', 'Amendment No. X', 'Purchase Order', 'Quality Agreement', 'Memorandum of Understanding', 'Order Form', or a signed letter.",
+    "name": "document_role"
+   },
+   {
+    "allowed_values": [
+     "supplier_manufacturer",
+     "buyer_customer",
+     "distributor",
+     "service_provider",
+     "service_recipient",
+     "lessor_owner",
+     "developer",
+     "client"
+    ],
+    "definition": "The role of each party, as the contract itself labels it.",
+    "how_to_read": "Read the defined terms in the preamble: 'Supplier', 'Customer', 'Distributor', 'Owner', 'Client', 'Developer', 'Member', 'Company'.",
+    "name": "party_role"
+   },
+   {
+    "allowed_values": [
+     "electric_power",
+     "mining_and_materials",
+     "medical_devices_and_diagnostics",
+     "cannabis",
+     "automotive_and_ev_manufacturing",
+     "energy_storage",
+     "software_and_it_services",
+     "aviation_and_aerospace",
+     "digital_assets_custody",
+     "furniture_manufacturing",
+     "semiconductor"
+    ],
+    "definition": "The industry of the goods or services being transacted.",
+    "how_to_read": "From the product description in the recitals or scope clause (electric power and energy, graphite ore, COVID-19 tests, dry slides, energy storage systems, electric vehicles, software, aircraft, digital assets, furniture, Wi-Fi chipsets).",
+    "name": "industry_sector"
+   },
+   {
+    "allowed_values": [
+     "New York",
+     "Delaware",
+     "California",
+     "Colorado",
+     "Utah",
+     "Malaysia",
+     "not_stated"
+    ],
+    "definition": "The law chosen to govern the agreement.",
+    "how_to_read": "Search the text for 'governed by', 'construed in accordance with the laws of', or 'Governing Law'.",
+    "name": "governing_law"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "EUR",
+     "USDT",
+     "local_currency",
+     "not_stated"
+    ],
+    "definition": "The currency or payment medium used for prices and payments.",
+    "how_to_read": "From the payment section and the currency symbols used ('$', 'US dollars', 'EUR', 'USDT').",
+    "name": "currency"
+   },
+   {
+    "allowed_values": [
+     "exclusive_supplier_or_distributor",
+     "exclusive_with_carveouts",
+     "non_exclusive",
+     "not_stated"
+    ],
+    "definition": "Whether the appointment is exclusive or non-exclusive.",
+    "how_to_read": "Search 'exclusive', 'non-exclusive', 'sole distributor'; check the appointment clause for carve-outs letting the supplier sell directly.",
+    "name": "exclusivity_status"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "some",
+     "heavy"
+    ],
+    "definition": "Whether the filed text has redactions or bracketed omissions.",
+    "how_to_read": "Look for [***], [**], [*], [ ] placeholders, '$XX' or blank tables.",
+    "name": "has_redactions"
+   },
+   {
+    "allowed_values": [
+     "stated",
+     "redacted",
+     "deferred",
+     "blank"
+    ],
+    "definition": "Whether a price or rate can actually be read from the document.",
+    "how_to_read": "Check the price/rate field: a number is 'stated', [***] is 'redacted', a reference to an unfiled Exhibit or Rate Schedule is 'deferred', and '$XX' or '____' is 'blank'.",
+    "name": "price_disclosed"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether performance or effectiveness depends on a regulator's approval.",
+    "how_to_read": "Search for 'subject to approval', 'Administrator of the Rural Utilities Service', 'FDA', 'OCC', 'Marketing Approval' or 'regulatory approvals'.",
+    "name": "regulatory_approval_required"
+   },
+   {
+    "allowed_values": [
+     "court_litigation",
+     "arbitration_AAA",
+     "arbitration_ICC",
+     "arbitration_WIPO",
+     "arbitration_JAMS",
+     "expert_determination",
+     "mediation_then_arbitration",
+     "negotiation_only",
+     "not_stated"
+    ],
+    "definition": "The dispute forum chosen by the agreement.",
+    "how_to_read": "Find the Dispute Resolution or Arbitration article and identify the rules named (AAA, ICC, WIPO, JAMS) or whether it names courts.",
+    "name": "dispute_forum"
+   },
+   {
+    "allowed_values": [
+     "fixed_term",
+     "evergreen",
+     "product_by_product",
+     "until_completion",
+     "at_will",
+     "not_stated"
+    ],
+    "definition": "The shape of the term provision.",
+    "how_to_read": "From the Term article: a fixed end date, 'and thereafter until terminated', product-by-product terms, 'until completion', or 'at will'.",
+    "name": "term_type"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the agreement contains a purchase, sales or production minimum.",
+    "how_to_read": "Search for 'minimum', 'take or pay', 'shall purchase', 'production target', 'Minimum Sales Requirements'.",
+    "name": "has_minimum_commitment"
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "example_contract_ids": [
+     "C069",
+     "C064",
+     "C080"
+    ],
+    "explanation": "Most agreements are between US entities and are governed by US state law; only a handful involve Asian, European or Cayman parties. The 'market' displayed is therefore the US SEC-filing market, not a global one.",
+    "issue": "US public-company exhibits dominate",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C061"
+    ],
+    "explanation": "C061 is a 1962 wholesale power contract amended through 2015; its current terms are the product of decades of renegotiation, not a starting position a principal could expect today.",
+    "issue": "one very old, heavily amended relationship",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C061",
+     "C063"
+    ],
+    "explanation": "Almost all documents are first-generation master agreements; only C061 shows a mature amendment chain, and C063 is a bare Amendment No. 9. Durability ratings therefore rest on a single relationship.",
+    "issue": "relationship stage skew",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C069",
+     "C064",
+     "C076"
+    ],
+    "explanation": "The exhibits are filed by the registrant, which is often the customer or buyer (Stem, Neogen, Virgin Galactic, LiveWire). The drafting style therefore leans towards the buyer's protection package.",
+    "issue": "documents tend to favour the filing side",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C066",
+     "C069",
+     "C077"
+    ],
+    "explanation": "Medical/diagnostic, energy storage, software and aviation deals dominate; ordinary consumer-goods supply and small-supplier contracts are barely represented.",
+    "issue": "industry mix is narrow",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C067",
+     "C071",
+     "C076"
+    ],
+    "explanation": "Unit prices, rates, minimum sales, milestones and liability caps are the values most often replaced by [***]. The tool can record that a term exists but not its value in many contracts.",
+    "issue": "price, minimums and caps are the most redacted values",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C061",
+     "C062",
+     "C069",
+     "C070"
+    ],
+    "explanation": "Rate Schedule A is 'to be determined', graphite pricing sits in a Confirmation, storage pricing in Exhibit C, and Augmedix rates in a Second Omnibus Amendment, none of which are in the filed text.",
+    "issue": "commercial terms deferred to unfiled documents",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C074",
+     "C066"
+    ],
+    "explanation": "The Nova purchase order leaves the total price and share count blank, and the PCL distribution agreement states the list price only as '$XX'. These are unknown values, not zero.",
+    "issue": "blank or placeholder values rather than [***]",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C063"
+    ],
+    "explanation": "C063 is only Amendment No. 9; the base agreement and amendments 1-8 are absent, and Sections 18, 21 and 21.05 are substantially redacted. Most fields cannot be read from this filing.",
+    "issue": "amendment filed without its base agreement",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C073",
+     "C074",
+     "C079"
+    ],
+    "explanation": "A quality agreement has no price or term, a purchase order has no negotiated term or liability clause, and the MOU is at-will and non-committal. They should not be pooled with full supply agreements.",
+    "issue": "short-form documents carry no commercial terms",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C064"
+    ],
+    "explanation": "C064 is captioned 'FORM OF TRANSITION CONTRACT MANUFACTURING AGREEMENT' and dated '[ ]', so its terms may never have been operative.",
+    "issue": "unexecuted form with blanks",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C062",
+     "C077"
+    ],
+    "explanation": "C062 has two Section 10s and two Section 11s, and C077 states 'United States Dollar Ten Million (US$4,000,000)' with a payment schedule that does not reconcile with its component table. Automated extraction must flag such conflicts rather than pick one value.",
+    "issue": "inconsistent numbering and internal contradictions",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C069",
+     "C080"
+    ],
+    "explanation": "SEC exhibits are a selected sample of large public-company deals. A principal negotiating with a small supplier should not assume these terms, prices or caps are the market.",
+    "issue": "treating filed exhibits as market data",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C067",
+     "C075",
+     "C076"
+    ],
+    "explanation": "The terms a principal most wants to benchmark (price, minimums, caps) are exactly the ones redacted. What remains visible over-represents boilerplate and under-represents economics.",
+    "issue": "redaction bias hides the negotiated core",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C072",
+     "C075",
+     "C073",
+     "C079"
+    ],
+    "explanation": "Custody, aircraft financing/lease, quality and MOU documents sit in the same set as supply agreements. They must be filtered out before benchmarking commercial supply terms.",
+    "issue": "not every document is a supply contract",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C068",
+     "C067"
+    ],
+    "explanation": "Several agreements defer key obligations to later agreements: annual sales targets, express warranties and pricing. Presence of a term therefore does not mean it is settled.",
+    "issue": "empty promises",
+    "level": "user"
+   }
+  ],
+  "notes": "See notes array",
+  "templates": [],
+  "transaction_types": [
+   {
+    "definition": "A contract for the sale and purchase of physical goods (materials, equipment, components or finished products), with quantity, pricing, delivery, warranty and liability terms.",
+    "example_contract_ids": [
+     "C062",
+     "C069",
+     "C063"
+    ],
+    "name": "goods_supply"
+   },
+   {
+    "definition": "A wholesale contract under which an electric cooperative or utility sells electric power and energy to a member or customer, usually over a long term with a regulator's approval.",
+    "example_contract_ids": [
+     "C061"
+    ],
+    "name": "power_wholesale"
+   },
+   {
+    "definition": "A customer engages a manufacturer to produce goods to the customer's specifications, under a quality regime and often on a cost-plus or price-per-unit basis.",
+    "example_contract_ids": [
+     "C064",
+     "C073",
+     "C076"
+    ],
+    "name": "contract_manufacturing"
+   },
+   {
+    "definition": "A supplier appoints a distributor to import, market, sell and support its products in a defined territory, often with sales targets, regulatory duties and trademark licences.",
+    "example_contract_ids": [
+     "C066",
+     "C067"
+    ],
+    "name": "distribution"
+   },
+   {
+    "definition": "The parties collaborate to design and develop software or technology, with milestone payments, acceptance testing, IP ownership rules and licence grants.",
+    "example_contract_ids": [
+     "C071",
+     "C077"
+    ],
+    "name": "development"
+   },
+   {
+    "definition": "A master agreement under which one party provides recurring operational, technical, administrative or custody services, governed by statements of work or service schedules.",
+    "example_contract_ids": [
+     "C070",
+     "C072",
+     "C080",
+     "C075",
+     "C065"
+    ],
+    "name": "services"
+   },
+   {
+    "definition": "A retail or distribution partnership in which a retailer carries a brand owner's products and receives equity, options or earn-in warrants in the brand owner.",
+    "example_contract_ids": [
+     "C078"
+    ],
+    "name": "brand_partnership"
+   },
+   {
+    "definition": "A non-equity collaboration between manufacturers or technology partners to jointly design, produce or distribute products, often documented as a memorandum of understanding with roles, exclusivity and sourcing commitments.",
+    "example_contract_ids": [
+     "C068",
+     "C079"
+    ],
+    "name": "strategic_alliance"
+   },
+   {
+    "definition": "A single order document for goods, which may include payment-in-kind, delivery and securities-law representations.",
+    "example_contract_ids": [
+     "C074"
+    ],
+    "name": "purchase_order"
+   }
+  ]
+ }
+}

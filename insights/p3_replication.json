@@ -1,0 +1,107 @@
+{
+ "matches": [
+  {
+   "a_index": 0,
+   "b_index": 1,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Explicit conditions-precedent clauses are rare in first agreements (as few as about 3% of contracts), and most agreements start on signature or a stated date.",
+   "note": "A reports roughly 15 of 140 (~11%) and B reports 5 of 167 (~3%). Both mention regulatory approval and financing as typical conditions."
+  },
+  {
+   "a_index": 2,
+   "b_index": 0,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Most pharmaceutical and other manufacturing first agreements include a technology-transfer, qualification or validation phase (e.g., PPQ or engineering batches) before commercial supply.",
+   "note": "A frames this as variation by segment and puts it at about a sixth of the whole sample. B frames it as prevalence within manufacturing (24 vs 14)."
+  },
+  {
+   "a_index": 3,
+   "b_index": 2,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "For deliveries, a stated inspection-and-rejection window (roughly 10-60 days) is common, and silence usually means deemed acceptance.",
+   "note": "A says about 45 of 140 agreements, with 30 days modal. B says at least 15 agreements and notes about six use formal acceptance tests."
+  },
+  {
+   "a_index": 5,
+   "b_index": 10,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Product warranty remedies are usually limited to repair or replacement.",
+   "note": "A adds exclusivity of the remedy and liability caps. B adds a typical 12-month warranty period."
+  },
+  {
+   "a_index": 7,
+   "b_index": 3,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Where rolling forecasts are used, only a short near-term portion is binding while the rest is non-binding.",
+   "note": "A gives 30-90 day firm windows. B gives 2 weeks to 6 months and adds that the binding obligation falls almost entirely on the buyer."
+  },
+  {
+   "a_index": 8,
+   "b_index": 15,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Where minimum volume commitments exist, they bind the buyer and take forms such as annual minimums or take-or-pay.",
+   "note": "A stresses that real minimums are rare. B stresses the buyer-side asymmetry against the supplier's capacity- or efforts-limited obligation."
+  },
+  {
+   "a_index": 10,
+   "b_index": 7,
+   "match": "partial",
+   "direction": "contradict",
+   "merged_claim": "Upfront deposits or prepayments appear in a minority of first agreements.",
+   "note": "A says prepayments are especially found in supply and manufacturing. B says they are common in hosting and hardware but uncommon in pharma manufacturing, where milestone and capacity fees take their place."
+  },
+  {
+   "a_index": 12,
+   "b_index": 4,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Termination for convenience is common in services agreements but rare in supply or manufacturing agreements, and where a supply deal allows it a termination fee or charge usually follows.",
+   "note": "The two samples give consistent segment splits."
+  },
+  {
+   "a_index": 13,
+   "b_index": 11,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "In pharma and biotech agreements, quality matters are commonly delegated to a separate quality agreement.",
+   "note": "A adds that the quality agreement can override the main agreement on quality matters. B frames it as one of a set of documents signed together, including pharmacovigilance agreements."
+  }
+ ],
+ "a_only": [
+  1,
+  4,
+  6,
+  9,
+  11,
+  14
+ ],
+ "b_only": [
+  5,
+  6,
+  8,
+  9,
+  12,
+  13,
+  14
+ ],
+ "null_matches": [
+  {
+   "a_looked_for": "A discount, free pilot or ramp-up pricing for the first period with a new supplier",
+   "b_looked_for": "Introductory or trial pricing for first-period purchases",
+   "merged": "Introductory discounts or trial pricing are essentially absent; first deals rely on standard pricing or on upfront, milestone or other fees instead."
+  },
+  {
+   "a_looked_for": "Staged volume ramp schedules (e.g., '5 MW rising to 20 MW')",
+   "b_looked_for": "Explicit stepped ramp-up schedules for volume or service levels",
+   "merged": "Explicit stepped ramp-up schedules are rare, with ramp usually left undefined or handled through forecasts, capacity or order schedules."
+  }
+ ],
+ "contradicted_by_null": [],
+ "summary": "Nine of A's 15 findings have a counterpart in B. Four are full matches that agree:\n- conditions precedent are rare\n- qualification phases are common in manufacturing\n- inspection with deemed acceptance is the norm\n- termination for convenience is common in services but rare in supply\n\nFive are partial matches. Four of these agree:\n- warranty remedies are limited to repair or replacement\n- only the short-term part of a forecast is binding\n- volume commitments sit on the buyer\n- quality matters go to a separate quality agreement\n\nThe fifth partly contradicts: A places prepayments especially in supply and manufacturing, while B finds them uncommon in pharma manufacturing. Two null results replicate: introductory discounts are absent and stepped ramp schedules are absent. No finding is contradicted by a null result on the other side."
+}

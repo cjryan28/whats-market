@@ -1,0 +1,13 @@
+{
+ "name": "p6B",
+ "findings": 12,
+ "findings_kept": 8,
+ "null_results": 4,
+ "new_terms": 11,
+ "ids": 178,
+ "ids_bad": 0,
+ "quotes": 10,
+ "quotes_ok": 9,
+ "findings_dropped_no_verified_quote": 4,
+ "quotes_reattributed": 1
+}

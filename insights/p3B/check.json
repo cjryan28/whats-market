@@ -1,0 +1,13 @@
+{
+ "name": "p3B",
+ "findings": 16,
+ "findings_kept": 16,
+ "null_results": 8,
+ "new_terms": 9,
+ "ids": 779,
+ "ids_bad": 0,
+ "quotes": 44,
+ "quotes_ok": 33,
+ "quotes_not_found": 7,
+ "quotes_reattributed": 4
+}

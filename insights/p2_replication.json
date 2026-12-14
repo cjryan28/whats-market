@@ -1,0 +1,85 @@
+{
+ "matches": [
+  {
+   "a_index": 1,
+   "b_index": 7,
+   "match": "partial",
+   "direction": "contradict",
+   "merged_claim": "Indemnification clauses commonly appear alongside liability limitations, with indemnities typically carved out of the limitation.",
+   "note": "A describes the indemnity as almost always one-way from supplier to buyer (38 vs 15). B finds mutual indemnities the norm (19 of 21). They disagree on indemnity direction. A's finding also covers the consequential-damages waiver, which B does not address."
+  },
+  {
+   "a_index": 2,
+   "b_index": 2,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Express product warranties typically run from supplier to buyer, with the stated remedy limited to repair, replacement, credit or refund.",
+   "note": "A adds that implied warranties are disclaimed and the remedy is exclusive (85 vs 22). B adds that no reciprocal buyer warranty exists (18 of 18). They overlap on remedy type and supplier-to-buyer direction."
+  },
+  {
+   "a_index": 4,
+   "b_index": 1,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "About four in five express audit clauses give the audit right to one side only, usually the buyer/payer (or royalty recipient), and reciprocal audit rights are uncommon.",
+   "note": "A: 25 of 28 (about 89%). B: 13 of 16 (about 81%). The weaker proportion is used. Both note the licensor/royalty context as the exception or variant."
+  },
+  {
+   "a_index": 5,
+   "b_index": 6,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Assignment and change-of-control protections tend to be one-sided within a given contract, with the protected side varying across contracts.",
+   "note": "A is about assignment favoring the drafter (44 vs 20). B is about change-of-control termination rights, which are one-sided per contract and split 4 supplier vs 3 buyer. The concepts are related but not identical."
+  },
+  {
+   "a_index": 6,
+   "b_index": 0,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Convenience termination rights are given to the buyer/customer more often than to the supplier alone.",
+   "note": "A says buyer-held is more common (72 vs 60). B finds 13 customer-only, 16 bilateral and 0 supplier-only. B's high share of bilateral rights conflicts with A's null result that mutual termination for convenience is rare."
+  },
+  {
+   "a_index": 9,
+   "b_index": 5,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "About 70% of price-adjustment clauses let the supplier raise prices (e.g. CPI/PPI or raw-material indexed) without a matching buyer right to a reduction, while a minority pass cost changes in both directions.",
+   "note": "A: 27 of 29 (about 93%). B: 7 of 10 (70%). The weaker proportion is used."
+  },
+  {
+   "a_index": 11,
+   "b_index": 3,
+   "match": "partial",
+   "direction": "contradict",
+   "merged_claim": "In development and manufacturing agreements the supplier generally keeps its platform/process IP while the buyer obtains rights in at least some product-specific foreground IP.",
+   "note": "A says that in fee-for-service development/manufacturing the buyer ends up owning the inventions and deliverables. B says that in all 8 such agreements foreground IP was split by domain rather than assigned wholesale."
+  }
+ ],
+ "a_only": [
+  3,
+  7,
+  8,
+  10,
+  12,
+  13
+ ],
+ "b_only": [
+  4
+ ],
+ "null_matches": [],
+ "contradicted_by_null": [
+  {
+   "side": "A",
+   "index": 0,
+   "null_result": "B found no uniform supplier-only liability cap: caps were mutual in 11 verified contracts and supplier-only in 6. This conflicts with A's claim that caps mostly protect the supplying party and that mutually-capped contracts are the minority."
+  },
+  {
+   "side": "B",
+   "index": 0,
+   "null_result": "A's null result found mutual termination for convenience rare in both directions. B found 16 of 29 verified convenience termination rights to be bilateral."
+  }
+ ],
+ "summary": "Four findings replicate in direction: one-sided audit rights, upward-only price adjustment, buyer-favored convenience termination, and supplier-to-buyer warranties with a repair/replace/refund remedy. One-sidedness of assignment and change-of-control rights replicates only partially. There are clear conflicts on two points. Indemnity direction differs: A finds it one-way from the supplier, B finds it mostly mutual. Foreground IP also differs: A says the buyer owns it in fee-for-service deals, B says it is split by domain. Null results add two more conflicts. B's evidence of many mutual liability caps undercuts A's supplier-only cap finding. B's many bilateral convenience termination rights contradict A's null result that mutual termination for convenience is rare. Most of A's other findings (governing law, payment terms, forecasts, set-off, force majeure) and B's exclusivity carve-out finding have no counterpart on the other side."
+}

@@ -1,0 +1,47 @@
+{
+ "name": "B2",
+ "transaction_types": 14,
+ "fields": 146,
+ "fields_by_section": {
+  "scope": 37,
+  "term_and_cancellation": 24,
+  "unit_economics": 42,
+  "strategic_rights_and_protections": 43
+ },
+ "filters": 24,
+ "templates": 14,
+ "co_occurrence": 19,
+ "gaps_and_biases": 29,
+ "examples_total": 349,
+ "examples_verified": 346,
+ "examples_bad_id": 0,
+ "examples_quote_in_other_contract": 2,
+ "examples_quote_not_found_anywhere": 1,
+ "fields_with_amended_count_gt0": 62,
+ "quote_misses": [
+  {
+   "field": "products_and_services_scope",
+   "contract_id": "C194",
+   "found_in": [
+    "C144",
+    "C145"
+   ],
+   "quote": "\u201cProduct\u201d means lithium spodumene concentrate produced at the Project."
+  },
+  {
+   "field": "termination_for_insolvency",
+   "contract_id": "C149",
+   "found_in": [
+    "C148",
+    "C149"
+   ],
+   "quote": "Immediately, if the other Party dissolves, ceases doing business or becomes subject to the presentation of a winding up/"
+  },
+  {
+   "field": "force_majeure",
+   "contract_id": "C282",
+   "found_in": [],
+   "quote": "If a Party shall be hindered, delayed or prevented from performing its obligations under this Agreement"
+  }
+ ]
+}

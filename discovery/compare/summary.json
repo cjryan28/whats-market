@@ -1,0 +1,97 @@
+{
+ "model": "claude-opus-5-5",
+ "n_contracts": 30,
+ "methods": {
+  "long": {
+   "types": 13,
+   "fields": 84,
+   "fields_by_section": {
+    "scope": 20,
+    "term_and_cancellation": 16,
+    "unit_economics": 17,
+    "strategic_rights_and_protections": 31
+   },
+   "fields_used_at_least_once": 84,
+   "fields_never_used": [],
+   "values_per_contract_mean": 27.4,
+   "status_counts": {
+    "present": 765,
+    "redacted": 30,
+    "referenced": 28
+   },
+   "quotes": 823,
+   "quotes_verified": 813,
+   "transaction_type_none_fit": 0,
+   "judge": {
+    "preferred": 8,
+    "errors": 67,
+    "missed_no_field": 136,
+    "missed_skipped": 70,
+    "noise": 81,
+    "usefulness_mean": 3.07
+   }
+  },
+  "batch": {
+   "types": 37,
+   "fields": 164,
+   "fields_by_section": {
+    "scope": 46,
+    "term_and_cancellation": 27,
+    "unit_economics": 46,
+    "strategic_rights_and_protections": 45
+   },
+   "fields_used_at_least_once": 134,
+   "fields_never_used": [
+    "allocation_percentage",
+    "authorized_market_or_vertical",
+    "board_observer_rights",
+    "commission_rate",
+    "cooperative_marketing_fund",
+    "cost_savings_sharing",
+    "credit_line_max_amount",
+    "customer_capacity_ramp",
+    "delivery_or_service_locations",
+    "diverse_supplier_requirement",
+    "equity_investment_right",
+    "incentive_fee",
+    "interest_rate",
+    "liquidated_damages_cap",
+    "local_hiring_goal",
+    "management_fee",
+    "minimum_royalty",
+    "performance_termination_threshold",
+    "post_termination_non_compete",
+    "price_floor",
+    "price_hold_period",
+    "ramp_grace_period",
+    "rate_schedule_reference",
+    "regulatory_approval_condition",
+    "revolving_credit_conversion_option",
+    "service_credits_or_demand_credits",
+    "supply_commitment_type",
+    "tax_credit_incentive",
+    "tax_credit_or_rebate_share",
+    "termination_notice_due_date"
+   ],
+   "values_per_contract_mean": 36.1,
+   "status_counts": {
+    "present": 1026,
+    "redacted": 36,
+    "referenced": 20
+   },
+   "quotes": 1082,
+   "quotes_verified": 1067,
+   "transaction_type_none_fit": 0,
+   "judge": {
+    "preferred": 21,
+    "errors": 72,
+    "missed_no_field": 86,
+    "missed_skipped": 92,
+    "noise": 108,
+    "usefulness_mean": 3.47
+   }
+  }
+ },
+ "judge_ties": 1,
+ "claude_cost_usd": 10.1
+}

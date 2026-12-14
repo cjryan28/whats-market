@@ -1,0 +1,764 @@
+{
+ "batch": 3,
+ "contract_ids": [
+  "C041",
+  "C042",
+  "C043",
+  "C044",
+  "C045",
+  "C046",
+  "C047",
+  "C048",
+  "C049",
+  "C050",
+  "C051",
+  "C052",
+  "C053",
+  "C054",
+  "C055",
+  "C056",
+  "C057",
+  "C058",
+  "C059",
+  "C060"
+ ],
+ "call": {
+  "label": "B1-batch03",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjgdmve_o77awf",
+  "started": "2026-12-11T12:42:18",
+  "seconds": 56.4,
+  "prompt_tokens": 278802,
+  "completion_tokens": 3021,
+  "reasoning_tokens": 369,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.0294,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B1",
+  "batch": 3,
+  "contracts": 20
+ },
+ "result": {
+  "co_occurrence": [
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C041"
+    ],
+    "field_names": [
+     "non_exclusive_grant"
+    ],
+    "pattern": "All three readable contracts grant a non-exclusive relationship; the exclusive variants here (C042 exclusive distribution, C044 purchase exclusivity) only ever appear alongside a non-exclusive alternative in the same document."
+   }
+  ],
+  "fields": [
+   {
+    "allowed_values": [
+     "non-exclusive",
+     "exclusive"
+    ],
+    "amended_count": 0,
+    "applies_to": [
+     "payment_processing_services",
+     "pharmaceutical_distribution"
+    ],
+    "definition": "Whether the rights granted are stated to be non-exclusive or exclusive.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C041",
+      "quote": "The parties agree and acknowledge that this Agreement is non-exclusive."
+     },
+     {
+      "contract_id": "C042",
+      "quote": "Capricor shall grant NS an exclusive right to market, promote, sell, commercialize, import and distribute the Products in the Territory"
+     }
+    ],
+    "name": "exclusivity",
+    "observed_in_count": 2,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "named countries/regions",
+     "worldwide",
+     "not stated"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "payment_processing_services",
+     "pharmaceutical_distribution",
+     "feedstock_supply"
+    ],
+    "definition": "The geographic area in which the buyer may use or resell the goods or services.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C042",
+      "quote": "Territory European Region European Region means [***]."
+     },
+     {
+      "contract_id": "C043",
+      "quote": "Section 1(B) of the Agreement is amended by deleting the reference to \u201cFlorence, SC\u201d in its entirety."
+     }
+    ],
+    "name": "territory",
+    "observed_in_count": 2,
+    "redaction": "often",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "designated site only",
+     "multiple sites",
+     "affiliates may use"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "feedstock_supply",
+     "payment_processing_services"
+    ],
+    "definition": "The facilities, locations or affiliated entities to which the goods or services may be delivered or by which they may be used.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C043",
+      "quote": "the table in Exhibit B of the Agreement is amended by deleting the reference to \u201cFlorence, SC\u201d and the accompanying information in such row of the table in its entirety"
+     },
+     {
+      "contract_id": "C041",
+      "quote": "Company\u2019s Affiliated Entities may use the Services so long as they comply with all restrictions, obligations, and requirements imposed on Company."
+     }
+    ],
+    "name": "delivery_or_service_locations",
+    "observed_in_count": 2,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "categorical"
+   },
+   {
+    "allowed_values": [
+     "product family",
+     "listed payment networks",
+     "commodity grades"
+    ],
+    "amended_count": 2,
+    "applies_to": [
+     "payment_processing_services",
+     "pharmaceutical_distribution",
+     "feedstock_supply"
+    ],
+    "definition": "The goods or services that are the subject of the agreement, as identified by product name, product family or commodity grade.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C041",
+      "quote": "Cards bearing the service marks of VISA, MasterCard or other card networks indicated from time to time"
+     },
+     {
+      "contract_id": "C042",
+      "quote": "Cell therapy product using human allogeneic cardiosphere-derived cells, developed by Capricor and known as \u201cderamiocel\u201d (CAP-1002)"
+     }
+    ],
+    "name": "product_scope",
+    "observed_in_count": 3,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [],
+    "amended_count": 0,
+    "applies_to": [
+     "payment_processing_services",
+     "pharmaceutical_distribution"
+    ],
+    "definition": "Whether and how often a rolling forecast of purchases or volume must be delivered.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C041",
+      "quote": "Company will deliver to Bloom a Quarterly Forecast."
+     },
+     {
+      "contract_id": "C044",
+      "quote": "Enphase shall provide Supplier, on a monthly basis, a non-binding rolling twelve (12) month forecast indicating Enphase's estimated Product requirements (\u201cForecast\u201d)."
+     }
+    ],
+    "name": "forecast_obligation",
+    "observed_in_count": 2,
+    "redaction": "rarely",
+    "section": "scope",
+    "value_type": "text"
+   },
+   {
+    "allowed_values": [
+     "technical specifications",
+     "bill of materials",
+     "quality standards"
+    ],
+    "amended_count": 1,
+    "applies_to": [
+     "payment_processing_services",
+     "pharmaceutical_distribution",
+     "feedstock_supply"
+    ],
+    "definition": "How the specifications for the goods or services are set and how they may be changed.",
+    "durability": "not_enough_evidence",
+    "examples": [
+     {
+      "contract_id": "C041",
+      "quote": "All sales must be submitted to Provider in a format consistent with the Applicable File Specification."
+     },
+     {
+      "contract_id": "C044",
+      "quote": "The \u201cSpecifications\u201d for each category of Products (or revision thereof), shall include, but are not limited to bill of materials (\u201cBOM\u201d), designs, schematics, assembly drawings, process documentation, test specifications, packing specifications, current revision number, and Approved Vendor Lists"
+     }
+    ],
+    "name": "specifications_reference",
+    "observed_in_count": 2,
+    "redaction": "sometimes",
+    "section": "scope",
+    "value_type": "text"
+   }
+  ],
+  "filters": [
+   {
+    "allowed_values": [
+     "payment_processing_services",
+     "pharmaceutical_distribution",
+     "feedstock_supply"
+    ],
+    "definition": "The overall kind of deal the contract documents.",
+    "how_to_read": "From the subject matter of the recitals and the services or goods described.",
+    "name": "transaction_type"
+   },
+   {
+    "allowed_values": [
+     "amendment",
+     "new agreement"
+    ],
+    "definition": "Whether the document amends an earlier agreement rather than standing alone.",
+    "how_to_read": "From a title or recital stating that it amends an existing agreement.",
+    "name": "is_amendment"
+   },
+   {
+    "allowed_values": [
+     "card payment processing",
+     "pharmaceutical",
+     "pulp and paper / chemicals",
+     "fuel cell energy",
+     "medical devices",
+     "cannabis",
+     "refining"
+    ],
+    "definition": "Industry of the goods or services.",
+    "how_to_read": "From the product descriptions and named regulatory regimes in the contract.",
+    "name": "industry"
+   },
+   {
+    "allowed_values": [
+     "customer/end-user",
+     "supplier/service provider",
+     "joint venture parties"
+    ],
+    "definition": "Role of each party.",
+    "how_to_read": "From defined terms such as \u201cCompany\u201d, \u201cProvider\u201d, \u201cSeller\u201d, \u201cBuyer\u201d, \u201cSupplier\u201d.",
+    "name": "party_role"
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "example_contract_ids": [
+     "C043",
+     "C041"
+    ],
+    "explanation": "Several contracts here are amendments or letters that reference a base agreement, so the full commercial terms are not visible in this document alone.",
+    "issue": "many documents are amendments or supplements",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C041",
+     "C042"
+    ],
+    "explanation": "Prices, fees, volumes and territory details are frequently replaced by [***], so unit economics can rarely be captured from the text.",
+    "issue": "pricing and volume terms often redacted",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C042"
+    ],
+    "explanation": "The term sheet defers representations, indemnities, audit, reporting and confidentiality to a definitive agreement, so those fields appear absent even though a real deal would have them.",
+    "issue": "terms deferred to other documents",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C041",
+     "C043"
+    ],
+    "explanation": "These filings are public-company exhibits, often chosen because they are large customer or supplier relationships, and may be written to favour the filer's disclosure posture rather than showing a balanced range of bargaining positions.",
+    "issue": "only SEC-filed public company contracts",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C041",
+     "C042",
+     "C043"
+    ],
+    "explanation": "Most fields appear in one or two contracts only, so a principal should treat any 'market' statistic as weak evidence.",
+    "issue": "small sample per term",
+    "level": "user"
+   }
+  ],
+  "notes": "Only a few contracts could be read in full here, so many fields have observed_in_count of 1-3 and durability is mostly not_enough_evidence. Amendments often restate the term or delete specific sites (C043), so the base agreement's terms cannot be reconstructed from the amendment alone. Redaction markers [***] hide prices, notice periods, volumes and territory definitions in many places; treat those values as unknown rather than absent.",
+  "templates": [
+   {
+    "sections": [
+     {
+      "field_names": [
+       "product_scope",
+       "exclusivity",
+       "territory",
+       "delivery_or_service_locations",
+       "forecast_obligation"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "term_length",
+       "renewal_mechanism",
+       "termination_for_cause",
+       "termination_for_convenience",
+       "notice_periods"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "payment_terms",
+       "fees",
+       "minimum_volume_commitment"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "indemnification",
+       "liability_limitation",
+       "ip_ownership",
+       "audit_rights"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "payment_processing_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "product_scope",
+       "exclusivity",
+       "territory"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "term_length",
+       "termination_for_cause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "upfront_payment",
+       "milestone_payments",
+       "royalty_or_revenue_share",
+       "minimum_sales"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "ip_ownership",
+       "trademark_license",
+       "indemnification",
+       "governing_law",
+       "dispute_resolution"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "pharmaceutical_distribution"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "product_scope",
+       "delivery_or_service_locations",
+       "specifications_reference"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "term_length",
+       "extension_negotiation"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "amendment_process"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "feedstock_supply"
+   }
+  ],
+  "transaction_types": [
+   {
+    "definition": "An agreement under which a bank or processor handles card payment transactions for a merchant, with settlement, chargeback and payment-network compliance obligations.",
+    "example_contract_ids": [
+     "C041",
+     "C054"
+    ],
+    "name": "payment_processing_services"
+   },
+   {
+    "definition": "An agreement under which one party distributes, markets and sells another party's pharmaceutical product in a territory, often with supply, milestone and revenue-share terms.",
+    "example_contract_ids": [
+     "C042"
+    ],
+    "name": "pharmaceutical_distribution"
+   },
+   {
+    "definition": "An agreement for the sale and purchase of a commodity or industrial feedstock, often with delivery, term and pricing terms and amended over time.",
+    "example_contract_ids": [
+     "C043",
+     "C047"
+    ],
+    "name": "feedstock_supply"
+   }
+  ]
+ }
+}

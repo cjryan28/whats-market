@@ -1,0 +1,12 @@
+{
+ "name": "p4B",
+ "findings": 17,
+ "findings_kept": 17,
+ "null_results": 6,
+ "new_terms": 8,
+ "ids": 119,
+ "ids_bad": 0,
+ "quotes": 33,
+ "quotes_reattributed": 12,
+ "quotes_ok": 21
+}

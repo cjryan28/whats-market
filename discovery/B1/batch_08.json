@@ -1,0 +1,786 @@
+{
+ "batch": 8,
+ "contract_ids": [
+  "C141",
+  "C142",
+  "C143",
+  "C144",
+  "C145",
+  "C146",
+  "C147",
+  "C148",
+  "C149",
+  "C150",
+  "C151",
+  "C152",
+  "C153",
+  "C154",
+  "C155",
+  "C156",
+  "C157",
+  "C158",
+  "C159",
+  "C160"
+ ],
+ "call": {
+  "label": "B1-batch08",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjh577k_kqkvfj",
+  "started": "2026-12-11T12:51:40",
+  "seconds": 780.5,
+  "prompt_tokens": 201498,
+  "completion_tokens": 48489,
+  "reasoning_tokens": 44640,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.0444,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B1",
+  "batch": 8,
+  "contracts": 20
+ },
+ "result": {
+  "co_occurrence": [
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C146",
+     "C149",
+     "C153"
+    ],
+    "field_names": [
+     "exclusivity_type",
+     "minimum_volume_commitment"
+    ],
+    "pattern": "When one side is appointed exclusively, the contract almost always pairs the appointment with a volume, spend or sales floor for the other side."
+   },
+   {
+    "contract_count": 6,
+    "example_contract_ids": [
+     "C142",
+     "C154",
+     "C156"
+    ],
+    "field_names": [
+     "consequential_damages_excluded",
+     "liability_cap"
+    ],
+    "pattern": "An exclusion of consequential damages is standard, and where a numeric cap exists it is expressed as a multiple of fees paid rather than a fixed sum."
+   },
+   {
+    "contract_count": 7,
+    "example_contract_ids": [
+     "C146",
+     "C156",
+     "C160"
+    ],
+    "field_names": [
+     "quality_agreement_required",
+     "specifications_reference",
+     "regulatory_manufacturer_of_record"
+    ],
+    "pattern": "Regulated manufacturing deals carry a quality agreement, a specifications annex and an allocation of who is the legal manufacturer."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C148",
+     "C149",
+     "C150"
+    ],
+    "field_names": [
+     "price_hold_period_months",
+     "price_escalation_mechanism"
+    ],
+    "pattern": "A multi-year price freeze is followed by index- or cost-based escalation (Spanish IPC, raw material costs), usually with no customer approval needed."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C153",
+     "C155"
+    ],
+    "field_names": [
+     "revenue_split",
+     "milestone_or_incentive_payment"
+    ],
+    "pattern": "Distribution economics combine a share of resale revenue with sales-triggered milestone payments."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C142",
+     "C144",
+     "C156",
+     "C160"
+    ],
+    "field_names": [
+     "payment_period_days",
+     "pricing_mechanism",
+     "liability_cap"
+    ],
+    "pattern": "The three numbers a principal most wants (price, payment days, liability cap) are redacted together, so a contract can look complete while its economics are unknown."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C153",
+     "C154",
+     "C155"
+    ],
+    "field_names": [
+     "initial_term_months",
+     "renewal_mechanism"
+    ],
+    "pattern": "Long initial terms (ten years after amendment) pair with automatic renewal triggered by a sales threshold or by renewal of a companion agreement."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C143",
+     "C152",
+     "C155",
+     "C158"
+    ],
+    "field_names": [
+     "minimum_volume_commitment",
+     "pricing_mechanism",
+     "specifications_reference",
+     "payment_period_days"
+    ],
+    "pattern": "Amendments cluster on economics, volume definitions and operational responsibilities, and leave liability, confidentiality and IP clauses untouched."
+   }
+  ],
+  "fields": [],
+  "filters": [
+   {
+    "allowed_values": [
+     "manufacturing_and_supply",
+     "distribution_and_resale",
+     "services",
+     "offtake_and_sales",
+     "epc_construction",
+     "midstream_gathering",
+     "government_procurement",
+     "quality_assurance"
+    ],
+    "definition": "The transaction type, read from the contract's own recitals and operative grant language.",
+    "how_to_read": "Look at what the supplier is obliged to do (manufacture, distribute, perform services, sell product, construct) and at the title and defined terms (Supply Agreement, Master Services Agreement, Distribution Agreement, Turnkey EPC, Quality Assurance Agreement).",
+    "name": "transaction_type"
+   },
+   {
+    "allowed_values": [
+     "base_agreement",
+     "amendment",
+     "addendum",
+     "quality_agreement",
+     "master_agreement",
+     "statement_of_work",
+     "order_form",
+     "government_modification"
+    ],
+    "definition": "The document role within a relationship.",
+    "how_to_read": "Title and recitals: 'Amendment No. 1', 'Fifth Amendment', 'Addendum', 'Amendment 5 to the Quality Assurance Agreement', 'Master Services Agreement', 'Modification P00014'. Master agreements that depend on SOWs or order forms are flagged even if no SOW is in the text.",
+    "name": "document_type"
+   },
+   {
+    "allowed_values": [
+     "biopharma_cdmo",
+     "medical_device_or_dental",
+     "pharma_product_supply",
+     "cloud_or_data_services",
+     "clinical_research_services",
+     "lithium_or_battery_materials",
+     "lng_or_energy_construction",
+     "midstream_gathering",
+     "nuclear_or_government",
+     "marketing_services",
+     "transition_services"
+    ],
+    "definition": "Industry of the goods or services, as identifiable from the Product definition and parties.",
+    "how_to_read": "Read the defined 'Product'/'Services' and the counterparties: cGMP, FDA/CE, Lithium spodumene, LNG, compute services, marketing to investors.",
+    "name": "industry_of_goods_or_services"
+   },
+   {
+    "allowed_values": [
+     "exclusive_supplier",
+     "exclusive_manufacturer",
+     "exclusive_distributor",
+     "exclusivity_disclaimed",
+     "non_exclusive_stated",
+     "not_addressed"
+    ],
+    "definition": "Whether the deal is exclusive and in which direction.",
+    "how_to_read": "Search for 'exclusive' and 'sole' near the appointment clauses; also read disclaimers such as 'does not entail any exclusivity obligation'.",
+    "name": "exclusivity"
+   },
+   {
+    "allowed_values": [
+     "customer_buyer",
+     "supplier_manufacturer",
+     "distributor",
+     "licensor",
+     "licensee",
+     "guarantor"
+    ],
+    "definition": "Role of the filing registrant in the contract.",
+    "how_to_read": "Preamble labels ('Seller', 'Buyer', 'Distributor', 'Supplier', 'Company') plus the signature block; note that in C153/C154 the labels reverse between the two agreements.",
+    "name": "counterparty_role_of_filer"
+   },
+   {
+    "allowed_values": [
+     "US-TX",
+     "US-NY",
+     "US-PA",
+     "US-DE",
+     "US-MA",
+     "US-CA",
+     "England_and_Wales",
+     "Spain",
+     "Canada-Ontario",
+     "other"
+    ],
+    "definition": "Governing law stated in the contract.",
+    "how_to_read": "Find the 'Governing Law' or 'Court and Law' clause.",
+    "name": "governing_law"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "EUR",
+     "multi_currency",
+     "per_sow"
+    ],
+    "definition": "Currency of payment.",
+    "how_to_read": "Payment terms clause ('in USD', 'in Euros', 'U.S. Dollars', 'currency specified in the Scope of Work').",
+    "name": "currency"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether a separate quality agreement is required or is itself the document.",
+    "how_to_read": "Search 'Quality Agreement'; check Annex/Schedule lists.",
+    "name": "has_quality_agreement"
+   },
+   {
+    "allowed_values": [
+     "under_1_year",
+     "1_to_3_years",
+     "3_to_5_years",
+     "5_to_10_years",
+     "over_10_years",
+     "open_ended_or_until_volume",
+     "not_stated"
+    ],
+    "definition": "Bucket for the initial term.",
+    "how_to_read": "Term clause; use 'until terminated' or a volume trigger where no date is given.",
+    "name": "term_bucket"
+   },
+   {
+    "allowed_values": [
+     "fixed_unit_price",
+     "cost_plus",
+     "percentage_of_asp",
+     "revenue_share",
+     "benchmark_or_index",
+     "fee_schedule",
+     "not_disclosed"
+    ],
+    "definition": "Shape of the pricing mechanism.",
+    "how_to_read": "Price clause or pricing schedule reference; mark not_disclosed where the price is [***]/[\u25cf] or lives in an annex not filed.",
+    "name": "pricing_shape"
+   },
+   {
+    "allowed_values": [
+     "none",
+     "light",
+     "heavy"
+    ],
+    "definition": "How much of the operative text is redacted.",
+    "how_to_read": "Count markers ([***], [\u25cf], [*], [******]) in commercial clauses; C144/C145, C156, C160 and C142 are heavy, C141, C151 and C159 are light.",
+    "name": "redaction_level"
+   },
+   {
+    "allowed_values": [
+     "master_agreement",
+     "project_or_sow",
+     "amendment",
+     "addendum"
+    ],
+    "definition": "Where the document sits in a relationship's life cycle.",
+    "how_to_read": "Recitals referencing prior agreements and dates ('as amended by that certain First Amendment...'), or 'this Agreement is contingent upon the execution of...'.",
+    "name": "relationship_stage"
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "example_contract_ids": [
+     "C144",
+     "C145"
+    ],
+    "explanation": "The same Atlas/Mitsui offtake agreement is filed twice, so the two filings count as two data points and inflate frequencies for every field they contain. The tool should de-duplicate by relationship id before computing percentages.",
+    "issue": "Duplicate filings counted twice",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C157"
+    ],
+    "explanation": "This is a FAR-based DOE contract modification built on a standard government form, with appropriations data and milestones rather than negotiated commercial risk allocation. Treating it as comparable to a commercial supply deal skews term, pricing and liability statistics.",
+    "issue": "Government form contract treated as commercial",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C141",
+     "C143",
+     "C150",
+     "C152",
+     "C155",
+     "C158"
+    ],
+    "explanation": "Most documents are amendments or addenda whose base agreement is not in the corpus, so many fields (term, price, liability) cannot be read in context, and the amendment itself often only changes one clause.",
+    "issue": "Amendments without their base agreement",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C146",
+     "C154",
+     "C156",
+     "C160"
+    ],
+    "explanation": "Several agreements are drafted by the supplier (contract manufacturer or platform provider) and contain one-sided disclaimers, acceptance requirements and caps; others are drafted by a large buyer (Meta, Allakos). The corpus mixes both sides, so a term appearing often does not tell a principal which side it favours.",
+    "issue": "Contracts drafted by one side",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C142",
+     "C144",
+     "C156",
+     "C160"
+    ],
+    "explanation": "Price, payment days, volume floors and liability caps are routinely replaced by [***]/[\u25cf], so a field can be present but its value unknown; averages over those fields would be computed from a minority of disclosed values.",
+    "issue": "Economics usually redacted",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C144",
+     "C149",
+     "C156"
+    ],
+    "explanation": "Benchmark Price (Schedule 2), product prices (Annex I), specifications (Annex III) and SOW pricing (Appendix A) are referenced but not included in the filed text, so the tool records 'see schedule' rather than a value.",
+    "issue": "Terms left to schedules, annexes and quality agreements",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C153",
+     "C154"
+    ],
+    "explanation": "The same two companies call AVITA the 'Distributor' in one agreement and the 'Seller' in the other, and Stedical is 'Seller' then 'Buyer'. Party-role labels are not stable and must not be used as a key for who supplies what.",
+    "issue": "Role labels reverse between related agreements",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C146",
+     "C148",
+     "C151",
+     "C159"
+    ],
+    "explanation": "Only agreements a public company must file as material are in the corpus; small, short or non-material supplier contracts, purchase orders and side letters are absent. A principal comparing a small first-time supply deal against these will see unusually long terms, heavy liability machinery and formal quality systems.",
+    "issue": "Materiality filter makes the sample large-deal only",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C153",
+     "C155"
+    ],
+    "explanation": "A principal reading the original distribution agreement would see a five-year term and a 50% ASP purchase model, both replaced by Amendment Two (ten-year term, 60/40 revenue share, milestones). Prior versions can be mistaken for current market terms.",
+    "issue": "Superseded terms quoted as market",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C143",
+     "C152"
+    ],
+    "explanation": "Midstream and commodity supply contracts are governed by specialised volume, priority and index mechanisms that a principal in a different industry could mistake for generic supply terms.",
+    "issue": "Industry-specific mechanics look general",
+    "level": "user"
+   }
+  ],
+  "notes": "1) Contract ids C144 and C145 are two filings of the same Atlas/Mitsui offtake agreement; they are identical and should be counted once when computing frequencies. 2) Counts assume the 20 filings provided, treated each as one contract; they are manual counts and should be re-verified programmatically. 3) Redaction markers differ by filer ([***], [\u25cf], [*], [******]) and should be normalised before counting 'redacted'. 4) Most documents are amendments operating by reference (C141, C143, C152, C155, C158), so fields must be extracted from the base agreement where available; otherwise record 'amended_by_reference'. 5) Amendments in this set concentrate on pricing, volumes, territory and operational responsibilities (C150, C152, C155, C158, C143) and leave confidentiality, liability and governing law intact. 6) Party-role labels (Seller/Buyer/Distributor/Supplier) reverse between related agreements (C153 vs C154), so the schema should record the functional role (manufacturer, distributor, customer) rather than the label. 7) Several contracts combine types (C149 is both supply and distribution; C156 is both a master services agreement and a manufacturing licence), so transaction_type should be multi-valued. 8) The Quality Agreement, SOWs and price schedules are usually separate documents not in the corpus, which is the single biggest limit on what can be shown.",
+  "templates": [],
+  "transaction_types": [
+   {
+    "definition": "A supplier manufactures or supplies goods (often regulated products) for a buyer, with quality, forecasting and batch or volume mechanics.",
+    "example_contract_ids": [
+     "C146",
+     "C156",
+     "C160"
+    ],
+    "name": "manufacturing_and_supply"
+   },
+   {
+    "definition": "A seller appoints a distributor to market, sell or resell products in a defined territory, often exclusively and often with minimum purchase or revenue targets.",
+    "example_contract_ids": [
+     "C153",
+     "C149"
+    ],
+    "name": "distribution_and_resale"
+   },
+   {
+    "definition": "A service provider performs professional, technical, clinical, marketing or data services for a customer, usually under a master agreement with SOWs, order forms or project plans.",
+    "example_contract_ids": [
+     "C142",
+     "C147",
+     "C148"
+    ],
+    "name": "services"
+   },
+   {
+    "definition": "A buyer commits to purchase output from a seller's project or mine over time, typically with minimum quantities, shipment schedules and benchmark pricing.",
+    "example_contract_ids": [
+     "C144",
+     "C145"
+    ],
+    "name": "offtake_and_sales"
+   },
+   {
+    "definition": "An owner engages a contractor for engineering, procurement and construction on a fixed-price or turnkey basis, governed by a long EPC agreement and milestone payments.",
+    "example_contract_ids": [
+     "C141"
+    ],
+    "name": "epc_construction"
+   },
+   {
+    "definition": "A gatherer or midstream operator provides gathering, compression or transportation services for a producer, with volume commitments and force-majeure and curtailment mechanics.",
+    "example_contract_ids": [
+     "C143"
+    ],
+    "name": "midstream_gathering"
+   },
+   {
+    "definition": "A government agency (here the US Department of Energy) orders work (demonstration, R&D, production) from a contractor under FAR-based forms with line items, milestones and incremental funding.",
+    "example_contract_ids": [
+     "C157"
+    ],
+    "name": "government_procurement"
+   },
+   {
+    "definition": "A quality assurance agreement (or amendment) allocating quality responsibilities between a manufacturer and a customer, without commercial terms.",
+    "example_contract_ids": [
+     "C158"
+    ],
+    "name": "quality_assurance"
+   }
+  ]
+ }
+}

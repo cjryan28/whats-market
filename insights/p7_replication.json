@@ -1,0 +1,63 @@
+{
+ "matches": [
+  {
+   "a_index": 0,
+   "b_index": 1,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Where amendments change minimum or volume commitments, reductions, relief or re-basing appear more often than increases (in roughly two-thirds of such relationships).",
+   "note": "A covers relief of minimums, take-or-pay and firm forecasts (7 of 11); B covers committed volumes cut or re-based (4 vs 2). Both have the same sign. A6 says expansion is the main reason for amendments overall, which sits awkwardly with B1."
+  },
+  {
+   "a_index": 4,
+   "b_index": 0,
+   "match": "partial",
+   "direction": "contradict",
+   "merged_claim": "Extensions of the contract end date appear in several relationships in both samples.",
+   "note": "A says term extensions are weak evidence of strain, since half had no other relief. B says strain first shows up as short, repeated term extensions."
+  },
+  {
+   "a_index": 2,
+   "b_index": 3,
+   "match": "partial",
+   "direction": "contradict",
+   "merged_claim": "Price changes in amendments run in both directions, with both reductions or discounts and increases appearing.",
+   "note": "A counts discounts, credits or waivers as slightly more common than increases (4 vs 3). B counts upward price mechanisms as slightly more common than reductions (3 vs 2). A's own null result on unit-price cuts leans toward B's view."
+  },
+  {
+   "a_index": 7,
+   "b_index": 5,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Some renegotiations add supplier protections, such as purchase or capacity limits, rather than buyer relief.",
+   "note": "A gives a single supplier-protective case (C196). B claims supplier protections were added more often than buyer protections in restatements."
+  }
+ ],
+ "a_only": [
+  1,
+  3,
+  5,
+  6,
+  8
+ ],
+ "b_only": [
+  2,
+  4,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "null_matches": [
+  {
+   "a_looked_for": "Mid-term unit-price cuts as a common strain remedy",
+   "b_looked_for": "Downward index mechanisms",
+   "merged": "Neither sample shows systematic downward price mechanisms; price reductions, where they occur, come from separate renegotiations, credits or waivers rather than built-in cuts."
+  }
+ ],
+ "contradicted_by_null": [],
+ "summary": "Replication is limited. The clearest agreement is that commitment and volume amendments lean toward relief or reduction rather than increase. Two partial matches contradict each other. On term extensions, A treats them as weak evidence of strain while B treats them as an early sign of it. On price direction, A counts slightly more discounts while B counts slightly more increases. Both samples note supplier-protective renegotiations, and their null results agree that built-in downward price mechanisms are absent. Most of B's findings are single-relationship case observations with no counterpart in A, such as equity payment, tax-credit reallocation, buyer-funded tooling and fast restatement. A's findings on non-cash trade-offs, exclusivity narrowing, deadline types and expansion-driven amendments are not replicated in B."
+}

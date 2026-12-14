@@ -1,0 +1,309 @@
+{
+ "name": "L2",
+ "transaction_types": 12,
+ "fields": 48,
+ "fields_by_section": {
+  "scope": 14,
+  "term_and_cancellation": 11,
+  "unit_economics": 9,
+  "strategic_rights_and_protections": 14
+ },
+ "filters": 11,
+ "templates": 8,
+ "co_occurrence": 6,
+ "gaps_and_biases": 9,
+ "examples_total": 118,
+ "examples_verified": 81,
+ "examples_bad_id": 0,
+ "examples_quote_in_other_contract": 27,
+ "examples_quote_not_found_anywhere": 10,
+ "fields_with_amended_count_gt0": 44,
+ "quote_misses": [
+  {
+   "field": "regulatory_responsibility",
+   "contract_id": "C221",
+   "found_in": [
+    "C180"
+   ],
+   "quote": "As between the Parties, Marker will own all Regulatory Materials submitted by Marker to the Regulatory Authorities and a"
+  },
+  {
+   "field": "tax_responsibility",
+   "contract_id": "C097",
+   "found_in": [],
+   "quote": "Semnur shall be responsible for and shall pay any and all excise, sales, use, value-added, goods and services, transfer,"
+  },
+  {
+   "field": "tax_responsibility",
+   "contract_id": "C282",
+   "found_in": [
+    "C286"
+   ],
+   "quote": "All fees stated in this Agreement are exclusive of any applicable taxes"
+  },
+  {
+   "field": "indemnification",
+   "contract_id": "C069",
+   "found_in": [
+    "C123",
+    "C124",
+    "C125"
+   ],
+   "quote": "Each Party (the \u201cIndemnifying Party\u201d) shall indemnify, defend and hold harmless the other Party and its Affiliates"
+  },
+  {
+   "field": "confidentiality",
+   "contract_id": "C069",
+   "found_in": [],
+   "quote": "The Receiving Party shall maintain the Disclosing Party\u2019s Confidential Information using the same standard of care it us"
+  },
+  {
+   "field": "confidentiality",
+   "contract_id": "C257",
+   "found_in": [
+    "C077"
+   ],
+   "quote": "Both parties mutually agreed to maintain confidentiality of all proprietary and non-public information"
+  },
+  {
+   "field": "service_fee_model",
+   "contract_id": "C262",
+   "found_in": [],
+   "quote": "In consideration of the provision of Services under this SOW, Service Provider may invoice Client a monthly management f"
+  },
+  {
+   "field": "service_fee_model",
+   "contract_id": "C180",
+   "found_in": [
+    "C095"
+   ],
+   "quote": "The fees for the Services are set forth in Exhibit A"
+  },
+  {
+   "field": "minimum_purchase_commitment",
+   "contract_id": "C102",
+   "found_in": [
+    "C100"
+   ],
+   "quote": "During each Term Year, Customer agrees that it shall purchase pursuant to one or more effective Purchase Orders, GPU Ser"
+  },
+  {
+   "field": "non_compete",
+   "contract_id": "C292",
+   "found_in": [
+    "C276"
+   ],
+   "quote": "During the Term, each Party shall not, directly or indirectly, including through its Affiliates, research, develop, manu"
+  },
+  {
+   "field": "unit_price_or_pricing_formula",
+   "contract_id": "C069",
+   "found_in": [],
+   "quote": "The prices set forth in Exhibit C shall remain valid during the Pricing Period as defined in Exhibit C."
+  },
+  {
+   "field": "unit_price_or_pricing_formula",
+   "contract_id": "C153",
+   "found_in": [],
+   "quote": "the price Distributor pays to Seller for Products shall be 50% of the ASP of the Products from the previous quarter as r"
+  },
+  {
+   "field": "warranty_period",
+   "contract_id": "C052",
+   "found_in": [
+    "C168"
+   ],
+   "quote": "twenty-four (24) months after TerraPower acceptance of the Work, Supplies, or materials"
+  },
+  {
+   "field": "product_warranty",
+   "contract_id": "C016",
+   "found_in": [
+    "C021"
+   ],
+   "quote": "The Supplier warrants and represents to Company that for a period of one year from the date of delivery, the Products wi"
+  },
+  {
+   "field": "product_warranty",
+   "contract_id": "C221",
+   "found_in": [
+    "C231",
+    "C232"
+   ],
+   "quote": "Plastiape represents and warrants that any Product sold and delivered to Liquidia complies in all respects with the Spec"
+  },
+  {
+   "field": "governing_law_and_dispute_resolution",
+   "contract_id": "C069",
+   "found_in": [
+    "C005",
+    "C008",
+    "C010"
+   ],
+   "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard t"
+  },
+  {
+   "field": "governing_law_and_dispute_resolution",
+   "contract_id": "C052",
+   "found_in": [
+    "C005",
+    "C008",
+    "C010"
+   ],
+   "quote": "This Agreement shall be governed by and construed in accordance with the Laws of the State of Delaware."
+  },
+  {
+   "field": "inventory_or_safety_stock",
+   "contract_id": "C221",
+   "found_in": [
+    "C016"
+   ],
+   "quote": "The Manufacturer agrees to maintain a local safety stock of Materials (\u201cSafety Stock\u201d) as set forth on Addendum 1"
+  },
+  {
+   "field": "inventory_or_safety_stock",
+   "contract_id": "C182",
+   "found_in": [],
+   "quote": "auxiliary services area and the Hosted Miners: __ the Service Provider shall provide the Services in accordance with the"
+  },
+  {
+   "field": "forecast_and_order_mechanics",
+   "contract_id": "C282",
+   "found_in": [],
+   "quote": "the quantities of Products forecasted for the first ninety (90) days of each Forecast shall be firm and binding"
+  },
+  {
+   "field": "sourcing_responsibility",
+   "contract_id": "C221",
+   "found_in": [
+    "C180"
+   ],
+   "quote": "Marker shall deliver to Supplier all amounts of Marker Materials specified in the Work Order."
+  },
+  {
+   "field": "termination_for_cause_cure_period",
+   "contract_id": "C092",
+   "found_in": [
+    "C050",
+    "C051"
+   ],
+   "quote": "A Party may terminate this Agreement upon thirty (30) days prior, written notice to the other Party if the other Party h"
+  },
+  {
+   "field": "change_of_control_termination",
+   "contract_id": "C171",
+   "found_in": [
+    "C172"
+   ],
+   "quote": "If a change in Control of Supplier occurs, such that Supplier is controlled by an Elevance Health Competitor, then Eleva"
+  },
+  {
+   "field": "field_of_use_or_permitted_application",
+   "contract_id": "C106",
+   "found_in": [
+    "C107"
+   ],
+   "quote": "\u201cExclusive Field\u201d means the practice of veterinary medicine for the health and wellbeing of any non-human animal (both d"
+  },
+  {
+   "field": "insurance_requirements",
+   "contract_id": "C262",
+   "found_in": [
+    "C261"
+   ],
+   "quote": "Commercial General Liability with limits no less than $2,000,000 per occurrence and $4,000,000 in the aggregate"
+  },
+  {
+   "field": "insolvency_termination",
+   "contract_id": "C069",
+   "found_in": [
+    "C021"
+   ],
+   "quote": "Either Party may terminate this Agreement immediately if the other Party files, or has filed against it, a petition for "
+  },
+  {
+   "field": "insolvency_termination",
+   "contract_id": "C180",
+   "found_in": [
+    "C050",
+    "C051"
+   ],
+   "quote": "Either party may terminate this Agreement immediately without further action if the other Party files a petition in bank"
+  },
+  {
+   "field": "take_or_pay_or_shortfall_payment",
+   "contract_id": "C176",
+   "found_in": [
+    "C177"
+   ],
+   "quote": "the payment by DKTS of the Terminalling Shortfall Payment shall relieve DKTS of any obligation to meet such Minimum Term"
+  },
+  {
+   "field": "force_majeure",
+   "contract_id": "C069",
+   "found_in": [],
+   "quote": "Neither Party shall be liable for any failure or delay in performance under this Agreement due to any cause beyond its r"
+  },
+  {
+   "field": "force_majeure",
+   "contract_id": "C282",
+   "found_in": [
+    "C286"
+   ],
+   "quote": "For purposes of this Agreement, \u201cForce Majeure\u201d means any event or circumstance that is beyond the reasonable control of"
+  },
+  {
+   "field": "force_majeure",
+   "contract_id": "C005",
+   "found_in": [
+    "C040"
+   ],
+   "quote": "Any and all circumstances beyond the reasonable control of the parties including, but not limited to acts of God, war, r"
+  },
+  {
+   "field": "suspension_rights",
+   "contract_id": "C098",
+   "found_in": [
+    "C091"
+   ],
+   "quote": "Host may suspend the provision of Services under this Agreement if any amount due and payable under this Agreement has n"
+  },
+  {
+   "field": "suspension_rights",
+   "contract_id": "C221",
+   "found_in": [],
+   "quote": "Supplier may suspend any or all Services upon ten (10) days written notice to Custome"
+  },
+  {
+   "field": "set_off_restrictions",
+   "contract_id": "C130",
+   "found_in": [],
+   "quote": "Except as otherwise provided herein, neither Party will have any right of set-off or other similar rights with respect t"
+  },
+  {
+   "field": "change_of_specifications",
+   "contract_id": "C091",
+   "found_in": [
+    "C055"
+   ],
+   "quote": "Supplier shall not make any changes to the processes or designs as stated in the Specifications, without Enphase\u2019s expre"
+  },
+  {
+   "field": "change_of_specifications",
+   "contract_id": "C282",
+   "found_in": [
+    "C231",
+    "C232"
+   ],
+   "quote": "no changes or modifications to the method or process of manufacture or production of the Product or the raw materials or"
+  },
+  {
+   "field": "services_scope_and_sow",
+   "contract_id": "C255",
+   "found_in": [
+    "C033"
+   ],
+   "quote": "The Services are more fully described in the applicable Exhibits"
+  }
+ ]
+}

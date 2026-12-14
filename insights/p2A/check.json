@@ -1,0 +1,13 @@
+{
+ "name": "p2A",
+ "findings": 14,
+ "findings_kept": 14,
+ "null_results": 6,
+ "new_terms": 7,
+ "ids": 777,
+ "ids_bad": 1,
+ "quotes": 30,
+ "quotes_ok": 21,
+ "quotes_reattributed": 7,
+ "quotes_not_found": 2
+}

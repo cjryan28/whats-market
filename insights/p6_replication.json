@@ -1,0 +1,67 @@
+{
+ "matches": [
+  {
+   "a_index": 1,
+   "b_index": 0,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Where a later document changes contract duration, it almost always extends the term (about 17 relationships in each sample), and shortenings are at most rare.",
+   "note": "A records one counter-example (an early termination); B found none, so the merged claim uses 'almost always' rather than 'always'."
+  },
+  {
+   "a_index": 2,
+   "b_index": 1,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Price and fee terms, often in replaced pricing schedules, are the provisions most frequently changed by amendments.",
+   "note": "A frames this as repeated replacement of price/quantity schedules within multi-amendment relationships; B frames it as a count across all amendment documents that also includes payment mechanics. A's null result on indemnity and governing law also supports this ranking."
+  },
+  {
+   "a_index": 10,
+   "b_index": 6,
+   "match": "partial",
+   "direction": "agree",
+   "merged_claim": "Later documents tend to add payment security, such as prepayments, deposits, guarantees or set-off rights, that earlier versions lacked.",
+   "note": "B says security is never removed (7 to 0). A has a smaller base (2 to 1) and notes occasional narrowing of collateral, so the merged claim drops 'never removed'."
+  }
+ ],
+ "a_only": [
+  0,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  11,
+  12
+ ],
+ "b_only": [
+  2,
+  3,
+  4,
+  5,
+  7
+ ],
+ "null_matches": [
+  {
+   "a_looked_for": "Whether indemnity or governing-law terms are the most frequently amended",
+   "b_looked_for": "Renegotiation of the arbitration seat or forum-selection clause.",
+   "merged": "Governing-law and forum provisions are rarely the main target of amendments; any changes to them are embedded in larger amendments or are ancillary."
+  }
+ ],
+ "contradicted_by_null": [
+  {
+   "side": "B",
+   "index": 2,
+   "null_result": "A found no consistent upward or downward price direction across later versions: later documents both increase and decrease economic burdens (e.g., C052 raised rates while cutting minimum volume, C162 waived fees)."
+  },
+  {
+   "side": "A",
+   "index": 0,
+   "null_result": "B found no clear case of exclusivity being removed before the end of the term: where exclusivity ended it was at expiry or through a full restatement that changed roles (C175). This partially conflicts with A's claim that exclusivity is narrowed or terminated."
+  }
+ ],
+ "summary": "Three findings replicate in direction. Term changes almost always extend duration. Pricing and fee terms are the most frequently amended provisions. Payment security tends to be added over time. B's claim that prices move up more often than down is contradicted by A's null result of no consistent price direction. A's claim that exclusivity is narrowed or ended is partly undercut by B's failure to find any mid-term removal of exclusivity. The two samples agree that governing-law and forum terms are rarely the main target of amendments. Most other findings appear on only one side: A's minimum-volume, liability-cap, payment-term, IP and data-protection changes, and B's shortfall consequences, termination-for-convenience asymmetry and scope expansion."
+}

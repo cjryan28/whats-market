@@ -1,0 +1,1502 @@
+{
+ "findings": [
+  {
+   "caveats": "Several agreements put the phase only in a redacted exhibit or SOW; some supply agreements skip a pilot phase entirely; counts are based on my reading and are approximate.",
+   "claim": "In this sample, most manufacturing and development-services agreements stage the start of the relationship through a technology transfer, qualification or validation phase (often PPQ or engineering batches) before commercial supply; going straight to commercial batches in a first manufacturing agreement is the exception.",
+   "counter_contract_ids": [
+    "C002",
+    "C025",
+    "C038",
+    "C045",
+    "C058",
+    "C090",
+    "C091",
+    "C126",
+    "C136",
+    "C137",
+    "C149",
+    "C160",
+    "C162",
+    "C166"
+   ],
+   "counter_count": 14,
+   "explanation": "The contracts themselves tie commercial pricing, volume obligations and sometimes regulatory filings to completed validation or PPQ. That is consistent with regulated manufacturing, where both the product and the site must be validated before commercial release; in my inference it protects the buyer's regulatory position as much as the supplier's capacity planning.",
+   "fields": [
+    "qualification_or_pilot_phase",
+    "ramp_up_period",
+    "acceptance_testing",
+    "contracted_quantity_or_capacity"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "For a first manufacturing deal, expect a validation/tech-transfer phase; negotiate its length, who pays for it, and exactly when commercial pricing and minimum volumes start.",
+   "quotes": [
+    {
+     "contract_id": "C004",
+     "quote": "During the First Round Validation, SK On shall place, and Solid Power will accept, binding Purchase Orders for the amount of Material necessary to complete the First Round Validation.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C033",
+     "quote": "Prior to commencement of PPQ Batches, Lonza and Vaxcyte shall agree to a process validation plan identifying the validation requirements of the Manufacturing Process.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C005",
+     "quote": "UPM, at its cost, shall be responsible for qualifying and Validating the Equipment as appropriate (including conducting installation, operational and performance qualification) per UPM\u2019s standard operating procedures.",
+     "check": "verified"
+    }
+   ],
+   "segment": "manufacturing and development services agreements",
+   "supporting_contract_ids": [
+    "C004",
+    "C005",
+    "C023",
+    "C033",
+    "C035",
+    "C046",
+    "C048",
+    "C050",
+    "C054",
+    "C055",
+    "C061",
+    "C062",
+    "C072",
+    "C079",
+    "C082",
+    "C085",
+    "C095",
+    "C101",
+    "C103",
+    "C124",
+    "C134",
+    "C135",
+    "C154",
+    "C164"
+   ],
+   "supporting_count": 24,
+   "test": "Among documents with type = manufacturing, compare the share where qualification_or_pilot_phase is not 'none' with the share in type = services or distribution.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 24
+   }
+  },
+  {
+   "caveats": "Only 5 agreements show an explicit Conditions Precedent section; some may hide conditions in exhibits; redaction may conceal them.",
+   "claim": "Explicit conditions precedent are rare in these first agreements: only five of the 167 contracts contain a Conditions Precedent section, and those tie commencement to regulatory approval, financing, execution of a related agreement, or customer credit support rather than to product performance.",
+   "counter_contract_ids": [
+    "C002",
+    "C004",
+    "C033",
+    "C046",
+    "C050",
+    "C103",
+    "C124",
+    "C164"
+   ],
+   "counter_count": 162,
+   "explanation": "Most agreements leave regulatory and financing gating to separate documents (the quality agreement, the purchase agreement, the PSA) or to representations and covenants, keeping the supply agreement usable even if a later approval slips. That is my inference from how often the agreement itself says it is conditioned on the related agreement rather than on the product.",
+   "fields": [
+    "conditions_precedent"
+   ],
+   "pattern_type": "absence",
+   "principal_takeaway": "If the deal depends on approval or financing, ask for an explicit condition-precedent structure with a long-stop date; otherwise expect the agreement to start on signing and rely on termination rights.",
+   "quotes": [
+    {
+     "contract_id": "C014",
+     "quote": "The entire Agreement (save for clauses 1, 4, 29 and 35 (\u201cSignature Date Provisions\u201d) which shall be of full force and effect from the Signature Date) is subject to fulfilment (or waiver, if applicable) of the following conditions precedent:",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C093",
+     "quote": "each Party\u2019s performance of its respective obligations under this Agreement are specifically conditioned on completion of the items listed below",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C082",
+     "quote": "The Company agrees that this Licence Order is conditional upon the Client\u2019s successful NASDAQ Up-Listing S-1 filing with the Securities and Exchange Commission (SEC) on or before 22 May 2023.",
+     "check": "verified"
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C014",
+    "C035",
+    "C082",
+    "C093",
+    "C139"
+   ],
+   "supporting_count": 5,
+   "test": "Share of contracts with conditions_precedent present, and whether the stated condition references regulatory approval, financing or another agreement.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 5
+   }
+  },
+  {
+   "caveats": "Some agreements have both a simple inspection right and formal testing; I classified by the dominant mechanism. Inspection periods are often redacted.",
+   "claim": "For deliveries, a simple inspection-and-rejection right with deemed acceptance is the norm: at least fifteen agreements require the buyer to object within a stated period (commonly 10-60 days) or the delivery is accepted, while about six use formal acceptance tests with pre-agreed criteria.",
+   "counter_contract_ids": [
+    "C027",
+    "C033",
+    "C039",
+    "C063",
+    "C135",
+    "C161"
+   ],
+   "counter_count": 6,
+   "explanation": "Deemed acceptance is a standard commercial device: it forces timely rejection and lets the supplier invoice. Formal acceptance tests appear where the buyer has a regulatory or engineering stake in the output (pharma/biotech manufacturing, data-center commissioning, construction), as the contracts' acceptance criteria and certificates show.",
+   "fields": [
+    "acceptance_testing",
+    "inspection_rejection_period",
+    "deemed_acceptance"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Negotiate the inspection period and a latent-defect carve-out; otherwise silence after delivery is acceptance.",
+   "quotes": [
+    {
+     "contract_id": "C002",
+     "quote": "If no claim is made by SpinCo within the timeframes set forth in this Section 7.2, the Product shall be deemed accepted by SpinCo notwithstanding any Nonconformance.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C027",
+     "quote": "The Parties shall within 10 Business Days jointly test, evaluate, review, and check the quantity and quality of the Computing Services and Cloud Infrastructure for the compliance with all Technical Requirements",
+     "check": "verified"
+    }
+   ],
+   "segment": "supply and services agreements",
+   "supporting_contract_ids": [
+    "C002",
+    "C005",
+    "C023",
+    "C034",
+    "C036",
+    "C038",
+    "C042",
+    "C050",
+    "C055",
+    "C059",
+    "C102",
+    "C103",
+    "C134",
+    "C162"
+   ],
+   "supporting_count": 15,
+   "test": "Share of contracts with deemed_acceptance = true; distribution of inspection_rejection_period; presence of acceptance_testing criteria.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 14
+   }
+  },
+  {
+   "caveats": "Many agreements have no forecast at all; binding windows are often redacted; some agreements make different months binding for different products.",
+   "claim": "Where forecasts are used, the short-term portion is usually binding (typically 2 weeks to 6 months) while the rest is non-binding, and the binding obligation sits almost entirely on the buyer; only a few agreements make the forecast non-binding for both parties.",
+   "counter_contract_ids": [
+    "C004",
+    "C033",
+    "C063",
+    "C085"
+   ],
+   "counter_count": 4,
+   "explanation": "A firm short horizon lets the supplier commit materials and capacity while limiting the buyer's exposure. The contracts show the buyer committed for the firm window while the supplier's obligations remain subject to capacity limits and 'commercially reasonable efforts', which supports the inference that the firm window is a risk-allocation device rather than a mutual commitment.",
+   "fields": [
+    "forecast_binding_type",
+    "binding_forecast_period",
+    "forecast_horizon",
+    "volume_commitment_type"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "If you must give a binding forecast, keep it as short as the supplier's real lead time justifies and ask for supplier capacity commitments over the same window.",
+   "quotes": [
+    {
+     "contract_id": "C005",
+     "quote": "the first three (3) months of each such forecast will be binding on Madrigal and the remaining nine (9) months of each such forecast shall be non-binding",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C046",
+     "quote": "Viking hereby agrees to order or have its Authorized Purchasers order the amounts forecasted for [...***...] in the [...***...] of the Forecast (\u201cBinding Forecast\u201d)",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C002",
+     "quote": "each Yearly Base Forecast submitted by SpinCo pursuant to Section 3.1(b) shall include at least such units of each Product SKU as follows (each, a \u201cPurchase Commitment\u201d):",
+     "check": "verified"
+    }
+   ],
+   "segment": "manufacturing and supply agreements that use forecasts",
+   "supporting_contract_ids": [
+    "C002",
+    "C005",
+    "C023",
+    "C035",
+    "C046",
+    "C048",
+    "C055",
+    "C062",
+    "C072",
+    "C092",
+    "C103",
+    "C134",
+    "C136",
+    "C154",
+    "C160",
+    "C161",
+    "C166"
+   ],
+   "supporting_count": 17,
+   "test": "Among contracts with a forecast, share with forecast_binding_type = 'binding' vs 'non-binding', and which party bears the shortfall.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 17
+   }
+  },
+  {
+   "caveats": "Termination rights may be split (one party only) and are sometimes buried in Schedules; the classification is approximate.",
+   "claim": "Termination for convenience is common in services, SaaS, consulting and workspace agreements (typically 30-90 days' notice) but is usually absent or heavily restricted in supply, manufacturing, distribution and infrastructure agreements; where a supply agreement allows it, a termination fee or take-or-pay consequence usually follows.",
+   "counter_contract_ids": [
+    "C001",
+    "C002",
+    "C003",
+    "C010",
+    "C014",
+    "C018",
+    "C023",
+    "C025",
+    "C029",
+    "C031",
+    "C032",
+    "C034",
+    "C035",
+    "C036",
+    "C037",
+    "C038",
+    "C039",
+    "C040",
+    "C042",
+    "C043",
+    "C044",
+    "C045",
+    "C046",
+    "C047",
+    "C048",
+    "C049",
+    "C050",
+    "C051",
+    "C053",
+    "C054",
+    "C055",
+    "C056",
+    "C057",
+    "C058",
+    "C059",
+    "C060",
+    "C061",
+    "C062",
+    "C063",
+    "C064",
+    "C066",
+    "C067",
+    "C068",
+    "C069",
+    "C070",
+    "C071",
+    "C072",
+    "C073",
+    "C074",
+    "C075",
+    "C076",
+    "C078",
+    "C080",
+    "C081",
+    "C082",
+    "C083",
+    "C084",
+    "C085",
+    "C086",
+    "C087",
+    "C088",
+    "C090",
+    "C091",
+    "C092",
+    "C093",
+    "C094",
+    "C095",
+    "C096",
+    "C097",
+    "C098",
+    "C099",
+    "C100",
+    "C101",
+    "C102",
+    "C104",
+    "C105",
+    "C106",
+    "C107",
+    "C108",
+    "C109",
+    "C111",
+    "C112",
+    "C113",
+    "C114",
+    "C115",
+    "C116",
+    "C117",
+    "C118",
+    "C120",
+    "C121",
+    "C122",
+    "C124",
+    "C125",
+    "C126",
+    "C127",
+    "C129",
+    "C130",
+    "C131",
+    "C132",
+    "C133",
+    "C134",
+    "C135",
+    "C136",
+    "C137",
+    "C138",
+    "C140",
+    "C141",
+    "C142",
+    "C143",
+    "C144",
+    "C146",
+    "C147",
+    "C148",
+    "C149",
+    "C151",
+    "C152",
+    "C153",
+    "C154",
+    "C155",
+    "C156",
+    "C159",
+    "C160",
+    "C161",
+    "C162",
+    "C164",
+    "C165",
+    "C166",
+    "C167"
+   ],
+   "counter_count": 141,
+   "explanation": "Services can be wound down and re-sourced, while supply agreements involve reserved capacity and materials, so the supplier protects itself with committed volumes or fees. The supply agreements that do permit convenience termination show exactly that trade: a minimum notice, a payment or a take-or-pay tail.",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days",
+    "termination_fee",
+    "termination_payment_basis"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "Before signing a supply deal, ask for a convenience exit with a defined fee; in services, check the notice period and whether fees for the wind-down period are due.",
+   "quotes": [
+    {
+     "contract_id": "C012",
+     "quote": "This Agreement may be terminated by written notice from either Party (a) immediately upon written notice for cause, (b) without cause on thirty (30) days\u2019 written notice, or (c) at the conclusion of the final Project.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C027",
+     "quote": "The Customer acknowledges that it has no right to terminate this Service Order during the first thirty-six (36) months of the Service Order Initial Term (Minimum Term) other than in accordance with clause 22.2 of the MSA.",
+     "check": "verified"
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C005",
+    "C008",
+    "C012",
+    "C021",
+    "C022",
+    "C024",
+    "C027",
+    "C030",
+    "C033",
+    "C041",
+    "C052",
+    "C065",
+    "C077",
+    "C079",
+    "C089",
+    "C103",
+    "C110",
+    "C119",
+    "C123",
+    "C128",
+    "C139",
+    "C145",
+    "C150",
+    "C157",
+    "C158",
+    "C163"
+   ],
+   "supporting_count": 26,
+   "test": "Share of contracts with termination_for_convenience present, by type (services vs supply/manufacturing).",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 26
+   }
+  },
+  {
+   "caveats": "Renewal terms are often in schedules or the Order; some agreements say 'may be renewed' rather than automatically renew, which I counted as no automatic renewal.",
+   "claim": "Automatic renewal with a non-renewal notice window is the usual way short-term agreements continue: at least twenty agreements renew automatically unless a party gives 30-180 days' notice, while long supply and patent-based agreements usually have no renewal mechanism at all.",
+   "counter_contract_ids": [
+    "C002",
+    "C004",
+    "C012",
+    "C022",
+    "C024",
+    "C028",
+    "C030",
+    "C031",
+    "C035",
+    "C037",
+    "C043",
+    "C047",
+    "C052",
+    "C056",
+    "C058",
+    "C060",
+    "C061",
+    "C064",
+    "C067",
+    "C068",
+    "C069",
+    "C071",
+    "C073",
+    "C074",
+    "C076",
+    "C077",
+    "C084",
+    "C094",
+    "C097",
+    "C100",
+    "C101",
+    "C104",
+    "C107",
+    "C108",
+    "C109",
+    "C112",
+    "C114",
+    "C115",
+    "C119",
+    "C123",
+    "C124",
+    "C125",
+    "C127",
+    "C129",
+    "C130",
+    "C131",
+    "C132",
+    "C135",
+    "C136",
+    "C137",
+    "C140",
+    "C141",
+    "C142",
+    "C143",
+    "C144",
+    "C147",
+    "C149",
+    "C151",
+    "C155",
+    "C158",
+    "C161",
+    "C162",
+    "C164",
+    "C165",
+    "C167"
+   ],
+   "counter_count": 65,
+   "explanation": "Automatic renewal with a notice window suits relationships that are expected to continue but need a clean exit date, and the notice window protects the planning of both parties. Patent-based and capital-intensive agreements instead run to a defined expiry or until the last patent, which makes renewal unnecessary.",
+   "fields": [
+    "renewal_mechanism",
+    "non_renewal_notice_days",
+    "renewal_term_length",
+    "initial_term_length"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Diarize the non-renewal deadline as soon as the agreement is signed; a missed window can lock you into another full term.",
+   "quotes": [
+    {
+     "contract_id": "C001",
+     "quote": "Thereafter, the Agreement will automatically renew for successive one-year periods unless either Party provides written notice of its intent not to renew at least twelve (12) months prior to the expiration of the then-current term.",
+     "check": "verified"
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C001",
+    "C005",
+    "C020",
+    "C025",
+    "C041",
+    "C047",
+    "C050",
+    "C053",
+    "C078",
+    "C086",
+    "C091",
+    "C098",
+    "C102",
+    "C105",
+    "C106",
+    "C113",
+    "C117",
+    "C118",
+    "C121",
+    "C126",
+    "C134",
+    "C138",
+    "C145",
+    "C146",
+    "C148",
+    "C153",
+    "C154",
+    "C156",
+    "C159",
+    "C160",
+    "C163",
+    "C166"
+   ],
+   "supporting_count": 32,
+   "test": "Share of contracts with renewal_mechanism = automatic vs none, and distribution of non_renewal_notice_days.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 32
+   }
+  },
+  {
+   "caveats": "Only about 15 contracts grant exclusivity clearly; some are exclusive as to one party only; minimums may be in an exhibit that is redacted.",
+   "claim": "Where distribution or supply agreements grant exclusivity at the outset, it is usually conditioned on minimum purchases, sales targets or annual minimums: at least thirteen of the roughly fifteen agreements that grant exclusivity also contain such a minimum.",
+   "counter_contract_ids": [
+    "C047",
+    "C109"
+   ],
+   "counter_count": 2,
+   "explanation": "Exclusivity is the supplier's or distributor's most valuable concession, so it is exchanged for a volume or revenue floor; the contracts show the exclusivity converting to non-exclusive or terminating if the floor is missed.",
+   "fields": [
+    "exclusivity",
+    "minimum_commitment_amount",
+    "volume_commitment_type"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you are offered exclusivity, find the minimum that supports it and negotiate a cure or step-down before losing exclusivity outright.",
+   "quotes": [
+    {
+     "contract_id": "C084",
+     "quote": "Such grant Is expressly contingent upon Distributor maintaining compliance with minimum purchase requirements specified In Schedule 1.2.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C058",
+     "quote": "During the Term of this Agreement, Client hereby appoints Cardinal Health to act as Client\u2019s sole and exclusive distributor of Products within the Territory.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C078",
+     "quote": "Failure to meet any of the annual minimums shall be deemed to be a material breach of this Agreement, unless the Net Sales across all of Client\u2019s Venues in the aggregate is equivalent.",
+     "check": "verified"
+    }
+   ],
+   "segment": "distribution and supply agreements that grant exclusivity",
+   "supporting_contract_ids": [
+    "C010",
+    "C025",
+    "C035",
+    "C056",
+    "C058",
+    "C060",
+    "C078",
+    "C084",
+    "C107",
+    "C115",
+    "C124",
+    "C160",
+    "C166"
+   ],
+   "supporting_count": 13,
+   "test": "Among contracts with exclusivity = exclusive, share with minimum_commitment_amount present, vs non-exclusive.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 13
+   }
+  },
+  {
+   "caveats": "Many hosting agreements are redacted; I count only contracts where the deposit term is visible. Data-center and hardware deals are a small subset.",
+   "claim": "Upfront deposits or prepayments are common in hosting/colocation and hardware purchase agreements (often one month of fees or a percentage of the order), but uncommon in pharmaceutical manufacturing services, where milestone and capacity fees take their place.",
+   "counter_contract_ids": [
+    "C002",
+    "C004",
+    "C005",
+    "C023",
+    "C033",
+    "C046",
+    "C048",
+    "C050",
+    "C054",
+    "C055",
+    "C062",
+    "C072",
+    "C085",
+    "C103",
+    "C124",
+    "C134",
+    "C135",
+    "C136",
+    "C154",
+    "C164",
+    "C166"
+   ],
+   "counter_count": 21,
+   "explanation": "Hosting and hardware involve the provider tying up power, space or inventory before any revenue, so a deposit is expected; pharma manufacturing instead recovers its investment through batch prices and one-off capacity or technology fees, which the contracts show in their payment schedules.",
+   "fields": [
+    "prepayment_or_deposit",
+    "payment_terms_days",
+    "upfront_or_reservation_fee"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "In hosting or hardware deals, treat the deposit as negotiable security: ask for it to be reduced by performance and returned with interest on early termination.",
+   "quotes": [
+    {
+     "contract_id": "C113",
+     "quote": "On the MSA Date, Customer shall deliver to Provider a cash security deposit in an amount equal to [***] months of the then current Recurring Service Charges, which is Five Million Six Hundred Thousand Dollars ($5,600,000) (the \u201cSecurity Deposit\u201d).",
+     "check": "reattributed from C027"
+    },
+    {
+     "contract_id": "C083",
+     "quote": "The Buyer shall pay 60% Down payment to the Seller for cach batch of supply 5 months earlier and 40% balance payment Twenty (20) days before delivery.",
+     "check": "reattributed from C071"
+    },
+    {
+     "contract_id": "C156",
+     "quote": "Buyer shall submit to Seller a deposit in an amount equal to fifty percent (50%) of all amounts submitted per Purchase Order at the time the Purchase Order is delivered to Seller.",
+     "check": "verified"
+    }
+   ],
+   "segment": "hosting, colocation and hardware purchase vs pharma manufacturing",
+   "supporting_contract_ids": [
+    "C009",
+    "C027",
+    "C071",
+    "C113",
+    "C127",
+    "C129",
+    "C156"
+   ],
+   "supporting_count": 7,
+   "test": "Share with prepayment_or_deposit present, by type (services/supply) and by industry (data center vs pharmaceuticals).",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "Capacity terms are often described in schedules or orders that are redacted; the categorization between 'capacity reservation' and 'minimum volume' is sometimes blurry.",
+   "claim": "A notable subset of manufacturing and infrastructure agreements secures the start of the relationship with a capacity or suite reservation fee rather than a volume commitment; these fees are often credited against later service fees.",
+   "counter_contract_ids": [
+    "C002",
+    "C005",
+    "C023",
+    "C046",
+    "C048",
+    "C050",
+    "C054",
+    "C055",
+    "C062",
+    "C072",
+    "C085",
+    "C124",
+    "C135",
+    "C136",
+    "C154",
+    "C164"
+   ],
+   "counter_count": 16,
+   "explanation": "Reserving dedicated capacity protects the buyer from allocation risk and gives the supplier predictable revenue; the fee mechanism appears where the buyer wants exclusivity of a line or suite without committing to full output immediately.",
+   "fields": [
+    "contracted_quantity_or_capacity",
+    "ramp_up_period",
+    "upfront_or_reservation_fee",
+    "minimum_commitment_amount"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "If you cannot commit to volume yet, negotiate reserved capacity with a fee credited against future batches and a right to release unused capacity.",
+   "quotes": [
+    {
+     "contract_id": "C134",
+     "quote": "WUXI BIOLOGICS shall reserve the MFG 6.2 Facility to exclusively manufacture API for AMICUS and not for the use of any other customer in exchange for an annual \u201cSuite Reservation Fee\u201d",
+     "check": "verified"
+    }
+   ],
+   "segment": "manufacturing and infrastructure agreements",
+   "supporting_contract_ids": [
+    "C027",
+    "C033",
+    "C093",
+    "C103",
+    "C129",
+    "C134",
+    "C140"
+   ],
+   "supporting_count": 7,
+   "test": "Share with Capacity Reservation, Suite Fee, or Minimum Power Commitment terms present.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "SLA documents are sometimes separate exhibits that are not fully reproduced; I count only where the text is visible.",
+   "claim": "Where service levels with credits are agreed, credits are usually capped as a share of monthly fees and expressly made the customer's sole remedy, with planned maintenance, force majeure and customer-caused failures excluded.",
+   "counter_contract_ids": [
+    "C002",
+    "C004",
+    "C005",
+    "C023",
+    "C033",
+    "C046",
+    "C048",
+    "C050",
+    "C054",
+    "C055",
+    "C062",
+    "C072",
+    "C085",
+    "C103",
+    "C124",
+    "C134",
+    "C135",
+    "C136",
+    "C154",
+    "C164",
+    "C166"
+   ],
+   "counter_count": 21,
+   "explanation": "Credits are designed to be a commercial remedy that does not expose the provider to open-ended damages; the SLA exclusions track events the provider cannot control. The contracts in this sample that lack an SLA rely instead on warranty replacement, batch rejection and termination.",
+   "fields": [
+    "service_level_terms",
+    "liquidated_damages"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Treat SLA credits as a floor, not the remedy: keep warranty, replacement and termination rights outside the SLA's sole-remedy clause.",
+   "quotes": [
+    {
+     "contract_id": "C065",
+     "quote": "the Credits provided under this Exhibit F, subject to the Monthly Credit Cap, constitute Customer\u2019s sole and exclusive remedy, and Boost Run\u2019s sole and exclusive obligation, with respect to any failure to meet the SLA Metric.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C017",
+     "quote": "The remedies set out in this Schedule 4 in respect of an Incident shall be the Client\u2019s sole remedy for any Incident",
+     "check": "reattributed from C027"
+    }
+   ],
+   "segment": "agreements with service levels",
+   "supporting_contract_ids": [
+    "C008",
+    "C017",
+    "C027",
+    "C064",
+    "C065",
+    "C102",
+    "C113",
+    "C140",
+    "C148"
+   ],
+   "supporting_count": 9,
+   "test": "Share with service_level_terms present; within those, share where credits are the sole remedy.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 9
+   }
+  },
+  {
+   "caveats": "Warranty periods are sometimes redacted or in exhibits; some products carry a shelf-life-based warranty instead of a fixed period.",
+   "claim": "Warranties most often run for 12 months from delivery or acceptance (or to product expiry for disposables), with the remedy limited to repair or replacement; 6-month and 10-year periods exist but are rare.",
+   "counter_contract_ids": [
+    "C058",
+    "C122",
+    "C140",
+    "C007",
+    "C023"
+   ],
+   "counter_count": 5,
+   "explanation": "Twelve months matches the typical manufacturing-defect discovery window and the buyer's own customer warranty; longer warranties are offered only for structural or installed work (e.g. roof penetrations), where failures are catastrophic and latent.",
+   "fields": [
+    "warranty_period",
+    "warranty_remedy",
+    "warranty_remedy_exclusive"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Check when the warranty clock starts (delivery vs acceptance) and insist that latent defects and rejected batches are not cut off.",
+   "quotes": [
+    {
+     "contract_id": "C156",
+     "quote": "Seller warrants to Buyer for the period starting at the time of delivery of the Products and continuing for one (1) year thereafter",
+     "check": "reattributed from C136"
+    },
+    {
+     "contract_id": "C140",
+     "quote": "Installer warrants, with respect to each System during the ten (10) years after the System Activation Date or any longer period required by Applicable Law (the \u201cWorkmanship Warranty Period\u201d)",
+     "check": "verified"
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C005",
+    "C030",
+    "C034",
+    "C046",
+    "C048",
+    "C050",
+    "C055",
+    "C136",
+    "C149",
+    "C161",
+    "C164"
+   ],
+   "supporting_count": 11,
+   "test": "Distribution of warranty_period values; share with warranty_remedy_exclusive = true.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 11
+   }
+  },
+  {
+   "caveats": "The Quality Agreement itself is usually omitted or an attachment, so I can only observe the reference and the conflict rule.",
+   "claim": "First agreements are usually one of a set of documents signed together (license, quality agreement, pharmacovigilance, supply, TSA, purchase agreement), and they commonly say that quality matters go to the quality agreement and safety matters to the pharmacovigilance agreement.",
+   "counter_contract_ids": [
+    "C001",
+    "C002",
+    "C003",
+    "C004",
+    "C006",
+    "C008",
+    "C009",
+    "C010",
+    "C011",
+    "C012",
+    "C013",
+    "C014",
+    "C015",
+    "C016",
+    "C017",
+    "C018",
+    "C020",
+    "C021",
+    "C022",
+    "C024",
+    "C025",
+    "C026",
+    "C027",
+    "C028",
+    "C029",
+    "C030",
+    "C031",
+    "C032",
+    "C034",
+    "C036",
+    "C037",
+    "C039",
+    "C040",
+    "C041",
+    "C042",
+    "C043",
+    "C044",
+    "C045",
+    "C047",
+    "C049",
+    "C051",
+    "C052",
+    "C053",
+    "C056",
+    "C057",
+    "C059",
+    "C060",
+    "C063",
+    "C064",
+    "C065",
+    "C066",
+    "C067",
+    "C068",
+    "C069",
+    "C070",
+    "C071",
+    "C073",
+    "C074",
+    "C075",
+    "C076",
+    "C077",
+    "C078",
+    "C080",
+    "C081",
+    "C083",
+    "C084",
+    "C086",
+    "C087",
+    "C088",
+    "C089",
+    "C091",
+    "C092",
+    "C093",
+    "C094",
+    "C096",
+    "C097",
+    "C099",
+    "C100",
+    "C102",
+    "C104",
+    "C105",
+    "C106",
+    "C109",
+    "C110",
+    "C111",
+    "C112",
+    "C113",
+    "C114",
+    "C116",
+    "C117",
+    "C118",
+    "C120",
+    "C121",
+    "C125",
+    "C127",
+    "C129",
+    "C130",
+    "C131",
+    "C132",
+    "C133",
+    "C137",
+    "C138",
+    "C139",
+    "C141",
+    "C142",
+    "C143",
+    "C144",
+    "C145",
+    "C146",
+    "C147",
+    "C148",
+    "C150",
+    "C151",
+    "C152",
+    "C153",
+    "C155",
+    "C156",
+    "C158",
+    "C159",
+    "C160",
+    "C163",
+    "C165",
+    "C167"
+   ],
+   "counter_count": 142,
+   "explanation": "Quality and safety obligations are highly specialized and often need to be held by different legal entities or updated independently, so the commercial agreement points to a separate quality document rather than reproducing it.",
+   "fields": [
+    "quality_agreement_reference",
+    "data_protection",
+    "responsible_sourcing_esg"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Ask for the quality and pharmacovigilance agreements before signing and read the conflict rule: it determines which document wins when they disagree.",
+   "quotes": [
+    {
+     "contract_id": "C005",
+     "quote": "The Parties shall enter into a Quality Agreement with respect to the Manufacture of Drug Product within three (3) months of the Effective Date, but in any event prior to the Manufacture of Drug Product for commercial purposes.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C126",
+     "quote": "The Parties (or their respective Affiliates) will execute a pharmacovigilance agreement (the \u201cPharmacovigilance Agreement\u201d) prior to the initiation of clinical activities under the Study, but in any event within [***] days after the Effective Date",
+     "check": "verified"
+    }
+   ],
+   "segment": "pharmaceutical, biotech and medical-device agreements",
+   "supporting_contract_ids": [
+    "C005",
+    "C007",
+    "C019",
+    "C023",
+    "C033",
+    "C046",
+    "C048",
+    "C050",
+    "C054",
+    "C055",
+    "C058",
+    "C061",
+    "C062",
+    "C072",
+    "C085",
+    "C090",
+    "C098",
+    "C103",
+    "C108",
+    "C115",
+    "C119",
+    "C122",
+    "C124",
+    "C126",
+    "C128",
+    "C134",
+    "C135",
+    "C149",
+    "C154",
+    "C161",
+    "C162",
+    "C164",
+    "C166"
+   ],
+   "supporting_count": 33,
+   "test": "Share of contracts with quality_agreement_reference present, and whether they state a conflict rule.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 33
+   }
+  },
+  {
+   "caveats": "Many agreements are redacted as to price, so I can only say that no trial price is visible; the absence may be a redaction effect rather than a real commercial choice.",
+   "claim": "Start-of-relationship economics are more often upfront or milestone payments (licensing, development and manufacturing) than introductory discounts; only one agreement in the sample shows a distinct validation-phase unit price.",
+   "counter_contract_ids": [
+    "C004"
+   ],
+   "counter_count": 1,
+   "explanation": "The contracts show that suppliers price validation work through one-off fees, capacity fees or full-rate batches rather than discounts, because the work is bespoke and consumes capacity. The one trial price appears in a supply agreement where the validation volumes are small and the buyer is already committed to the product.",
+   "fields": [
+    "upfront_or_reservation_fee",
+    "milestone_payments",
+    "unit_price_or_rate"
+   ],
+   "pattern_type": "absence",
+   "principal_takeaway": "Do not assume the first batches will be cheaper; ask explicitly for validation pricing or a credit if they are not commercially usable.",
+   "quotes": [
+    {
+     "contract_id": "C004",
+     "quote": "Notwithstanding anything herein to the contrary, the price of Material during the First Round Validation will be [* * *] per kilogram.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C124",
+     "quote": "Yarrow shall pay to GenSci a one-time, non-refundable and non-creditable payment of seventy million Dollars ($70,000,000).",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C035",
+     "quote": "Buyer shall pay to Seller within [***] of the Effective Date a one-time, non-refundable payment of Four Million United States Dollars (US$4,000,000.00) (the \u201cExclusivity Fee\u201d).",
+     "check": "verified"
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C005",
+    "C023",
+    "C035",
+    "C046",
+    "C071",
+    "C124",
+    "C134",
+    "C135",
+    "C143",
+    "C158",
+    "C160"
+   ],
+   "supporting_count": 11,
+   "test": "Among contracts with unit prices visible, compare first-period price with later price; count distinct validation-phase prices.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 11
+   }
+  },
+  {
+   "caveats": "Only about nine TSAs are in the sample; the standard is sometimes defined by reference to the prior 12 months, which I cannot verify from the documents alone.",
+   "claim": "In the transition services agreements, the provider's standard is 'same scope and service level as before the separation', the recipient must work to migrate, and the initial term is short (often six to twelve months) with extensions at a price premium.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "These agreements are designed to be transitional: the provider is not in the business of serving third parties, and the recipient needs time to build or source replacement services. The extension premium and the migration obligation are the mechanisms that push the recipient toward exit.",
+   "fields": [
+    "performance_standard",
+    "transition_assistance",
+    "initial_term_length",
+    "service_level_terms"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "If you are the recipient, map the exit early: extensions get expensive and the provider may stop offering them; if you are the provider, insist on migration obligations and limits on extensions.",
+   "quotes": [
+    {
+     "contract_id": "C150",
+     "quote": "the initial Term for any such Service shall not exceed two (2) years from the Closing Date (each, an \u201cExpiration Date\u201d) unless terminated earlier as otherwise provided in Section 4.02.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C145",
+     "quote": "in no event will the Applicable End Date be later than two (2) years after the Separation Date.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C006",
+     "quote": "the Service Recipient may extend the provision of a Service beyond the Initial Term for up to the relevant Optional Extension Term by giving written notice prior to the end of the Initial Term",
+     "check": "verified"
+    }
+   ],
+   "segment": "transition services agreements",
+   "supporting_contract_ids": [
+    "C006",
+    "C015",
+    "C019",
+    "C099",
+    "C111",
+    "C117",
+    "C139",
+    "C145",
+    "C150"
+   ],
+   "supporting_count": 9,
+   "test": "Among TSAs, share with an extension premium and a stated maximum term.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 9
+   }
+  },
+  {
+   "caveats": "Assignment clauses are sometimes short or in a Schedule; I count only clear change-of-control references.",
+   "claim": "Change-of-control and assignment restrictions are common in longer supply, distribution and licensing agreements, often giving the non-assigning party a termination right or requiring a guarantee.",
+   "counter_contract_ids": [
+    "C004",
+    "C005",
+    "C012",
+    "C013",
+    "C020",
+    "C022",
+    "C024",
+    "C028",
+    "C030",
+    "C031",
+    "C032",
+    "C037",
+    "C040",
+    "C041",
+    "C043",
+    "C044",
+    "C047",
+    "C049",
+    "C052",
+    "C053",
+    "C057",
+    "C058",
+    "C059",
+    "C060",
+    "C061",
+    "C065",
+    "C066",
+    "C067",
+    "C068",
+    "C069",
+    "C071",
+    "C073",
+    "C074",
+    "C075",
+    "C076",
+    "C077",
+    "C079",
+    "C080",
+    "C081",
+    "C082",
+    "C083",
+    "C084",
+    "C086",
+    "C087",
+    "C088",
+    "C089",
+    "C091",
+    "C093",
+    "C094",
+    "C096",
+    "C097",
+    "C099",
+    "C101",
+    "C103",
+    "C104",
+    "C105",
+    "C106",
+    "C107",
+    "C109",
+    "C111",
+    "C112",
+    "C113",
+    "C114",
+    "C115",
+    "C116",
+    "C118",
+    "C119",
+    "C120",
+    "C121",
+    "C122",
+    "C123",
+    "C125",
+    "C126",
+    "C127",
+    "C129",
+    "C130",
+    "C131",
+    "C132",
+    "C135",
+    "C136",
+    "C137",
+    "C139",
+    "C140",
+    "C141",
+    "C142",
+    "C143",
+    "C144",
+    "C145",
+    "C146",
+    "C147",
+    "C148",
+    "C149",
+    "C151",
+    "C152",
+    "C153",
+    "C154",
+    "C155",
+    "C156",
+    "C157",
+    "C158",
+    "C160",
+    "C161",
+    "C163",
+    "C164",
+    "C165",
+    "C167"
+   ],
+   "counter_count": 108,
+   "explanation": "A change of control can substitute a new owner for a party the other side chose to deal with, so the contracts preserve an exit when ownership changes. The frequency increases with the length and strategic importance of the agreement.",
+   "fields": [
+    "change_of_control",
+    "assignment_restriction"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Check whether a change of control of your counterparty (or of you) triggers a termination right, and negotiate a carve-out for internal reorganizations and financing assignments.",
+   "quotes": [
+    {
+     "contract_id": "C050",
+     "quote": "BD will have the right to terminate this Agreement in response to the consummation of the Change of Control by SpinCo",
+     "check": "verified"
+    }
+   ],
+   "segment": "longer supply, distribution and licensing agreements",
+   "supporting_contract_ids": [
+    "C002",
+    "C027",
+    "C039",
+    "C045",
+    "C046",
+    "C050",
+    "C056",
+    "C085",
+    "C092",
+    "C100",
+    "C102",
+    "C108",
+    "C110",
+    "C124",
+    "C133",
+    "C134",
+    "C150",
+    "C162",
+    "C166"
+   ],
+   "supporting_count": 19,
+   "test": "Share of contracts with change_of_control terms present.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 19
+   }
+  },
+  {
+   "caveats": "Some commitments are mutual in form but practically one-sided because the supplier's obligation is capacity-limited; redaction hides exact volumes.",
+   "claim": "Where volume commitments exist, they are almost always on the buyer: the buyer commits to a binding forecast, minimum quantity or take-or-pay, while the supplier's obligation is limited by capacity, 'commercially reasonable efforts' or a maximum purchase cap.",
+   "counter_contract_ids": [
+    "C004",
+    "C027",
+    "C033",
+    "C063",
+    "C085",
+    "C140"
+   ],
+   "counter_count": 6,
+   "explanation": "The supplier needs visibility to buy materials and reserve capacity; the buyer absorbs the downside because it controls demand. The contracts show the supplier's side hedged by capacity and allocation clauses, so the commitment is not symmetric.",
+   "fields": [
+    "minimum_commitment_amount",
+    "volume_commitment_type",
+    "shortfall_consequence",
+    "contracted_quantity_or_capacity"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "If you give a binding volume, ask for a corresponding capacity guarantee, a cure period, and a credit for any batch the supplier fails to deliver.",
+   "quotes": [
+    {
+     "contract_id": "C118",
+     "quote": "Seller shall sell, and Purchaser shall purchase, on a take-or-pay basis, subject to the terms, conditions and requirements of this Agreement, for each Contract Year transpiring during the Term, the Coke Supply and Purchase Obligation",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C029",
+     "quote": "Buyer\u2019s Take or Pay Obligation for each Contract Year shall be the sum of Buyer\u2019s Monthly Purchase Obligations for each month of that Contract Year.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C166",
+     "quote": "During the first three (3) Contract Years, the Recipient shall source all its requirements of Existing ECUs which are covered by Existing ECU Programs exclusively from the Supplier.",
+     "check": "verified"
+    }
+   ],
+   "segment": "supply, manufacturing and distribution agreements with volume commitments",
+   "supporting_contract_ids": [
+    "C002",
+    "C005",
+    "C023",
+    "C029",
+    "C042",
+    "C046",
+    "C048",
+    "C080",
+    "C103",
+    "C118",
+    "C127",
+    "C134",
+    "C136",
+    "C154",
+    "C160",
+    "C166"
+   ],
+   "supporting_count": 16,
+   "test": "Among contracts with a volume commitment, share where the commitment holder is the buyer vs the supplier vs mutual.",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 16
+   }
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C149"
+   ],
+   "definition": "Technology escrow: a third party (NCC Group) holds the supplier's manufacturing deposit materials (device master record, 510(k) file, design history file) and releases them to the customer on defined defaults, with a license to manufacture on release.",
+   "term": "Deposit Materials / escrow release"
+  },
+  {
+   "contract_ids": [
+    "C039"
+   ],
+   "definition": "Lender step-in rights: the buyer's lenders may cure the contractor's default or cause a substitute contractor to assume the contractor's obligations before the buyer may terminate.",
+   "term": "Step-In Rights / Step-In Party"
+  },
+  {
+   "contract_ids": [
+    "C140"
+   ],
+   "definition": "Ramp incentive payment: a bonus paid if the installer achieves a minimum number of System Activations within a defined initial period.",
+   "term": "Ramp Incentive Payment"
+  },
+  {
+   "contract_ids": [
+    "C119"
+   ],
+   "definition": "Key employee mechanism: a named employee must be dedicated to the project for a stated share of time; if unavailable, the customer has fee and termination consequences.",
+   "term": "Key Employee / Key Employee Fee / Key Employee Notice"
+  },
+  {
+   "contract_ids": [
+    "C129"
+   ],
+   "definition": "Minimum power commitment: a take-or-pay commitment to electrical power under the supplier's power purchase agreement, which can consume the buyer's contracted capacity during voluntary power-off.",
+   "term": "Minimum Power Commitment"
+  },
+  {
+   "contract_ids": [
+    "C153"
+   ],
+   "definition": "Customer usage profile: a minimum balance, withdrawal pattern and custody configuration that the customer must maintain for its custody pricing, with service suspension or re-pricing if it falls below.",
+   "term": "Customer Usage Profile"
+  },
+  {
+   "contract_ids": [
+    "C159"
+   ],
+   "definition": "Prospective abandonment of incidental assets: at each share creation, the fund is deemed to abandon forks and airdrops immediately before the creation unless it has taken an affirmative action to acquire them.",
+   "term": "Prospective Abandonment / Incidental Assets"
+  },
+  {
+   "contract_ids": [
+    "C149"
+   ],
+   "definition": "Right to purchase window: after a supplier default, the customer may buy the supplier's components and raw materials from the supplier's vendors for a defined period.",
+   "term": "Right to Purchase Window"
+  },
+  {
+   "contract_ids": [
+    "C145"
+   ],
+   "definition": "Exit plans: a contractual obligation to develop, finalize and execute a detailed plan for exiting each service, subject to the provider's consent.",
+   "term": "Exit Plans"
+  }
+ ],
+ "notes": "This analysis covers the 167 SEC-filed contracts in the corpus. Many of them are not literally first agreements (there are transition services agreements, statements of work, amendments and side agreements), and the 'relationship' grouping only covers part of the corpus, so the findings should be read as patterns across what was filed rather than a census of first deals. Filings are inherently selected: they are documents a public company chose or was required to file, and they skew toward larger or strategically important contracts. Redactions ([***]) hide prices, volumes, time periods and some obligations, so several proportions are lower bounds. The filer_role heuristic is marked 'unclear' for many contracts and is not used in any finding. Contract type and industry classifications come from an earlier classification and are imperfect. Counts are based on my reading of the documents and are approximate, not programmatic extractions. Where a finding concerns a small segment, the counts are small and should be treated as indicative. No finding is based on general market knowledge; each is tied to the cited contracts.",
+ "null_results": [
+  {
+   "looked_for": "Introductory or trial pricing for first-period purchases",
+   "what_was_found": "No consistent evidence: only C004 shows a distinct validation-phase unit price. Most agreements charge the standard price from the first batch, or use one-off fees, capacity fees or milestones instead."
+  },
+  {
+   "looked_for": "Explicit stepped ramp-up schedules for volume or service levels",
+   "what_was_found": "Rare: only a handful (e.g. C033, C093, C140, C134) express a ramp explicitly. In most agreements, ramp is left to forecasts, capacity reservation or order schedules rather than a stepped table."
+  },
+  {
+   "looked_for": "Short trial terms in supply agreements",
+   "what_was_found": "No consistent pattern. Pilot or validation phases are common, but the agreement term itself is usually long (5-10+ years); short terms cluster in services and workspace agreements."
+  },
+  {
+   "looked_for": "First agreements systematically favoring the buyer",
+   "what_was_found": "Not supported. Many first agreements are heavily supplier-favorable (deemed acceptance, sole-remedy clauses, supplier-owned IP, buyer-side volume commitments), and the one-sidedness varies by deal type rather than by being a first deal."
+  },
+  {
+   "looked_for": "Formal conditions precedent",
+   "what_was_found": "Rare (5 of 167). Most agreements start on signing and rely on termination rights, representations or related agreements instead."
+  },
+  {
+   "looked_for": "Formal acceptance testing for first deliveries",
+   "what_was_found": "Uncommon outside regulated manufacturing, commissioning services and construction; simple inspection with deemed acceptance dominates."
+  },
+  {
+   "looked_for": "Revenue sharing or profit splits in first manufacturing agreements",
+   "what_was_found": "No consistent evidence in this sample; manufacturing deals are priced per batch, per unit, per FTE or per capacity fee, with royalties appearing mainly in licensing/distribution agreements."
+  },
+  {
+   "looked_for": "Most-favored-customer pricing as a standard first-deal term",
+   "what_was_found": "Appears only in a small number of agreements (e.g. C025, C035, C153 and C012), not as a general pattern."
+  }
+ ]
+}

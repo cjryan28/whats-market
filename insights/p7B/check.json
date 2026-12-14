@@ -1,0 +1,14 @@
+{
+ "name": "p7B",
+ "findings": 14,
+ "findings_kept": 13,
+ "null_results": 5,
+ "new_terms": 5,
+ "ids": 82,
+ "ids_bad": 0,
+ "quotes": 33,
+ "quotes_ok": 30,
+ "quotes_not_found": 2,
+ "quotes_reattributed": 1,
+ "findings_dropped_no_verified_quote": 1
+}

@@ -1,0 +1,12 @@
+{
+ "name": "p5A",
+ "findings": 14,
+ "findings_kept": 14,
+ "null_results": 6,
+ "new_terms": 10,
+ "ids": 502,
+ "ids_bad": 0,
+ "quotes": 21,
+ "quotes_ok": 16,
+ "quotes_reattributed": 5
+}

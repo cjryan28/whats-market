@@ -1,0 +1,425 @@
+{
+ "findings": [
+  {
+   "caveats": "Small sample; exclusivity is expressed differently across contracts (appointment, sole supplier, 100% offtake), and two of the seven are distributor agreements rather than supply agreements.",
+   "claim": "Exclusivity usually travels with a minimum purchase or volume commitment, but not always: in this sample five exclusive appointments carry a minimum (C011, C016, C069, C094, C153) against two exclusive or near-exclusive supply arrangements with no guaranteed minimum at all (C006, C040).",
+   "counter_contract_ids": [
+    "C006",
+    "C040"
+   ],
+   "counter_count": 2,
+   "explanation": "This is the classic exchange: the principal gets the sole right to a product or territory and the supplier gets a floor of demand. C011 states the exchange outright, reciting that the minimum purchase is given in consideration of pricing and of no upfront fee; C153 shows the inverse mechanism, where falling below 150 units in 18 months automatically converts exclusivity to non-exclusivity. Where exclusivity is given without a floor (C006 sole-supplier appointment; C040 committing 100% of hub production to the offtaker), the supplier is taking capacity risk without a matching commitment.",
+   "fields": [
+    "exclusivity",
+    "minimum_commitment_amount",
+    "volume_commitment_type",
+    "shortfall_consequence"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you ask for exclusivity, expect to be asked for a minimum volume, and prefer a mechanism that converts exclusivity to non-exclusivity on a miss rather than a shortfall invoice.",
+   "quotes": [
+    {
+     "contract_id": "C011",
+     "quote": "Distributor hereby agrees to purchase the aggregate number of units of the Product set forth on Schedule 2 attached hereto"
+    },
+    {
+     "contract_id": "C153",
+     "quote": "the appointment by Supplier pursuant to this Section 2.1 shall automatically be converted to a non-exclusive appointment"
+    },
+    {
+     "contract_id": "C006",
+     "quote": "Customer hereby engages Supplier as its sole and exclusive supplier of Products manufactured by Basanite"
+    }
+   ],
+   "segment": "distribution and supply agreements",
+   "supporting_contract_ids": [
+    "C011",
+    "C016",
+    "C069",
+    "C094",
+    "C153"
+   ],
+   "supporting_count": 5,
+   "test": "share of contracts with minimum_commitment_amount present, among contracts with exclusivity = exclusive vs non_exclusive",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Pricing mechanics are heavily redacted in several of these contracts, so the mechanism can be confirmed but the index or cap cannot.",
+   "claim": "Price adjustment is typically the supplier's right, exercised on notice (often index-linked), rather than a matter of mutual agreement: C007, C020, C094 and C108 all let the supplier adjust with notice, and in C108 the supplier cannot terminate for convenience at all.",
+   "counter_contract_ids": [
+    "C056",
+    "C019"
+   ],
+   "counter_count": 2,
+   "explanation": "This pairs a one-way right with a long commitment: the buyer is locked to a term and the supplier keeps the pricing lever. C020 is the bluntest ('at any time', with 30 days' notice). C056 shows the buyer-side check that is possible - a notice period, a challenge right and a long-stop - while C019 prices by reference to a published third-party market report rather than the supplier's discretion. This is an asymmetry I infer from how the clauses are drafted, not one the contracts state.",
+   "fields": [
+    "price_adjustment_mechanism",
+    "price_increase_cap",
+    "price_change_notice_period",
+    "initial_term_length"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Push for a cap, a notice period and an express challenge right before accepting a unilateral price-adjustment clause.",
+   "quotes": [
+    {
+     "contract_id": "C020",
+     "quote": "Supplier may, in its sole discretion, adjust Prices at any time and will use reasonable efforts to provide at least thirty (30) days' notice."
+    },
+    {
+     "contract_id": "C094",
+     "quote": "Pricing for each Product shall be adjusted quarterly by Supplier and published in a Fee and Price Schedule"
+    },
+    {
+     "contract_id": "C056",
+     "quote": "Customer shall have until [***] to challenge the calculation of the updated Fees and Prices."
+    }
+   ],
+   "segment": "long-term supply, manufacturing and distribution agreements",
+   "supporting_contract_ids": [
+    "C007",
+    "C020",
+    "C094",
+    "C108"
+   ],
+   "supporting_count": 4,
+   "test": "share of contracts with a price_adjustment_mechanism controlled by the supplier (notice or index) vs mutual agreement, among long-term contracts",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Most cap formulas are redacted, so the basis is visible but not the amount; caps in framework agreements may be superseded by Service Order caps.",
+   "claim": "The supplier's liability is usually capped by reference to recent fees (frequently twelve months) rather than a negotiated dollar figure, and indirect or consequential damages are almost always excluded: C028, C034, C060, C068, C085 and C108 use a fees-based cap, while flat-dollar caps (C046, C098) and fully uncapped agreements (C001, C153) also occur.",
+   "counter_contract_ids": [
+    "C046",
+    "C098",
+    "C001",
+    "C153"
+   ],
+   "counter_count": 4,
+   "explanation": "Fees-based caps keep the supplier's exposure proportionate to the revenue it gets, and the parties pair them with a mutual exclusion of consequential loss so that a cap breach still cannot be amplified into lost profits. Flat caps appear where a large party wants a fixed, knowable number (C046 $3M; C098 $85M), and the uncapped contracts tend to be long-form collaboration or supply agreements that rely on insurance and indemnities instead.",
+   "fields": [
+    "liability_cap",
+    "liability_cap_basis",
+    "consequential_damages_exclusion"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Check what the cap is anchored to and whether indemnities, confidentiality and gross negligence are carved out before treating the cap as protection.",
+   "quotes": [
+    {
+     "contract_id": "C034",
+     "quote": "In no event shall either Party's aggregate liability arising out of or in connection with this Agreement exceed the total fees actually paid by the Customer to GoodVision under this Agreement during the twelve (12) months preceding the event giving rise to the claim."
+    },
+    {
+     "contract_id": "C046",
+     "quote": "EACH PARTY'S CUMULATIVE LIABILITY UNDER THIS AGREEMENT WILL NOT IN ANY EVENT EXCEED THREE MILLION DOLLARS ($3,000,000)"
+    }
+   ],
+   "segment": "all contract types",
+   "supporting_contract_ids": [
+    "C028",
+    "C034",
+    "C060",
+    "C068",
+    "C085",
+    "C108"
+   ],
+   "supporting_count": 6,
+   "test": "distribution of liability_cap_basis across all contracts; share with consequential_damages_exclusion present",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Exclusivity of remedy is stated in some contracts and implied by the 'sole remedy' drafting in others; some contracts also provide delivery-delay credits separately.",
+   "claim": "Where a batch fails, the remedy ladder is replace-or-refund at the supplier's option, and it is expressly the buyer's only remedy: C007, C021, C108, C140 and C150 all limit the buyer to replacement or credit for non-conforming product.",
+   "counter_contract_ids": [
+    "C085"
+   ],
+   "counter_count": 1,
+   "explanation": "The supplier keeps control of the cure (reprocess, replace or credit) and, in exchange, accepts the cost of a re-run; the buyer gives up broader damages. C085 is a partial counterexample because it adds a credit for lost production time on top of replacement, and C108 preserves wider liability for 'substantial failure' or gross negligence, showing the carve-outs a buyer can negotiate.",
+   "fields": [
+    "warranty_remedy",
+    "warranty_remedy_exclusive",
+    "quality_agreement_reference"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If replacement is the sole remedy, negotiate a delivery deadline for the replacement and a credit for lost production, as C085 and C108 partly do.",
+   "quotes": [
+    {
+     "contract_id": "C108",
+     "quote": "Customer acknowledges and agrees that its sole remedy with respect to a Failed Batch that is a Lonza Responsibility and is not a substantial failure is as set forth in Clauses 7.4.3 above."
+    },
+    {
+     "contract_id": "C021",
+     "quote": "as Buyer's sole and exclusive remedy for Nonconforming Product"
+    }
+   ],
+   "segment": "manufacturing and supply agreements",
+   "supporting_contract_ids": [
+    "C007",
+    "C021",
+    "C108",
+    "C140",
+    "C150"
+   ],
+   "supporting_count": 5,
+   "test": "share of contracts with warranty_remedy = replace_or_refund where warranty_remedy_exclusive = true",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Several payment terms rely on 'Release' defined by supplier documentation, so the practical trigger is later than the invoice date; buyer acceptance is often a separate process.",
+   "claim": "Invoices are commonly triggered by the supplier's own release or tender of delivery, not by the buyer's acceptance: C007 invoices 'upon tender of Delivery', C063 and C108 bill part of the price on commencement or release, whereas C150 is explicit that nothing is payable before the buyer receives and accepts the products.",
+   "counter_contract_ids": [
+    "C150",
+    "C140"
+   ],
+   "counter_count": 2,
+   "explanation": "Payment for a released batch is the supplier's cash-flow protection, and acceptance testing is a separate, later process that does not stop the invoice. Buyers who negotiate acceptance-linked payment (C150) shift the cash-flow risk back to the supplier; C140 shows the middle ground - payment after release but with a separate right to reject and an independent quality-control step.",
+   "fields": [
+    "payment_terms_days",
+    "inspection_rejection_period",
+    "deemed_acceptance",
+    "invoicing_frequency"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Confirm whether the invoice trigger is shipment, release or acceptance, and whether paying an invoice waives rejection rights (in C021 it expressly does not).",
+   "quotes": [
+    {
+     "contract_id": "C007",
+     "quote": "Catalent shall submit an invoice to Client for such fees upon tender of Delivery of Product"
+    },
+    {
+     "contract_id": "C150",
+     "quote": "but in no case before TCAM receives and, as applicable, accepts the AQP Products"
+    },
+    {
+     "contract_id": "C140",
+     "quote": "net at the latest of fifteen (15) days from the date of receipt by the Buyer of an invoice"
+    }
+   ],
+   "segment": "manufacturing and services agreements",
+   "supporting_contract_ids": [
+    "C007",
+    "C063",
+    "C108"
+   ],
+   "supporting_count": 3,
+   "test": "share of contracts where the invoice trigger (release/shipment) precedes the acceptance period, by comparing payment_terms_days and inspection_rejection_period",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Only three contracts in this sample contain a shortage-allocation clause, so this is indicative rather than a rate.",
+   "claim": "A minimum or take-or-pay commitment did not appear to buy priority during shortage: C018 allocates scarce materials on a 'fair share' historic-volume basis, and C108 and C085 apportion raw materials pro rata across its own and affiliates' requirements and commitments, even though buyers in each had committed volumes.",
+   "counter_contract_ids": [
+    "C023"
+   ],
+   "counter_count": 1,
+   "explanation": "Suppliers need a non-discriminatory allocation rule to defend themselves against all customers, so they apply historic volumes rather than current commitment. C023 is the counterexample where the buyer is promised priority on open capacity, which is the kind of clause to ask for if priority matters. I infer the practical effect from the clause text.",
+   "fields": [
+    "shortage_allocation",
+    "minimum_commitment_amount",
+    "volume_commitment_type",
+    "force_majeure"
+   ],
+   "pattern_type": "absence",
+   "principal_takeaway": "If you are paying for a commitment, ask for an express allocation priority (or a pro-rata-by-commitment formula) rather than relying on the minimum commitment.",
+   "quotes": [
+    {
+     "contract_id": "C018",
+     "quote": "allocate available materials and supplies to the Recipient and its other (internal and external) customers in a non-discriminatory (\u201cfair share\u201d) way according to historic purchasing volumes"
+    },
+    {
+     "contract_id": "C023",
+     "quote": "in case of capacity shortage, Supplier will use commercially reasonable efforts to satisfy the supply to Buyer"
+    }
+   ],
+   "segment": "supply agreements with commitments",
+   "supporting_contract_ids": [
+    "C018",
+    "C085",
+    "C108"
+   ],
+   "supporting_count": 3,
+   "test": "share of contracts with shortage_allocation present, among contracts with minimum_commitment_amount present vs absent",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "The split of risk is qualified in each contract for supplier gross negligence or failure to maintain, so the buyer's retention is not absolute.",
+   "claim": "When the buyer supplies materials or equipment, the buyer keeps title and usually keeps the risk of loss: C020 and C091 leave risk with the recipient of the equipment, C108 leaves title and risk with the customer for customer materials, and C004 leaves materials with the supplying party.",
+   "counter_contract_ids": [
+    "C014"
+   ],
+   "counter_count": 1,
+   "explanation": "The supplier has custody, not ownership, so it accepts only obligations of care (segregation, maintenance, gross-negligence liability) rather than insurable risk. C014 is a different bargain: the tooling is buyer-funded and buyer-specific yet owned by the supplier, which shows that ownership of buyer-funded assets is a negotiable point, not a default.",
+   "fields": [
+    "customer_supplied_materials",
+    "title_and_risk_transfer",
+    "tooling_ownership"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you supply materials, negotiate a risk-of-loss allocation and insurance, and if you fund tooling, ask for ownership or a buy-out right.",
+   "quotes": [
+    {
+     "contract_id": "C020",
+     "quote": "The risk of loss or damage with respect to Recipient Equipment remains with Recipient during the term of the Agreement"
+    },
+    {
+     "contract_id": "C108",
+     "quote": "title and risk of loss shall remain with the Customer throughout Services and shall not transfer to Lonza"
+    },
+    {
+     "contract_id": "C014",
+     "quote": "All Tooling used to manufacture the Seller Supplied Products is owned by Seller"
+    }
+   ],
+   "segment": "manufacturing agreements",
+   "supporting_contract_ids": [
+    "C004",
+    "C020",
+    "C091",
+    "C108"
+   ],
+   "supporting_count": 4,
+   "test": "share of contracts with customer_supplied_materials = true where title and risk remain with the buyer, vs where they transfer to the supplier",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Payment terms and deposits are frequently redacted, and the segment split relies on the apparent size of the parties rather than audited financials.",
+   "claim": "Prepayment, deposits or letters of credit cluster where the supplier provides infrastructure or hosting (or the buyer is a start-up), while established pharmaceutical buyers get 30-60 day credit: C038 is on a 'prepayment basis', C050 bills monthly in advance, C135 requires an advance plus letter of credit, C069 prepays its first two orders, and C104 pays a large fee upfront, whereas C085, C140 and C074 run on ordinary net terms.",
+   "counter_contract_ids": [
+    "C085",
+    "C140",
+    "C074"
+   ],
+   "counter_count": 3,
+   "explanation": "Prepayment is credit risk management: hosting and data-centre suppliers face large fixed power and hardware costs and small or unknown counterparties, so they require cash or security before capacity is powered on. Where the counterparty is a listed manufacturer or a large pharma, the supplier carries the receivable instead. This is a variation by segment that I infer from the parties' profiles.",
+   "fields": [
+    "prepayment_or_deposit",
+    "payment_terms_days",
+    "performance_security"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "Expect deposits and prepayment in hosting or early-stage deals; negotiate that the deposit is applied to the final invoice and is returned promptly on termination.",
+   "quotes": [
+    {
+     "contract_id": "C038",
+     "quote": "This agreement operates on a prepayment basis for all hosting fees."
+    },
+    {
+     "contract_id": "C085",
+     "quote": "Invoices shall be due and payable within [***] after Customer's receipt thereof."
+    }
+   ],
+   "segment": "hosting / infrastructure vs pharmaceutical supply",
+   "supporting_contract_ids": [
+    "C038",
+    "C050",
+    "C069",
+    "C104",
+    "C135"
+   ],
+   "supporting_count": 5,
+   "test": "share of contracts with prepayment_or_deposit present, by industry and total_contract_value",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Termination rights vary by Service Order and are often redacted; the classification of 'with a price' vs 'without' depends on whether unpaid fees count as a price.",
+   "claim": "A buyer's right to terminate for convenience usually comes with a bill attached - unpaid fees, cancellation fees or a lump sum (C028, C069, C085, C108, C135) - but plain no-fee convenience termination also occurs (C027, C034).",
+   "counter_contract_ids": [
+    "C027",
+    "C034"
+   ],
+   "counter_count": 2,
+   "explanation": "Suppliers reserve capacity and buy materials in reliance on the term, so they price early exit; where the service is easily reallocated (software, staffing) or the buyer is dominant, termination is free or notice-only. C028 is a neat example of a small, fixed exit price (one month's fee).",
+   "fields": [
+    "termination_for_convenience",
+    "termination_fee",
+    "termination_payment_basis",
+    "termination_notice_days"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Negotiate the termination fee formula, cap it, and require that non-cancellable costs be demonstrated and mitigated before they are paid.",
+   "quotes": [
+    {
+     "contract_id": "C028",
+     "quote": "provided that a compensation in an amount equal to One-Month Theoretical Hosting Fee shall be paid by the terminating Party to the other Party upon termination"
+    },
+    {
+     "contract_id": "C108",
+     "quote": "Lonza may not terminate this Agreement without cause."
+    }
+   ],
+   "segment": "long-term supply and hosting agreements",
+   "supporting_contract_ids": [
+    "C028",
+    "C069",
+    "C085",
+    "C108",
+    "C135"
+   ],
+   "supporting_count": 5,
+   "test": "share of contracts with termination_for_convenience = buyer where termination_fee or termination_payment_basis is present vs absent",
+   "testable_by_extraction": true
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C095"
+   ],
+   "definition": "A capped period during which the customer may delay implementation of capacity ramp increases without triggering minimum-charge consequences.",
+   "term": "Ramp Grace Period"
+  },
+  {
+   "contract_ids": [
+    "C139"
+   ],
+   "definition": "The arrangement under which a substitute aircraft is provided while a covered aircraft is in heavy maintenance, together with the period of substitution.",
+   "term": "Heavy Maintenance Allocations / Substitute Heavy Maintenance Aircraft"
+  },
+  {
+   "contract_ids": [
+    "C147"
+   ],
+   "definition": "The capped electricity rate under which hosting fees are determined by the lower of a fixed rate or the supplier's actual pass-through electricity price.",
+   "term": "Pass Through Rate"
+  },
+  {
+   "contract_ids": [
+    "C128"
+   ],
+   "definition": "Annual minimum volumes of beads the distributor must buy, with a shortfall mechanism that triggers an irrevocable purchase order.",
+   "term": "Minimum Bead Purchases / Bead Shortfall"
+  },
+  {
+   "contract_ids": [
+    "C013"
+   ],
+   "definition": "An offset reserve account holding payments to cover excess or obsolete component inventory, reconciled quarterly against agreed inventory turns.",
+   "term": "Inventory Reserve Account"
+  },
+  {
+   "contract_ids": [
+    "C122"
+   ],
+   "definition": "A right to carry unused activity or engineering-hour allocations into a later period, capped and time-limited.",
+   "term": "Carry Forward"
+  }
+ ],
+ "notes": "This analysis covers the 161 contracts provided here, which are a small subset of the ~3,600 in the tool, so every proportion is a count within this sample only and should not be read as a population rate. Several of these agreements come in related families that repeat the same template (e.g., C020 and C091 share nearly identical risk-allocation language), which can make a pattern look more common than it is across independent negotiations. Many prices, caps, minimums and time periods are redacted ([***]), so association findings rely on the presence and structure of clauses rather than their values. The filer_role attribute is a name-matching heuristic and I did not rely on it for any finding. Quotes are limited to 40 words and copied exactly, including redaction markers.",
+ "null_results": [
+  {
+   "looked_for": "Longer initial term paired with a price cap or price hold.",
+   "what_was_found": "No consistent pairing. Long-term agreements use index escalation with or without caps (C007, C056, C074, C085, C094, C108), and several short-term agreements also fix prices (C046, C063). The length of term did not reliably predict a cap."
+  },
+  {
+   "looked_for": "Higher liability caps paired with higher price or value.",
+   "what_was_found": "No consistent evidence. Caps track fees or are flat numbers (C046 $3M, C098 $85M) and several high-value agreements are effectively capped at recent fees (C085, C108), while smaller ones are uncapped (C001, C153)."
+  },
+  {
+   "looked_for": "Most-favoured-customer pricing tied to volume commitments.",
+   "what_was_found": "Seen only sparingly and not tied to a stated volume in this sample: C035 has an MFN-style payment-term clause and C045 has a most-favoured-nations clause, while C042 includes a most-favoured-pricing provision in a distribution deal (C003). No volume link was observed."
+  },
+  {
+   "looked_for": "Take-or-pay paired with an allocation priority in shortage.",
+   "what_was_found": "Largely not found - allocation is pro-rata or historic-volume based (C018, C085, C108); only C023 gives priority on open capacity, and that is for a preferred supplier, not a take-or-pay customer."
+  }
+ ]
+}

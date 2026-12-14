@@ -1,0 +1,62 @@
+{
+ "matches": [
+  {
+   "a_index": 0,
+   "b_index": 0,
+   "match": "same",
+   "direction": "contradict",
+   "merged_claim": "Some exclusive appointments carry a numeric minimum purchase or volume commitment and others do not; in one sample as few as 8 of 32 exclusive arrangements had one.",
+   "note": "A finds exclusivity usually lacks a minimum (8 of 32 with one); B finds exclusivity usually carries one (5 of 7). Opposite directions on the same pairing, though B's count is small and its segment narrower."
+  },
+  {
+   "a_index": 3,
+   "b_index": 2,
+   "match": "same",
+   "direction": "agree",
+   "merged_claim": "Liability caps are more often tied to fees, payments or contract value than set as a fixed dollar figure (6 of 10 in the weaker sample), though flat-dollar caps also occur.",
+   "note": "A: 16 of 20 formula-based. B: 6 of 10 fees-based, with flat-dollar and uncapped counterexamples. B also adds that consequential damages are almost always excluded, which A does not address in this finding."
+  }
+ ],
+ "a_only": [
+  1,
+  2,
+  4,
+  5,
+  6,
+  7
+ ],
+ "b_only": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "null_matches": [
+  {
+   "a_looked_for": "Higher liability cap paired with a higher price",
+   "b_looked_for": "Higher liability caps paired with higher price or value.",
+   "merged": "Neither sample shows a separate trade of higher price for a higher liability cap; caps mostly scale with fees or are flat figures."
+  },
+  {
+   "a_looked_for": "Most-favoured-customer pricing paired with volume commitments",
+   "b_looked_for": "Most-favoured-customer pricing tied to volume commitments.",
+   "merged": "MFN clauses are rare in both samples, and no reliable link to volume commitments could be established."
+  },
+  {
+   "a_looked_for": "Take-or-pay or minimum volume paired with allocation priority or supply assurance",
+   "b_looked_for": "Take-or-pay paired with an allocation priority in shortage.",
+   "merged": "In neither sample do minimum-volume or take-or-pay commitments consistently buy priority allocation or supply assurance."
+  }
+ ],
+ "contradicted_by_null": [
+  {
+   "side": "B",
+   "index": 0,
+   "null_result": "A found no consistent positive association between exclusivity and minimum purchase commitments: 24 of 32 explicit exclusivity arrangements stated no numeric minimum."
+  }
+ ],
+ "summary": "Only two findings match across samples. The fees-based liability cap finding replicates in direction (A 16/20, B 6/10). The exclusivity-minimum commitment finding contradicts: A finds exclusivity usually lacks a minimum, while B finds it usually has one. A's null result directly contradicts B's finding, and B's count is small (7). Three null results replicate: no cap-for-price trade, no MFN-volume link, and no take-or-pay allocation priority. B's finding 5 is consistent with the last of these. B's null on long-term price holds is consistent with A's finding 2 (long terms pair with price adjustment), but A has no matching null. Most other findings appear on one side only: A's shortfall mechanisms, carve-outs, auto-renewal notice, construction change orders and forecasts; B's price-adjustment asymmetry, warranty remedies, invoicing triggers, customer materials, prepayment and convenience-termination fees."
+}

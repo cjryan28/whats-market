@@ -1,0 +1,1205 @@
+{
+ "batch": 1,
+ "contract_ids": [
+  "C001",
+  "C002",
+  "C003",
+  "C004",
+  "C005",
+  "C006",
+  "C007",
+  "C008",
+  "C009",
+  "C010",
+  "C011",
+  "C012",
+  "C013",
+  "C014",
+  "C015",
+  "C016",
+  "C017",
+  "C018",
+  "C019",
+  "C020"
+ ],
+ "call": {
+  "label": "B2-batch01",
+  "phase": "2b",
+  "model": "subq-savant-1.4",
+  "id": "chatcmpl-mxjli58p_jmgi8k",
+  "started": "2026-12-11T14:59:54",
+  "seconds": 408.5,
+  "prompt_tokens": 183545,
+  "completion_tokens": 34404,
+  "reasoning_tokens": 28174,
+  "finish_reason": "stop",
+  "est_cost_usd": 0.0356,
+  "params": {
+   "model": "subq-savant-1.4",
+   "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+     "name": "discovery_result",
+     "strict": true,
+     "schema": {
+      "type": "object",
+      "properties": {
+       "transaction_types": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "section": {
+           "type": "string",
+           "enum": [
+            "scope",
+            "term_and_cancellation",
+            "unit_economics",
+            "strategic_rights_and_protections"
+           ]
+          },
+          "definition": {
+           "type": "string"
+          },
+          "value_type": {
+           "type": "string",
+           "enum": [
+            "categorical",
+            "boolean",
+            "number",
+            "currency_amount",
+            "percentage",
+            "duration",
+            "date",
+            "text"
+           ]
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "applies_to": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "observed_in_count": {
+           "type": "integer"
+          },
+          "redaction": {
+           "type": "string",
+           "enum": [
+            "rarely",
+            "sometimes",
+            "often"
+           ]
+          },
+          "amended_count": {
+           "type": "integer"
+          },
+          "durability": {
+           "type": "string",
+           "enum": [
+            "durable",
+            "sometimes_changed",
+            "often_changed",
+            "not_enough_evidence"
+           ]
+          },
+          "examples": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "contract_id": {
+              "type": "string"
+             },
+             "quote": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "contract_id",
+             "quote"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "name",
+          "section",
+          "definition",
+          "value_type",
+          "allowed_values",
+          "applies_to",
+          "observed_in_count",
+          "redaction",
+          "amended_count",
+          "durability",
+          "examples"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "filters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "definition": {
+           "type": "string"
+          },
+          "allowed_values": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "how_to_read": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "name",
+          "definition",
+          "allowed_values",
+          "how_to_read"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "templates": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "transaction_type": {
+           "type": "string"
+          },
+          "sections": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "section": {
+              "type": "string",
+              "enum": [
+               "scope",
+               "term_and_cancellation",
+               "unit_economics",
+               "strategic_rights_and_protections"
+              ]
+             },
+             "field_names": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            },
+            "required": [
+             "section",
+             "field_names"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "transaction_type",
+          "sections"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "co_occurrence": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "field_names": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "pattern": {
+           "type": "string"
+          },
+          "contract_count": {
+           "type": "integer"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "field_names",
+          "pattern",
+          "contract_count",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "gaps_and_biases": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "level": {
+           "type": "string",
+           "enum": [
+            "sample",
+            "schema",
+            "user"
+           ]
+          },
+          "issue": {
+           "type": "string"
+          },
+          "explanation": {
+           "type": "string"
+          },
+          "example_contract_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "level",
+          "issue",
+          "explanation",
+          "example_contract_ids"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "notes": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "transaction_types",
+       "fields",
+       "filters",
+       "templates",
+       "co_occurrence",
+       "gaps_and_biases",
+       "notes"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "reasoning_effort": "high"
+  },
+  "run": "B2",
+  "batch": 1,
+  "contracts": 20
+ },
+ "result": {
+  "co_occurrence": [
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C011",
+     "C013",
+     "C003"
+    ],
+    "field_names": [
+     "exclusivity_type",
+     "territory",
+     "minimum_purchase_volume"
+    ],
+    "pattern": "When a party is granted exclusive rights in a territory, the grant is usually paired with a minimum purchase or sales volume that must be met to keep the exclusivity."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C003",
+     "C005",
+     "C007",
+     "C013"
+    ],
+    "field_names": [
+     "initial_term_months",
+     "take_or_pay",
+     "minimum_purchase_volume"
+    ],
+    "pattern": "Longer-term agreements (three years or more) tend to carry a minimum volume or minimum commitment, while the shorter service agreements do not."
+   },
+   {
+    "contract_count": 4,
+    "example_contract_ids": [
+     "C016",
+     "C005",
+     "C003",
+     "C017"
+    ],
+    "field_names": [
+     "liability_cap",
+     "mutual_indemnity",
+     "consequential_damages_excluded"
+    ],
+    "pattern": "Where the parties allocate risk with indemnities, they almost always also cap liability and exclude consequential damages."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C003",
+     "C005",
+     "C016"
+    ],
+    "field_names": [
+     "audit_right",
+     "royalty_or_profit_share",
+     "payment_terms_days"
+    ],
+    "pattern": "Royalty or profit-share structures come with audit rights and a monthly or quarterly payment cycle."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C002",
+     "C007",
+     "C019"
+    ],
+    "field_names": [
+     "is_amendment",
+     "headline_price",
+     "initial_term_months"
+    ],
+    "pattern": "Amendments concentrate on price/index terms, term dates and volume caps, and they are the documents most likely to be heavily redacted."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C001",
+     "C003",
+     "C015"
+    ],
+    "field_names": [
+     "equity_consideration",
+     "pricing_mechanism",
+     "take_or_pay"
+    ],
+    "pattern": "Where cash fees are hard to fix, the parties use equity, warrants or milestone payments instead of a flat price."
+   },
+   {
+    "contract_count": 3,
+    "example_contract_ids": [
+     "C006",
+     "C009",
+     "C004"
+    ],
+    "field_names": [
+     "warranty_scope",
+     "consequential_damages_excluded",
+     "liability_cap"
+    ],
+    "pattern": "A broad warranty disclaimer usually travels with a consequential-damages exclusion and a liability cap."
+   },
+   {
+    "contract_count": 2,
+    "example_contract_ids": [
+     "C003",
+     "C013"
+    ],
+    "field_names": [
+     "licensed_ip_scope",
+     "territory",
+     "most_favoured_customer"
+    ],
+    "pattern": "IP licences are the contracts most likely to grant exclusive territorial rights, and they sometimes add a most-favoured-customer or lowest-fee protection."
+   }
+  ],
+  "fields": [],
+  "filters": [
+   {
+    "allowed_values": [
+     "product_supply",
+     "contract_manufacturing",
+     "ip_license_and_distribution",
+     "professional_services",
+     "software_subscription",
+     "power_purchase",
+     "capacity_purchase",
+     "strategic_partnership",
+     "amendment_or_change_order",
+     "technology_asset_purchase"
+    ],
+    "definition": "The commercial shape of the document, read from its title, recitals and operative grant.",
+    "how_to_read": "Start with the exhibit title and the first recital ('supply', 'manufacture', 'license', 'services', 'amendment'); confirm against the main obligation clause.",
+    "name": "transaction_type"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the document amends, restates or changes an earlier agreement rather than creating a new relationship.",
+    "how_to_read": "Look for 'Amendment', 'Change Order', 'Letter Agreement' in the title, or recitals referring to a prior agreement and 'as amended'.",
+    "name": "is_amendment"
+   },
+   {
+    "allowed_values": [
+     "aviation",
+     "automotive",
+     "energy_and_fuel",
+     "solar_and_storage",
+     "software_and_technology",
+     "manufacturing_and_consumer_products",
+     "financial_services",
+     "life_sciences",
+     "industrial_machinery",
+     "beverage_and_brewing"
+    ],
+    "definition": "The industry of the goods or services that are the subject of the contract.",
+    "how_to_read": "Use the product definition clause, the parties' descriptions in the preamble and the recitals; do not infer from the party name alone.",
+    "name": "industry"
+   },
+   {
+    "allowed_values": [
+     "delaware",
+     "california",
+     "new_york",
+     "minnesota",
+     "nevada",
+     "indiana",
+     "texas",
+     "florida",
+     "singapore",
+     "germany",
+     "united_states_federal",
+     "other"
+    ],
+    "definition": "The governing-law jurisdiction stated in the contract.",
+    "how_to_read": "Find the 'Governing Law' or 'Choice of Law' clause and take the named state or country.",
+    "name": "governing_law"
+   },
+   {
+    "allowed_values": [
+     "under_1_year",
+     "1_to_3_years",
+     "3_to_10_years",
+     "10_years_or_more",
+     "not_stated"
+    ],
+    "definition": "Bucket for the stated initial term.",
+    "how_to_read": "Read the term clause; if the term is tied to another agreement or an event, use 'not_stated'.",
+    "name": "contract_term_bucket"
+   },
+   {
+    "allowed_values": [
+     "true",
+     "false"
+    ],
+    "definition": "Whether the filed text contains [***] or similar redaction markers.",
+    "how_to_read": "Search the document for '[***]', '[*****]' or the legend explaining omitted information.",
+    "name": "has_redactions"
+   },
+   {
+    "allowed_values": [
+     "exclusive",
+     "non_exclusive",
+     "not_stated"
+    ],
+    "definition": "Whether any party is given exclusivity in the relevant territory or activity.",
+    "how_to_read": "Search for 'exclusive', 'sole supplier', 'shall not engage any other provider'.",
+    "name": "exclusivity_present"
+   },
+   {
+    "allowed_values": [
+     "USD",
+     "EUR",
+     "other",
+     "not_stated"
+    ],
+    "definition": "The currency in which amounts are expressed.",
+    "how_to_read": "Read the payment clause or the price schedule; look for '$', 'USD', 'US dollars', '\u20ac'.",
+    "name": "currency"
+   },
+   {
+    "allowed_values": [
+     "base_agreement",
+     "amendment",
+     "amended_and_restated",
+     "change_order",
+     "letter_agreement"
+    ],
+    "definition": "The document's stage in the relationship, readable from its own text.",
+    "how_to_read": "Use the title and the recitals referencing the original agreement.",
+    "name": "relationship_stage"
+   }
+  ],
+  "gaps_and_biases": [
+   {
+    "example_contract_ids": [
+     "C002",
+     "C007",
+     "C014",
+     "C019",
+     "C020"
+    ],
+    "explanation": "Five of the twenty documents are amendments, letter agreements or change orders whose base agreement is not in the set, so most terms are unobservable and only the changes can be read.",
+    "issue": "Amendments without their base agreements",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C004",
+     "C016",
+     "C005"
+    ],
+    "explanation": "The set is dominated by US-listed issuers and their larger counterparties (Uber, Salesforce, Olaplex, United), and the contracts are drafted in the style of the larger or issuer party, so the terms favour the party that controls the drafting and filing.",
+    "issue": "Large-company-drafted, US-centric documents",
+    "level": "sample"
+   },
+   {
+    "example_contract_ids": [
+     "C016",
+     "C005"
+    ],
+    "explanation": "Prices, minimum quantities, liability caps and delivery volumes are routinely replaced with [***], so the economically decisive numbers cannot be compared across contracts.",
+    "issue": "Price and volume redaction",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C004",
+     "C016"
+    ],
+    "explanation": "Several contracts incorporate schedules, exhibits, quality manuals or master agreements that are not attached, and some caps are expressed only by reference to the MFA or the applicable Order Form.",
+    "issue": "Terms left to schedules or other agreements",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C001",
+     "C011"
+    ],
+    "explanation": "OCR errors (e.g. 'shell', 'cither', 'Clicnt') make definitions and cross-references unreliable, so extraction for these documents should be flagged for human review.",
+    "issue": "Poor OCR in some filings",
+    "level": "schema"
+   },
+   {
+    "example_contract_ids": [
+     "C002",
+     "C007",
+     "C019"
+    ],
+    "explanation": "A principal reading these as 'market' would see amendments that extend deadlines or change indices and might conclude terms are routinely renegotiated, when in fact only stressed relationships tend to file amendments.",
+    "issue": "Amendments over-represent renegotiation",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C005",
+     "C009",
+     "C016"
+    ],
+    "explanation": "These are negotiated one-off deals with very different durations (1 year to 28 years) and subject matter; frequency counts from twenty documents should not be treated as a benchmark of what is typical.",
+    "issue": "Small sample treated as a benchmark",
+    "level": "user"
+   },
+   {
+    "example_contract_ids": [
+     "C005",
+     "C016",
+     "C009"
+    ],
+    "explanation": "The visible terms are the ones the filer chose to disclose; the redacted price, volume and cap fields are exactly the ones a principal most needs, so the tool should show redaction rates alongside every field rather than hide them.",
+    "issue": "Disclosure selection bias",
+    "level": "user"
+   }
+  ],
+  "notes": "Redaction is the biggest constraint: price, minimum volume, liability cap and delivery caps are the fields most often replaced by [***], especially in the airline capacity-purchase amendment (C002), the LNG amendment (C019) and the manufacturing agreement (C016). Amendment documents (C002, C007, C014, C019, C020) should be linked to their base agreement by relationship id; until then, fields read from them are partial. In C019 the amendment changes the price index (from TTF to JKM) and extends the conditions-precedent deadline, which is the typical pattern: amendments concentrate on price, term dates and termination events rather than on warranties or IP. Several documents refer out to other instruments (the MFA in C004, the Order Form in C006, Exhibit A price schedules in C016, Schedule B pricing in C004), so a field can be present but unfilled. OCR quality varies sharply (C001 and C011 contain many transcription errors); quote matching should be fuzzy or human-verified for those. Finally, the sample mixes one-off service contracts with long-term supply and licence deals, so term-sheet templates should be driven by transaction type rather than by a single global template.",
+  "templates": [
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "specifications_source",
+       "forecast_horizon_months",
+       "minimum_purchase_volume"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "renewal_mechanism",
+       "breach_cure_period_days",
+       "termination_on_insolvency",
+       "survival_clause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "take_or_pay",
+       "payment_terms_days",
+       "late_payment_interest",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "liability_cap",
+       "consequential_damages_excluded",
+       "mutual_indemnity",
+       "supply_assurance_mechanism",
+       "governing_law",
+       "dispute_forum"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "product_supply"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "specifications_source",
+       "licensed_ip_scope",
+       "forecast_horizon_months",
+       "minimum_purchase_volume"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "renewal_mechanism",
+       "renewal_notice_days",
+       "termination_for_convenience",
+       "breach_cure_period_days",
+       "change_of_control_termination",
+       "survival_clause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "price_review_escalation",
+       "payment_terms_days",
+       "liquidated_damages",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "liability_cap",
+       "mutual_indemnity",
+       "ip_ownership",
+       "audit_right",
+       "insurance_required",
+       "assignment_consent_required",
+       "governing_law",
+       "dispute_forum"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "contract_manufacturing"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "exclusivity_type",
+       "territory",
+       "licensed_ip_scope",
+       "minimum_purchase_volume"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "renewal_mechanism",
+       "termination_for_convenience",
+       "breach_cure_period_days",
+       "termination_on_insolvency",
+       "survival_clause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "royalty_or_profit_share",
+       "advance_payment",
+       "payment_terms_days",
+       "late_payment_interest",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "liability_cap",
+       "ip_ownership",
+       "audit_right",
+       "audit_frequency_cap",
+       "most_favoured_customer",
+       "assignment_consent_required",
+       "governing_law",
+       "dispute_forum"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "ip_license_and_distribution"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "territory",
+       "licensed_ip_scope"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "renewal_mechanism",
+       "termination_for_convenience",
+       "termination_notice_days",
+       "breach_cure_period_days",
+       "termination_on_insolvency",
+       "survival_clause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "payment_terms_days",
+       "late_payment_interest",
+       "security_deposit",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "liability_cap",
+       "consequential_damages_excluded",
+       "mutual_indemnity",
+       "ip_ownership",
+       "audit_right",
+       "insurance_required",
+       "confidentiality_clause",
+       "governing_law",
+       "dispute_forum",
+       "public_announcement_restriction"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "professional_services"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "licensed_ip_scope",
+       "territory"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "renewal_mechanism",
+       "termination_for_convenience",
+       "breach_cure_period_days",
+       "survival_clause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "payment_terms_days",
+       "late_payment_interest",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "liability_cap",
+       "consequential_damages_excluded",
+       "ip_ownership",
+       "audit_right",
+       "assignment_consent_required",
+       "governing_law",
+       "dispute_forum"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "software_subscription"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "territory",
+       "specifications_source"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "renewal_mechanism",
+       "renewal_notice_days",
+       "breach_cure_period_days",
+       "force_majeure_termination_days",
+       "survival_clause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "payment_terms_days",
+       "late_payment_interest",
+       "liquidated_damages",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "liability_cap",
+       "consequential_damages_excluded",
+       "mutual_indemnity",
+       "insurance_required",
+       "assignment_consent_required",
+       "governing_law",
+       "dispute_forum"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "power_purchase"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "territory"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "breach_cure_period_days",
+       "termination_on_insolvency",
+       "survival_clause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "take_or_pay",
+       "payment_terms_days",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "liability_cap",
+       "mutual_indemnity",
+       "supply_assurance_mechanism",
+       "confidentiality_clause",
+       "governing_law",
+       "dispute_forum"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "capacity_purchase"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "exclusivity_type",
+       "territory",
+       "licensed_ip_scope",
+       "minimum_purchase_volume"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "renewal_mechanism",
+       "termination_notice_days",
+       "breach_cure_period_days",
+       "termination_on_insolvency",
+       "post_termination_restriction_months",
+       "survival_clause"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "price_review_escalation",
+       "royalty_or_profit_share",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "mutual_indemnity",
+       "ip_ownership",
+       "non_solicit_months",
+       "confidentiality_clause",
+       "governing_law",
+       "dispute_forum"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "strategic_partnership"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "renewal_mechanism",
+       "renewal_notice_days",
+       "termination_notice_days"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "pricing_mechanism",
+       "headline_price",
+       "minimum_annual_commitment_value"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "governing_law"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "amendment_or_change_order"
+   },
+   {
+    "sections": [
+     {
+      "field_names": [
+       "products_and_services_scope",
+       "licensed_ip_scope"
+      ],
+      "section": "scope"
+     },
+     {
+      "field_names": [
+       "initial_term_months",
+       "termination_on_insolvency"
+      ],
+      "section": "term_and_cancellation"
+     },
+     {
+      "field_names": [
+       "headline_price",
+       "payment_terms_days",
+       "currency"
+      ],
+      "section": "unit_economics"
+     },
+     {
+      "field_names": [
+       "warranty_scope",
+       "ip_ownership",
+       "confidentiality_clause",
+       "governing_law"
+      ],
+      "section": "strategic_rights_and_protections"
+     }
+    ],
+    "transaction_type": "technology_asset_purchase"
+   }
+  ],
+  "transaction_types": [
+   {
+    "definition": "A seller commits to deliver specified goods over time, with quality specifications, volume or forecast mechanics and payment against delivery.",
+    "example_contract_ids": [
+     "C005",
+     "C016"
+    ],
+    "name": "product_supply"
+   },
+   {
+    "definition": "One party manufactures products for another under the buyer's or licensor's specifications, and the buyer owns or controls the product IP.",
+    "example_contract_ids": [
+     "C016",
+     "C004",
+     "C011"
+    ],
+    "name": "contract_manufacturing"
+   },
+   {
+    "definition": "An IP owner licenses technology, patents or trademarks for another party to make, market or distribute branded products in a territory, usually against royalties or minimum volumes.",
+    "example_contract_ids": [
+     "C003",
+     "C013"
+    ],
+    "name": "ip_license_and_distribution"
+   },
+   {
+    "definition": "A provider supplies engineering, consulting, management, payments or other services on an hourly, fixed-fee or project basis.",
+    "example_contract_ids": [
+     "C001",
+     "C015",
+     "C017",
+     "C008"
+    ],
+    "name": "professional_services"
+   },
+   {
+    "definition": "A customer subscribes to hosted or installed software, often with an order form setting fees, term and usage limits.",
+    "example_contract_ids": [
+     "C006"
+    ],
+    "name": "software_subscription"
+   },
+   {
+    "definition": "A seller builds, owns and operates a generation asset on or for the buyer's site and sells the electricity at a $/kWh rate over a long term.",
+    "example_contract_ids": [
+     "C009"
+    ],
+    "name": "power_purchase"
+   },
+   {
+    "definition": "An airline buys capacity (block hours) from a regional operator, with monthly scheduling caps and wind-down mechanics.",
+    "example_contract_ids": [
+     "C002"
+    ],
+    "name": "capacity_purchase"
+   },
+   {
+    "definition": "Two companies combine complementary capabilities, typically with a trademark licence, territorial allocation, cost sharing or profit sharing and joint IP.",
+    "example_contract_ids": [
+     "C013",
+     "C018"
+    ],
+    "name": "strategic_partnership"
+   },
+   {
+    "definition": "A document that changes an existing agreement - extending dates, changing price indices, adding commitments or adjusting a contract sum - rather than creating a new relationship.",
+    "example_contract_ids": [
+     "C002",
+     "C007",
+     "C014",
+     "C019",
+     "C020"
+    ],
+    "name": "amendment_or_change_order"
+   },
+   {
+    "definition": "A buyer acquires a copy of software or source code, usually with a narrow internal-use licence and no resale rights.",
+    "example_contract_ids": [
+     "C012"
+    ],
+    "name": "technology_asset_purchase"
+   }
+  ]
+ }
+}

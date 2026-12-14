@@ -1,0 +1,598 @@
+{
+ "findings": [
+  {
+   "caveats": "The direction is only visible where the term is legible; many term clauses are redacted. The corpus also contains base agreements with fixed short terms that simply expired, and one amendment terminated a task order (C016) while extending the master term, so 'no shortening' is about the contract term, not scope.",
+   "claim": "In every relationship where a later document changed the contract duration, the duration moved later. I found no amendment that shortened a term: about 17 separate relationships extended it (for example a pilot term extended to 31 August 2024 and a supply term extended by two years with automatic renewals).",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Extensions appear to be driven by the buyer needing more time to transition or to consume capacity already paid for, and by the supplier wanting to keep the revenue stream. In several cases (C054, C091, C200) the extension is paired with a new minimum volume or prepayment, so the longer term is not free - it is exchanged for commitments. This is my inference from the amendments' recitals and unchanged pricing clauses.",
+   "fields": [
+    "initial_term_length",
+    "term_end_trigger",
+    "renewal_mechanism"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Assume a term you sign will be extended rather than cut: negotiate the renewal mechanics, notice periods and price reset at the start, because the counterparty will later ask for more time.",
+   "quotes": [
+    {
+     "contract_id": "C015",
+     "quote": "The Term of the Agreement and the First Task Order is hereby amended to extend to September 30, 2022"
+    },
+    {
+     "contract_id": "C222",
+     "quote": "shall be extended for a term of two years from the date hereof and shall automatically renew for successive one-year terms"
+    }
+   ],
+   "segment": "all relationships with an amendment in the sample",
+   "supporting_contract_ids": [
+    "C006",
+    "C015",
+    "C016",
+    "C017",
+    "C056",
+    "C074",
+    "C106",
+    "C141",
+    "C142",
+    "C144",
+    "C159",
+    "C220",
+    "C222",
+    "C232",
+    "C233",
+    "C234",
+    "C278"
+   ],
+   "supporting_count": 17,
+   "test": "For each relationship, compare initial_term_length and term_end_trigger in the latest document against the earliest: count relationships where the later term is longer; expect near 100%.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Counting documents rather than relationships would inflate the result because one relationship can produce many amendments (the 3M/Neogen chain alone has several). Some power-integration amendments were filed as a single consolidated exhibit, so each contract ID may contain several amendments.",
+   "claim": "Price and payment terms are the most frequently amended provisions: 29 of the amendment or restatement documents I read changed pricing, fees, royalty or payment mechanics, compared with 17 that changed term and 9 that changed scope.",
+   "counter_contract_ids": [
+    "C074",
+    "C115",
+    "C159",
+    "C220",
+    "C222",
+    "C225",
+    "C252"
+   ],
+   "counter_count": 7,
+   "explanation": "Price is where the parties' economic interests diverge every year (inflation, index, cost of goods, raw materials), so it is the first term to be revisited. Term-only amendments (the counters) usually appear where the commercial deal is stable and only time is running out.",
+   "fields": [
+    "unit_price_or_rate",
+    "pricing_basis",
+    "price_adjustment_mechanism",
+    "payment_terms_days",
+    "total_contract_value"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Fix the price-adjustment mechanism (index, cap, notice period) rather than only the opening price; this is the term most likely to be re-opened.",
+   "quotes": [
+    {
+     "contract_id": "C006",
+     "quote": "shall remain in effect until December 31, 2024 unless terminated earlier in accordance with the provisions of this Agreement"
+    }
+   ],
+   "segment": "all amended relationships",
+   "supporting_contract_ids": [
+    "C006",
+    "C008",
+    "C016",
+    "C038",
+    "C045",
+    "C061",
+    "C062",
+    "C099",
+    "C106",
+    "C113",
+    "C121",
+    "C123",
+    "C124",
+    "C144",
+    "C175",
+    "C187",
+    "C214",
+    "C227",
+    "C263",
+    "C264",
+    "C265",
+    "C268",
+    "C269",
+    "C270",
+    "C271",
+    "C275",
+    "C276",
+    "C277",
+    "C278"
+   ],
+   "supporting_count": 29,
+   "test": "Count amendment documents whose changes involve pricing_basis, unit_price_or_rate, total_contract_value, price_adjustment_mechanism or payment_terms_days versus those changing initial_term_length, minimum_commitment_amount or products_and_services_scope.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Prices are heavily redacted, so I could only read the direction in some documents. The Power Integrations figure counts one relationship (C263 is representative of repeated amendments to the same wafer agreement). A few changes are mixed (C091 extended term while rewriting volumes).",
+   "claim": "Where a price change is readable, it went up more often than down: I count about 10 relationships where the supplier's economics improved (new higher fees, index escalation, an added royalty, or larger commitments) against 3 where the buyer got a reduction.",
+   "counter_contract_ids": [
+    "C059",
+    "C175",
+    "C214"
+   ],
+   "counter_count": 3,
+   "explanation": "The upward movements are mostly formulaic (index or PPI-linked increases, time-based step-ups after an introductory discount period). The downward ones followed specific buyer leverage: a demand cut (C059), a restructuring of roles and tax credits (C175) and a settlement converting an over-payment into equity (C214).",
+   "fields": [
+    "unit_price_or_rate",
+    "price_adjustment_mechanism",
+    "price_increase_cap",
+    "revenue_share_royalty_or_commission_rate"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Expect prices to ratchet upward: ask for a cap, a hold period and a symmetric index (so prices fall when inputs fall), which is what the better-drafted agreements do.",
+   "quotes": [
+    {
+     "contract_id": "C016",
+     "quote": "reflecting a [**] increase to these Base fees beginning January 1, 2023"
+    },
+    {
+     "contract_id": "C214",
+     "quote": "TGL agrees to pay V Gallant a total consideration of United States Dollar Ten Million Eight Hundred Thousand (US$10,800,000.00)."
+    }
+   ],
+   "segment": "all amended relationships with legible pricing",
+   "supporting_contract_ids": [
+    "C016",
+    "C099",
+    "C113",
+    "C119",
+    "C121",
+    "C123",
+    "C124",
+    "C203",
+    "C263",
+    "C278"
+   ],
+   "supporting_count": 10,
+   "test": "Compare unit_price_or_rate or the price formula in the later document with the earlier one for the same relationship and classify up/down; count where the later document is higher or adds a royalty.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Redactions hide what was added in several restatements. Some counterexamples are not truly removals: C175 restated the deal after the roles reversed, and C091 deleted yearly volume figures but added a three-year remaining volume.",
+   "claim": "Substantive amendments add to the deal more often than they take away: 9 relationships expanded products, services, territory or responsibilities (a new NMPA registration step, a new content-provider channel, AI/GPU cloud services, extra storage tanks, new slide formats, added product lines), against 3 where scope was cut.",
+   "counter_contract_ids": [
+    "C059",
+    "C091",
+    "C175"
+   ],
+   "counter_count": 3,
+   "explanation": "Expansion is the path of least resistance: it does not require unwinding existing economics and is often justified by new products or regulatory steps. Cuts occur on demand collapse or when one party renegotiates the whole relationship.",
+   "fields": [
+    "products_and_services_scope",
+    "territory",
+    "field_of_use",
+    "order_mechanism"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "Scope creep is the norm: define change-order pricing and an acceptance gate in the base agreement, since later documents will add work rather than remove it.",
+   "quotes": [
+    {
+     "contract_id": "C175",
+     "quote": "EG4 shall purchase and Company shall supply TS4-A-Os (the \u201cOptimizers\u201d) and Tigo CCAs (\u201cCCAs\u201d) and TAPS (collectively the \u201cCompany Components\u201d) to EG4."
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C042",
+    "C097",
+    "C099",
+    "C144",
+    "C173",
+    "C187",
+    "C213",
+    "C280",
+    "C281"
+   ],
+   "supporting_count": 9,
+   "test": "Compare products_and_services_scope and territory in the later document against the earlier one; count relationships where items were added vs removed.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Five support IDs is a small base, and the shortfall language is often redacted. Some agreements pair minimums with capacity obligations rather than with shortfall payments (C010), so the pairing is common but not universal.",
+   "claim": "When a supply agreement sets a minimum purchase commitment, the minimum is almost always paired with a monetary consequence for shortfall: I found five agreements where a shortfall triggers a liquidated-damages or true-up payment, and only one with an annual minimum and no stated consequence.",
+   "counter_contract_ids": [
+    "C174"
+   ],
+   "counter_count": 1,
+   "explanation": "Suppliers enforce minimums financially because the commitment supports their capacity investment; the consequence is usually drafted as liquidated damages (or a take-or-pay balance) rather than a right to terminate. My inference from the clauses' repeated 'take or pay' framing.",
+   "fields": [
+    "minimum_commitment_amount",
+    "shortfall_consequence",
+    "liquidated_damages",
+    "volume_commitment_type"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "If you give a minimum, look for the shortfall consequence and whether it is credited, rolled over, or simply owed; negotiate credits and roll-over before signing.",
+   "quotes": [
+    {
+     "contract_id": "C202",
+     "quote": "Purchaser shall pay to Supplier as liquidated damages (\u201cOrder Shortfall Payment\u201d)"
+    }
+   ],
+   "segment": "supply agreements with minimum commitments",
+   "supporting_contract_ids": [
+    "C092",
+    "C120",
+    "C121",
+    "C202",
+    "C242"
+   ],
+   "supporting_count": 5,
+   "test": "Among contracts where minimum_commitment_amount is present, share where shortfall_consequence is non-empty.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "One clear counterexample exists: the Corcept agreement appears to have moved from Malaysia law in the earlier text (C143) to a U.S. state's law in the restatement (C144), so governing law can move inside a full restatement. I could not verify every restated clause against its base document.",
+   "claim": "Forum, arbitration and jury-waiver provisions are among the terms that are almost never the subject of renegotiation: in the roughly 40 amendment or restatement documents I read, none was amended as a substantive purpose, while party names and addresses were updated repeatedly.",
+   "counter_contract_ids": [
+    "C144"
+   ],
+   "counter_count": 1,
+   "explanation": "These clauses are boilerplate copied forward and are relatively low-value for either side compared with price, term or scope. Where a restatement is drafted by different counsel, the boilerplate may be refreshed silently, which is why the Corcept restatement is a caution.",
+   "fields": [
+    "governing_law",
+    "dispute_resolution",
+    "jury_trial_waiver"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "You will probably not get a second chance at forum, governing law or jury waiver: negotiate them once, at the start.",
+   "quotes": [],
+   "segment": "all amended relationships",
+   "supporting_contract_ids": [
+    "C006",
+    "C015",
+    "C016",
+    "C043",
+    "C045",
+    "C056",
+    "C062",
+    "C074",
+    "C076",
+    "C080",
+    "C099",
+    "C106",
+    "C113",
+    "C115",
+    "C121",
+    "C141",
+    "C142",
+    "C159",
+    "C173",
+    "C175",
+    "C187",
+    "C203",
+    "C213",
+    "C220",
+    "C222",
+    "C225",
+    "C232",
+    "C233",
+    "C234",
+    "C252",
+    "C263",
+    "C264",
+    "C265",
+    "C268",
+    "C269",
+    "C270",
+    "C271",
+    "C275",
+    "C276",
+    "C277",
+    "C278"
+   ],
+   "supporting_count": 41,
+   "test": "Count amendment documents where governing_law, dispute_resolution or jury_trial_waiver differs from the earlier document in the same relationship.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "The filer_role heuristic is imperfect (e.g., C001 is filed by the supplier but names Alcon as the terminating party), so I relied on the text's named holder rather than on filer_role. Two counters are mutual, not supplier-held, so the real asymmetry is buyer-only vs mutual.",
+   "claim": "Termination for convenience is granted to the buyer far more often than to the supplier: I found four agreements where only the buyer (the customer paying for supply) may terminate without cause, two where the right is mutual, and none where only the supplier has it.",
+   "counter_contract_ids": [
+    "C153",
+    "C242"
+   ],
+   "counter_count": 2,
+   "explanation": "Buyers are the ones who can walk away from demand, and suppliers accept this in exchange for minimums or fees. In the mutual cases the agreement is a revenue-sharing or fee-based service relationship where both sides have capital at risk.",
+   "fields": [
+    "termination_for_convenience",
+    "termination_notice_days",
+    "termination_fee"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "As a supplier, ask for a wind-down payment or minimum term; as a buyer, lock in the right to terminate on notice and make sure the termination fee is capped.",
+   "quotes": [
+    {
+     "contract_id": "C001",
+     "quote": "By ALCON, in its sole discretion, at any time during the term of this Agreement, for convenience and without cause, upon not less than six (6) months\u2019 written notice to SELLER"
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C001",
+    "C141",
+    "C144",
+    "C165"
+   ],
+   "supporting_count": 4,
+   "test": "Among contracts where termination_for_convenience is present, count by holder (buyer, supplier, mutual).",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Some security is paid by the buyer (C003, C091) and some by the supplier's counterparty (C242); direction therefore depends on who holds the money. The count mixes deposits, prepayments and letters of credit.",
+   "claim": "Payment security and prepayment are added over time, never removed: seven relationships show a later document introducing a prepayment, deposit, letter of credit, reserve account or performance-guarantee insurance that the earlier document did not have.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Security is added when credit exposure grows (larger volumes, longer terms, expansion capacity) and is retained in restatements. Suppliers push for prepayment or letters of credit; buyers who prepay ask for credits against invoices, which appears in C003 and C173.",
+   "fields": [
+    "prepayment_or_deposit",
+    "performance_security",
+    "termination_fee",
+    "credit"
+   ],
+   "pattern_type": "direction_of_change",
+   "principal_takeaway": "If you are the supplier, ask for prepayment or a letter of credit early, because it is easier to add than to remove; if you are the buyer prepaying, insist on a credit against future invoices and an interest/return mechanism.",
+   "quotes": [
+    {
+     "contract_id": "C242",
+     "quote": "Within 10 Business Days of the Effective Date, Customer shall deposit with Service Provider the Deposit in an amount of $[***]."
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C003",
+    "C091",
+    "C092",
+    "C173",
+    "C176",
+    "C241",
+    "C242"
+   ],
+   "supporting_count": 7,
+   "test": "For each relationship, compare prepayment_or_deposit and performance_security between the earlier and later document; count additions and removals.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Restatements are also filed simply because the parties (or their acquirers) want one clean document, and C175 shows a restatement less than six months after the base. Without the full amendment chain for every relationship this is a tendency, not a rule.",
+   "claim": "Full restatements are used to consolidate a long chain of piecemeal amendments: 8 relationships were restated (or amended for the 83rd time) after years of incremental changes, and the restatements reset term, price and scope in one document.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "Piecemeal amendments accumulate inconsistent exhibits and cross-references; a restatement lets both sides re-price and re-scope at once. In C121 and C173 the restatement also changed the buyer-specific protections, not just the numbers.",
+   "fields": [
+    "document_type",
+    "initial_term_length",
+    "unit_price_or_rate",
+    "products_and_services_scope"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Expect a restatement every few years in a long relationship, and treat it as a full renegotiation: the other side will try to reset everything, so prepare your priority terms in advance.",
+   "quotes": [],
+   "segment": "long-running relationships",
+   "supporting_contract_ids": [
+    "C002",
+    "C017",
+    "C089",
+    "C121",
+    "C144",
+    "C173",
+    "C187",
+    "C226"
+   ],
+   "supporting_count": 8,
+   "test": "Count relationships where document_type is base_agreement or restated and the same relationship has 3+ prior amendment documents.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Redaction hides many product changes, and this pattern partly reflects that base agreements are filed with product schedules while amendments are filed only when something changed.",
+   "claim": "Amendments cluster around new product or regulatory steps: six of the amendments I read added a product line, a regulatory filing step or new storage/service locations (a new NMPA step, GPU/AI cloud services, new tanks, new slide formats).",
+   "counter_contract_ids": [
+    "C059",
+    "C091"
+   ],
+   "counter_count": 2,
+   "explanation": "Each new product or jurisdiction requires a written scope change, so the amendment becomes the vehicle for the launch. The same is true in reverse when a product is discontinued.",
+   "fields": [
+    "products_and_services_scope",
+    "territory",
+    "regulatory_responsibility"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Keep a standing change-order template and pre-agreed pricing for added products, because product additions will come.",
+   "quotes": [],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C042",
+    "C097",
+    "C213",
+    "C278",
+    "C280",
+    "C281"
+   ],
+   "supporting_count": 6,
+   "test": "Count amendment documents where products_and_services_scope or territory contains a new item compared with the prior document.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "The caps in several documents are redacted, so I could only read the structure, not the size. Liability caps are also not the only protection: carve-outs for indemnities and confidentiality often do the real work.",
+   "claim": "Where liability caps appear in service agreements, they are tied to fees (a month's or a year's fees) and are paired with broad carve-outs for indemnities, confidentiality, gross negligence and willful misconduct, so the cap covers only the middle of the risk range.",
+   "counter_contract_ids": [],
+   "counter_count": 0,
+   "explanation": "A fee-based cap transfers the risk of catastrophic loss back to the buyer unless an indemnity applies, so the realistic protection for the buyer is the indemnity and confidentiality carve-outs. I read this as a deliberate allocation: the provider prices the service, not the catastrophic risk.",
+   "fields": [
+    "liability_cap",
+    "liability_cap_basis",
+    "liability_limitation_carve_outs",
+    "consequential_damages_exclusion"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Do not rely on the cap: negotiate the carve-outs (indemnity, confidentiality, gross negligence) and make sure the cap is at least annual fees, not monthly.",
+   "quotes": [
+    {
+     "contract_id": "C153",
+     "quote": "The Service Provider\u2019s maximum liability for any calendar month shall not exceed the monthly service fee payable by the Developer"
+    }
+   ],
+   "segment": "service and supply agreements with liability caps",
+   "supporting_contract_ids": [
+    "C152",
+    "C153",
+    "C204",
+    "C205",
+    "C241",
+    "C242"
+   ],
+   "supporting_count": 6,
+   "test": "Among contracts with liability_cap present, count those where liability_limitation_carve_outs lists at least two categories and liability_cap_basis is a fee-based formula.",
+   "testable_by_extraction": true
+  },
+  {
+   "caveats": "Dates are often signing dates rather than filing dates and some base agreements predate the exhibit (e.g., older agreements folded into later filings). The four long gaps are all relationships where the first filed change was already a restatement or a late amendment, so I may simply not have the intermediate documents.",
+   "claim": "The first change usually comes within about a year or two: in 13 relationships the first later document arrived within three years of the base (several within six to twelve months), while only 4 had a first visible change after three or more years.",
+   "counter_contract_ids": [
+    "C015",
+    "C017",
+    "C089",
+    "C121"
+   ],
+   "counter_count": 4,
+   "explanation": "New products, capacity needs and regulatory steps force early revisions; the long gaps tend to precede restatements or terminations. This is an inference from the document dates.",
+   "fields": [
+    "effective_date",
+    "document_type"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Plan for a revision in the first year: keep pricing schedules and change-order mechanics ready, rather than assuming a five-year quiet period.",
+   "quotes": [],
+   "segment": "relationships with multiple documents",
+   "supporting_contract_ids": [
+    "C006",
+    "C045",
+    "C056",
+    "C074",
+    "C090",
+    "C147",
+    "C148",
+    "C213",
+    "C220",
+    "C233",
+    "C234",
+    "C262",
+    "C277"
+   ],
+   "supporting_count": 13,
+   "test": "For each relationship, compute months between the effective_date of the earliest document and the earliest later document; count relationships under 36 months.",
+   "testable_by_extraction": true
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C174",
+    "C175"
+   ],
+   "definition": "Allocation of the Section 45X advanced manufacturing production tax credit between the manufacturer and its customer: who is the claimant, which party must provide the certification and material-assistance certificate, how the credit is monetized, how proceeds are shared and who bears repayment or penalties.",
+   "term": "45X Production Tax Credit sharing"
+  },
+  {
+   "contract_ids": [
+    "C002"
+   ],
+   "definition": "Liquidated damages payable by the manufacturer if an item of equipment is not GMP-ready for commercial production by its Equipment Commercial Readiness Date, with phase-specific caps and exceptions for manufacturer delays, buyer-caused delays and force majeure.",
+   "term": "Equipment Readiness Damages"
+  },
+  {
+   "contract_ids": [
+    "C144"
+   ],
+   "definition": "Revenue thresholds that the distributor's business must meet for an exclusivity period to automatically extend (and that reinstate exclusivity if met again after it lapses).",
+   "term": "Exclusivity Requirements"
+  },
+  {
+   "contract_ids": [
+    "C072"
+   ],
+   "definition": "A software/materials escrow with defined release triggers (business termination, insolvency, prolonged force majeure), an escrow license limited to continuing the service, verification and testing rights, and post-release certification of destruction.",
+   "term": "Escrowed Materials and Release Events"
+  },
+  {
+   "contract_ids": [
+    "C242"
+   ],
+   "definition": "Buyer-provided replacement equipment held in reserve at the supplier's facility to replace non-functional units, with replenishment obligations and no extra storage cost.",
+   "term": "Bench Units / reserve units"
+  },
+  {
+   "contract_ids": [
+    "C231"
+   ],
+   "definition": "A right of first refusal over any sale of the facility or of an ownership interest in it, with an option period, a matching mechanic and consequences for the agreement term if the right is not exercised - broader than a change-of-control consent.",
+   "term": "Right of first refusal on Facility Sale"
+  },
+  {
+   "contract_ids": [
+    "C223",
+    "C224"
+   ],
+   "definition": "The share of a facility's transfer volume of shipment attributable to the customer's operations, measured annually and used to decide whether cost allocations or manufacturing-absorption costs should be adjusted or remitted.",
+   "term": "TVOS Percentage"
+  },
+  {
+   "contract_ids": [
+    "C274"
+   ],
+   "definition": "The capital cost of installing a production line for a new product format and the excess per-unit formatting/packaging cost, each with thresholds, elections to share the cost, and independent packaging rights if the supplier declines.",
+   "term": "Automation Costs and Incremental Manufacturing Costs"
+  },
+  {
+   "contract_ids": [
+    "C261"
+   ],
+   "definition": "The buyer's right, after regulatory approval, to require the seller to purchase a defined stockpiled amount of product at an agreed price, exercisable within a set period.",
+   "term": "Stockpile Put Option"
+  },
+  {
+   "contract_ids": [
+    "C241"
+   ],
+   "definition": "A fee paid for the right to reserve additional capacity, creditable against future facility fees if exercised and retained by the supplier if not.",
+   "term": "Option Fee / Expansion Option"
+  },
+  {
+   "contract_ids": [
+    "C130",
+    "C131"
+   ],
+   "definition": "A sharing of trading losses between the marketing agent and the producer for any calculation period, carried forward and deducted from later invoices.",
+   "term": "Loss Participation"
+  }
+ ],
+ "notes": "This sample contains 283 filed documents but only about 50 relationships with more than one document, so the evidence on renegotiation rests on a relatively small set of relationships (many of them long-running supplier arrangements such as Lonza, Power Integrations, Corcept, IDEXX and Blockfusion). Several documents are duplicate filings of the same text by different filers (e.g., C018/C019, C029/C030, C087/C088, C107/C108, C164/C165, C166/C167, C184/C185, C209/C210, C211/C212, C254/C255/C257), which inflates document counts but not relationship counts. Many prices, volumes and caps are redacted, so direction was unreadable in a significant share of amendments. The filer_role tag is a heuristic and is wrong or unclear in several relationships (for example C001 is filed by Lifecore but the termination right sits with Alcon, and C009's role is unclear). Relationship ids sometimes bundle independent agreements rather than amendments (e.g., R52 includes a supply agreement and an amendment; R204 includes two separate vehicle production agreements; R2241 includes a CPA and its amendments). SEC filing dates are not signing dates and I used the dates in the document text wherever possible. Finally, I looked for administrative-only amendments (addresses, notice details, renamed entities) and found that they nearly always ride along with a commercial change (C220 address change plus term extension; C252 notice block plus aircraft schedule), not that they never occur.",
+ "null_results": [
+  {
+   "looked_for": "Any amendment that shortened a contract term.",
+   "what_was_found": "None. Every readable term change moved the end date later, including repeated extensions of the same agreement (C232, C233, C234 all extended the commencement deadline)."
+  },
+  {
+   "looked_for": "A downward index-driven price adjustment (symmetry in escalation clauses).",
+   "what_was_found": "The clauses are written symmetrically (e.g., steel-cost formulas that credit the buyer on a negative adjustment in C204/C205; tariff adjustments that apply in either direction in C188-C195), but no filed amendment in this sample documented a downward index adjustment. The only visible price reductions came from commercial renegotiation (C059, C214), not from the index mechanism."
+  },
+  {
+   "looked_for": "Removal of exclusivity before the end of the term.",
+   "what_was_found": "No clear case. Where exclusivity ended it was at expiry or via a full restatement that changed roles (C175), not through an amendment that simply removed an exclusivity clause."
+  },
+  {
+   "looked_for": "Renegotiation of the arbitration seat or forum-selection clause.",
+   "what_was_found": "None found. Amendments carry the forum provisions forward unchanged; the only forum-related changes I saw were ancillary (notice addresses in C252) and, possibly, the governing-law boilerplate refreshed in the Corcept restatement (C144)."
+  }
+ ]
+}

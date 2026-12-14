@@ -1,0 +1,761 @@
+{
+ "findings": [
+  {
+   "caveats": "Counts are approximate; several agreements are frameworks or have exhibits omitted, and some safety-stock terms may be redacted or contained in an SOW.",
+   "claim": "Safety stock or buffer inventory obligations appear in only about one third of the pharma/medtech manufacturing agreements reviewed (9 of ~30), and almost always where the buyer supplies critical materials or reserves dedicated capacity.",
+   "counter_contract_ids": [
+    "C008",
+    "C010",
+    "C022",
+    "C023",
+    "C024",
+    "C037",
+    "C045",
+    "C056",
+    "C066",
+    "C075",
+    "C079",
+    "C092",
+    "C097",
+    "C114",
+    "C136",
+    "C138",
+    "C148",
+    "C153",
+    "C158",
+    "C167"
+   ],
+   "counter_count": 20,
+   "explanation": "Where the buyer owns the critical input (cell banks, API, equipment) or reserves a dedicated suite, the parties use safety stock to bridge shortage and batch failure. In commodity or standard hardware supply deals the same protection is usually absent and the buyer relies on warranty replacement or market purchase.",
+   "fields": [
+    "safety_stock",
+    "contracted_quantity_or_capacity"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Ask for an explicit safety-stock obligation with agreed weeks of cover and buyer-owned replenishment triggers; it is realistic in pharma/medtech but unusual in hardware supply.",
+   "quotes": [
+    {
+     "contract_id": "C184",
+     "quote": "During the Term of this Agreement, Parent agrees to hold and store approximately [* * *] weeks of safety stock of Products, on a Product Group basis (\u201cParent Safety Stock\u201d).",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C182",
+     "quote": "Command will purchase [***] months raw materials in excess of the forecasted volumes to support sub assembly safety stock production levels.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C136",
+     "quote": "WuXi Biologics shall maintain at all times a safety stock of Materials sufficient to meet the applicable Volume Requirements",
+     "check": "reattributed from C169"
+    }
+   ],
+   "segment": "pharma/medtech manufacturing and supply agreements",
+   "supporting_contract_ids": [
+    "C007",
+    "C099",
+    "C112",
+    "C126",
+    "C131",
+    "C147",
+    "C169",
+    "C182",
+    "C184"
+   ],
+   "supporting_count": 9,
+   "test": "share of contracts with safety_stock present, among manufacturing/supply agreements in pharma and medtech",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 3,
+    "supporting_ids_listed": 9
+   }
+  },
+  {
+   "caveats": "Step-in rights may also sit outside the filed agreement (side letters, supply schedules not filed); counts are approximate.",
+   "claim": "Contractual second-source rights or a right to manufacture the supplier's product after a supply failure are rare (about 10 of the contracts reviewed) and cluster in strategic pharma/medical, automotive and government-backed agreements rather than in standard hardware supply.",
+   "counter_contract_ids": [
+    "C008",
+    "C010",
+    "C014",
+    "C022",
+    "C023",
+    "C037",
+    "C042",
+    "C045",
+    "C056",
+    "C066",
+    "C075",
+    "C079",
+    "C085",
+    "C092",
+    "C097",
+    "C114",
+    "C126",
+    "C136",
+    "C138",
+    "C153",
+    "C158",
+    "C159",
+    "C162",
+    "C167",
+    "C169",
+    "C172",
+    "C178",
+    "C181",
+    "C182",
+    "C184"
+   ],
+   "counter_count": 30,
+   "explanation": "A second-source or step-in licence is expensive for the supplier and only acceptable where the buyer has strategic leverage, a long-term relationship, or a regulated product whose loss would be catastrophic. In ordinary hardware purchase contracts the supplier instead limits warranty and disclaims liability.",
+   "fields": [
+    "second_source_rights",
+    "step_in_or_manufacturing_license",
+    "business_continuity_plan"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "If uninterrupted supply matters, negotiate an express second-source or step-in licence with defined trigger events; otherwise the ordinary warranty/replacement remedy is all you will have.",
+   "quotes": [
+    {
+     "contract_id": "C183",
+     "quote": "CBI shall grant to Axogen a contingent right and license to manufacture the Devices for a limited period",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C111",
+     "quote": "due to the occurrence of any of the following conditions: (a) a Healeon Change of Control; (b) an Insolvency Event of Healeon; or (c) a failure of Healeon to fulfill a Purchase Order",
+     "check": "verified"
+    }
+   ],
+   "segment": "all supply and manufacturing agreements",
+   "supporting_contract_ids": [
+    "C021",
+    "C024",
+    "C047",
+    "C074",
+    "C099",
+    "C105",
+    "C111",
+    "C125",
+    "C176",
+    "C183"
+   ],
+   "supporting_count": 10,
+   "test": "share of contracts with second_source_rights present or step_in_or_manufacturing_license present, all types",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 10
+   }
+  },
+  {
+   "caveats": "Only three Bitmain agreements, and they use the same template repeatedly, so the pattern reflects one supplier's template rather than the whole hardware industry.",
+   "claim": "In standard cryptocurrency-mining hardware contracts the supplier keeps nearly every supply-risk protection for itself: no discontinuation notice, no second source, 'as is' products, and a one-year repair/replace warranty.",
+   "counter_contract_ids": [
+    "C043",
+    "C085",
+    "C176"
+   ],
+   "counter_count": 3,
+   "explanation": "The Bitmain template allocates all product and market risk to the purchaser, consistent with a seller's market for mining hardware. By contrast, buyer-protective hardware agreements (Manscaped, AOI, Arlo) include notice, last-time-buy or escrow mechanisms.",
+   "fields": [
+    "discontinuation_notice",
+    "second_source_rights",
+    "warranty_scope",
+    "warranty_remedy_exclusive",
+    "liability_cap"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Treat hardware supply from a dominant vendor as a commodity purchase and build your own buffer and alternate source; do not expect EOL notice or step-in.",
+   "quotes": [
+    {
+     "contract_id": "C042",
+     "quote": "BITMAIN has the right to discontinue the sales of the Products and to make changes to its Products at any time, without prior approval from or notice to the Purchaser.",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C014",
+     "quote": "The Warranty Period shall start on the Warranty Start Date and end on the 365th day after the Warranty Start Date.",
+     "check": "verified"
+    }
+   ],
+   "segment": "cryptocurrency mining hardware supply",
+   "supporting_contract_ids": [
+    "C014",
+    "C042",
+    "C159"
+   ],
+   "supporting_count": 3,
+   "test": "share with discontinuation_notice present among contracts in the cryptocurrency mining hardware segment",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 3
+   }
+  },
+  {
+   "caveats": "Not all minimum commitments are quantified in the filed text; some are in redacted schedules.",
+   "claim": "Where the buyer makes binding volume commitments, the supplier usually gets reserved or dedicated capacity in exchange, but the buyer's remedy for the supplier's shortfall is typically a fee or forecast adjustment rather than assured alternate supply.",
+   "counter_contract_ids": [
+    "C115",
+    "C181"
+   ],
+   "counter_count": 2,
+   "explanation": "The contracts pair a buyer commitment with a supplier capacity reservation, and the shortfall remedy protects the supplier's margin, not the buyer's access to product. This is a deliberate allocation: the buyer pays for capacity, not for output.",
+   "fields": [
+    "minimum_commitment_amount",
+    "volume_commitment_type",
+    "shortfall_consequence",
+    "contracted_quantity_or_capacity"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "When you commit volume, tie the commitment to an enforceable capacity or output guarantee and a right to source elsewhere without penalty if the supplier misses.",
+   "quotes": [
+    {
+     "contract_id": "C169",
+     "quote": "WUXI BIOLOGICS shall reserve the MFG 6.2 Facility to exclusively manufacture API for AMICUS and not for the use of any other customer in exchange for an annual \u201cSuite Reservation Fee\u201d",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C045",
+     "quote": "If Travere (together with its Affiliates) does not purchase the Minimum Requirement during any Contract Year, then within [***] after the end of such Contract Year, Travere shall pay Catalent the difference between",
+     "check": "verified"
+    }
+   ],
+   "segment": "long-term supply agreements with minimum volumes",
+   "supporting_contract_ids": [
+    "C045",
+    "C091",
+    "C126",
+    "C138",
+    "C169",
+    "C173",
+    "C184"
+   ],
+   "supporting_count": 7,
+   "test": "share of contracts with minimum_commitment_amount present that also have contracted_quantity_or_capacity present",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "Some LDs are in exhibits not filed, and rates are redacted in many documents.",
+   "claim": "Late-delivery liquidated damages are common but capped at roughly 5-20% of the order value and are expressly the buyer's sole remedy, so they compensate price rather than supply.",
+   "counter_contract_ids": [
+    "C014",
+    "C042",
+    "C159",
+    "C172",
+    "C181",
+    "C183"
+   ],
+   "counter_count": 6,
+   "explanation": "The caps track a negotiated estimate of delay loss, and the exclusive-remedy language prevents the buyer from claiming cover damages. The contracts that lack LDs instead rely on cancellation or warranty replacement.",
+   "fields": [
+    "liquidated_damages",
+    "late_delivery_remedy"
+   ],
+   "pattern_type": "trade_off",
+   "principal_takeaway": "Do not rely on LDs for supply continuity; negotiate priority allocation, safety stock or step-in alongside any LD.",
+   "quotes": [
+    {
+     "contract_id": "C117",
+     "quote": "Supplier shall pay to BUYER liquidated damages (\u201cDelay Damages\u201d) at the rate of one half percent (0.5%) of the value of the delayed delivery (computed basis Purchase Order price), per week (or part thereof) of delay",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C162",
+     "quote": "Purchaser shall be entitled to a penalty credit of 0.5% of the applicable Order value per week of delay, not to exceed 5% of such Order value.",
+     "check": "verified"
+    }
+   ],
+   "segment": "all supply agreements with express delivery schedules",
+   "supporting_contract_ids": [
+    "C021",
+    "C043",
+    "C051",
+    "C085",
+    "C087",
+    "C105",
+    "C117",
+    "C162",
+    "C182"
+   ],
+   "supporting_count": 9,
+   "test": "median liquidated_damages cap across contracts with liquidated_damages present",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 9
+   }
+  },
+  {
+   "caveats": "Warranty language is often in a separate quality agreement that is not filed.",
+   "claim": "Express product warranties in supply agreements almost always offer replacement or refund as the sole remedy, and very few add a supply-continuation remedy for repeated failures.",
+   "counter_contract_ids": [
+    "C024",
+    "C111",
+    "C176"
+   ],
+   "counter_count": 3,
+   "explanation": "Replacement/refund is the standard warranty remedy because the supplier can perform it without continuing production. Supply-continuation remedies require a separate step-in architecture and are reserved for strategic relationships.",
+   "fields": [
+    "warranty_remedy",
+    "warranty_remedy_exclusive",
+    "second_source_rights"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Ask for a remedy ladder that ends in a manufacturing licence or second-source right, because the default replacement/refund remedy does nothing when the supplier cannot supply at all.",
+   "quotes": [
+    {
+     "contract_id": "C030",
+     "quote": "West will replace any of the Products shown to be nonconforming to the limited Product warranty set forth in this section or, at Customer's option, provide Customer with a credit for the amount paid for the nonconforming Products",
+     "check": "verified"
+    }
+   ],
+   "segment": "supply agreements with an express product warranty",
+   "supporting_contract_ids": [
+    "C014",
+    "C030",
+    "C042",
+    "C085",
+    "C105",
+    "C126",
+    "C159",
+    "C172",
+    "C183"
+   ],
+   "supporting_count": 9,
+   "test": "share of contracts with warranty_remedy_exclusive = true among contracts with warranty_remedy present",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 9
+   }
+  },
+  {
+   "caveats": "Thresholds are often buried in definitions and exhibits, and redactions can hide them.",
+   "claim": "The trigger for losing exclusivity or gaining step-in rights is a repeated or prolonged supply failure, typically measured over 60-90 days or 2-4 failures in a 12-24 month period, not a single late delivery.",
+   "counter_contract_ids": [
+    "C085",
+    "C172"
+   ],
+   "counter_count": 2,
+   "explanation": "The trigger metrics are designed to distinguish a genuine systemic failure from an ordinary delay, and in several agreements the parties continue performing while the trigger is investigated or disputed.",
+   "fields": [
+    "second_source_rights",
+    "step_in_or_manufacturing_license",
+    "termination_for_supply_or_quality_failure"
+   ],
+   "pattern_type": "sequence",
+   "principal_takeaway": "Negotiate short, objective trigger metrics and a deemed-failure mechanism; long cure periods can exhaust clinical or commercial supply first.",
+   "quotes": [
+    {
+     "contract_id": "C183",
+     "quote": "CBI fails to fulfill confirmed purchase orders for the Devices four (4) times in any continuous twenty four (24) month period",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C111",
+     "quote": "due to the occurrence of any of the following conditions: (a) a Healeon Change of Control; (b) an Insolvency Event of Healeon; or (c) a failure of Healeon to fulfill a Purchase Order",
+     "check": "verified"
+    }
+   ],
+   "segment": "contracts with step-in or second-source provisions",
+   "supporting_contract_ids": [
+    "C021",
+    "C024",
+    "C047",
+    "C074",
+    "C099",
+    "C105",
+    "C111",
+    "C125",
+    "C176",
+    "C183"
+   ],
+   "supporting_count": 10,
+   "test": "median days/failures threshold in contracts with second_source_rights present, computed from termination_for_supply_or_quality_failure text",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 10
+   }
+  },
+  {
+   "caveats": "Carve-outs are expressed differently across agreements and are hard to count automatically.",
+   "claim": "Even where step-in or a manufacturing licence exists, it is commonly limited by the supplier's core know-how carve-out, so the buyer gets the product design and tooling but not the supplier's process.",
+   "counter_contract_ids": [
+    "C074",
+    "C125"
+   ],
+   "counter_count": 2,
+   "explanation": "Suppliers protect their process know-how because it is the source of their competitive advantage, while granting enough design and tooling rights for the buyer to keep serving patients or customers.",
+   "fields": [
+    "step_in_or_manufacturing_license",
+    "ip_license_grant",
+    "technology_transfer"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "When you negotiate step-in, specify exactly which documents, recipes, test methods and processes are transferred, and put the rest in escrow.",
+   "quotes": [
+    {
+     "contract_id": "C183",
+     "quote": "that are not part of CBI's proprietary manufacturing methods",
+     "check": "verified"
+    }
+   ],
+   "segment": "contracts with step-in or manufacturing licences",
+   "supporting_contract_ids": [
+    "C021",
+    "C047",
+    "C111",
+    "C176",
+    "C183"
+   ],
+   "supporting_count": 5,
+   "test": "share of contracts with step_in_or_manufacturing_license present whose text contains a know-how carve-out",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 5
+   }
+  },
+  {
+   "caveats": "Escrow arrangements may be in separate agreements that were not filed.",
+   "claim": "IP escrow is essentially absent from this sample: only one agreement (C176) provides for source-code or technical-package escrow, and even there release is limited to defined stability trigger events.",
+   "counter_contract_ids": [
+    "C014",
+    "C042",
+    "C047",
+    "C085",
+    "C111",
+    "C125",
+    "C159",
+    "C162",
+    "C172",
+    "C183",
+    "C184"
+   ],
+   "counter_count": 11,
+   "explanation": "Escrow is costly to administer and suppliers resist releasing source code, so it appears only in long, strategic software-intensive supply relationships.",
+   "fields": [
+    "step_in_or_manufacturing_license",
+    "business_continuity_plan"
+   ],
+   "pattern_type": "absence",
+   "principal_takeaway": "If your supplier's failure would strand you, negotiate an IP escrow with defined release events; it is not a market default.",
+   "quotes": [
+    {
+     "contract_id": "C176",
+     "quote": "Supplier shall, promptly after the Effective Date, deposit into escrow (the \u201cEscrow\u201d) the Source Code for any Software embedded in, or used in connection with the development of, the Products",
+     "check": "verified"
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C176"
+   ],
+   "supporting_count": 1,
+   "test": "count of contracts where step_in_or_manufacturing_license text contains 'escrow'",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 1
+   }
+  },
+  {
+   "caveats": "Exclusivity is often scattered across clauses and exhibits.",
+   "claim": "Exclusivity is asymmetric: buyers commonly grant the supplier an exclusive manufacturing right, but supplier-side restrictions on serving other customers are usually limited to a specific field or product and come with carve-outs.",
+   "counter_contract_ids": [
+    "C010",
+    "C022",
+    "C056",
+    "C085",
+    "C172",
+    "C178",
+    "C181",
+    "C184",
+    "C126"
+   ],
+   "counter_count": 9,
+   "explanation": "Manufacturers will not generally give up their broader customer base, so the buyer obtains exclusivity only for the buyer's field or product, while the supplier's manufacturing exclusivity is often full.",
+   "fields": [
+    "exclusivity",
+    "non_compete_non_solicit"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Expect to give exclusivity if you want dedicated capacity; negotiate field-limited supplier exclusivity and carve-outs for the supplier's general business.",
+   "quotes": [
+    {
+     "contract_id": "C013",
+     "quote": "BSL shall serve as Verde\u2019s exclusive supplier of engineered biochar for asphalt and road construction applications in the United States",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C182",
+     "quote": "Command shall not accept a new sizeable customer without KORU\u2019s written consent to develop, manufacture, supply, distribute or market any subcutaneous mechanical pump delivery system or products that directly competes with KORU\u2019s Products covered in this Agreement.",
+     "check": "verified"
+    }
+   ],
+   "segment": "manufacturing and supply agreements",
+   "supporting_contract_ids": [
+    "C013",
+    "C083",
+    "C119",
+    "C134",
+    "C141",
+    "C169",
+    "C176"
+   ],
+   "supporting_count": 7,
+   "test": "share with exclusivity = exclusive in favor of supplier vs in favor of buyer, among manufacturing agreements",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "Tooling ownership is often in an exhibit, and some tooling is owned by the supplier despite buyer funding.",
+   "claim": "Buyer-owned tooling and equipment is common, but ownership alone does not give the buyer the right to use it to manufacture; access or licence language is separate and narrower.",
+   "counter_contract_ids": [
+    "C014",
+    "C042",
+    "C159"
+   ],
+   "counter_count": 3,
+   "explanation": "The contracts distinguish title (often the buyer's when it funded the tooling) from the right to operate the tooling (usually the supplier's while the agreement runs), and a step-in licence is needed to convert one into the other.",
+   "fields": [
+    "tooling_ownership",
+    "step_in_or_manufacturing_license",
+    "performance_site"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "If you pay for tooling, also negotiate an express right to access and use it (or move it) on defined triggers.",
+   "quotes": [
+    {
+     "contract_id": "C126",
+     "quote": "Insulet has provided certain capital equipment to Supplier for use in the manufacture of Pod Products, which equipment is described on Exhibit G attached hereto (such capital equipment, the \u201cInsulet Equipment\u201d).",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C108",
+     "quote": "All Tooling used to manufacture the Seller Supplied Products is owned by Seller (\u201cSeller Tooling\u201d). Buyer has no right, title, or interest in or to any of the Seller Tooling.",
+     "check": "verified"
+    }
+   ],
+   "segment": "contract manufacturing agreements",
+   "supporting_contract_ids": [
+    "C033",
+    "C047",
+    "C108",
+    "C126",
+    "C170",
+    "C182"
+   ],
+   "supporting_count": 6,
+   "test": "share of contracts with tooling_ownership = buyer that also have second_source_rights or step_in_or_manufacturing_license present",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Term lengths vary by product and are sometimes indefinite; counts are approximate.",
+   "claim": "Agreements that create very long supply terms (10+ years or perpetual) are concentrated in energy, mining, government-backed strategic supply and specialized medical manufacturing, and these are also the agreements most likely to contain backstop or step-in rights.",
+   "counter_contract_ids": [
+    "C001",
+    "C002",
+    "C014",
+    "C042",
+    "C043",
+    "C085",
+    "C105",
+    "C172",
+    "C178",
+    "C182"
+   ],
+   "counter_count": 10,
+   "explanation": "Long-lived capital-intensive facilities need long-term offtake to be financeable, and financiers and strategic buyers demand continuity rights. Short consumer hardware deals do not need either.",
+   "fields": [
+    "initial_term_length",
+    "step_in_or_manufacturing_license",
+    "second_source_rights"
+   ],
+   "pattern_type": "variation_by_segment",
+   "principal_takeaway": "Long-term supply terms should be paired with step-in, escrow and continuity rights; outside strategic sectors you will rarely get them by default.",
+   "quotes": [
+    {
+     "contract_id": "C115",
+     "quote": "This Agreement shall be in effect starting on the Effective Date and, until and unless extended or terminated earlier in accordance with this Agreement, expire on December 31, 2037.",
+     "check": "reattributed from C087"
+    }
+   ],
+   "segment": "all",
+   "supporting_contract_ids": [
+    "C087",
+    "C115",
+    "C164",
+    "C181",
+    "C184",
+    "C173",
+    "C176"
+   ],
+   "supporting_count": 7,
+   "test": "share with step_in_or_manufacturing_license present among contracts with initial_term_length >= 10 years vs < 5 years",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 7
+   }
+  },
+  {
+   "caveats": "Not all agreements mention subcontracting, and some flow-down obligations are in quality agreements.",
+   "claim": "Supplier responsibility for subcontractor failures is expressly stated in about half of the manufacturing agreements that use subcontractors; the other half leaves the buyer to chase the subcontractor.",
+   "counter_contract_ids": [
+    "C021",
+    "C137",
+    "C159"
+   ],
+   "counter_count": 3,
+   "explanation": "Where the supplier remains liable it bears the risk it can price; where it does not, the buyer must qualify and monitor each sub-tier supplier itself.",
+   "fields": [
+    "subcontracting_restriction"
+   ],
+   "pattern_type": "prevalence",
+   "principal_takeaway": "Require a 'remain liable for subcontractors' clause and flow-down of quality and continuity obligations.",
+   "quotes": [
+    {
+     "contract_id": "C035",
+     "quote": "the Supplier shall be liable to the Recipient for all acts and omissions of its subcontractors as if they were its own",
+     "check": "reattributed from C085"
+    }
+   ],
+   "segment": "manufacturing agreements that permit subcontracting",
+   "supporting_contract_ids": [
+    "C046",
+    "C085",
+    "C099",
+    "C162",
+    "C172",
+    "C176"
+   ],
+   "supporting_count": 6,
+   "test": "share of contracts with subcontracting_restriction present whose text states the supplier remains liable for subcontractors",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 1,
+    "supporting_ids_listed": 6
+   }
+  },
+  {
+   "caveats": "Force majeure is broadly drafted and courts may still require payment for delivered goods; this finding is about contractual allocation, not legal outcome.",
+   "claim": "Force majeure clauses typically exclude market conditions and the buyer's payment obligation, but they still suspend the supplier's delivery obligation without imposing a replacement-supply obligation.",
+   "counter_contract_ids": [
+    "C154",
+    "C183"
+   ],
+   "counter_count": 2,
+   "explanation": "The supplier wants protection against events it cannot control, while the buyer wants to keep paying only for delivered product. The result is a suspension with no affirmative duty to source elsewhere.",
+   "fields": [
+    "force_majeure",
+    "force_majeure_termination_threshold_days"
+   ],
+   "pattern_type": "asymmetry",
+   "principal_takeaway": "Negotiate a duty to use reasonable endeavours to restore supply and a right to source elsewhere during force majeure, plus a short termination threshold.",
+   "quotes": [
+    {
+     "contract_id": "C181",
+     "quote": "but excluding market conditions of any nature",
+     "check": "verified"
+    },
+    {
+     "contract_id": "C042",
+     "quote": "use its best effort to remove any such causes and resume performance under this Agreement as soon as reasonably practicable and mitigate its effects.",
+     "check": "verified"
+    }
+   ],
+   "segment": "all supply agreements with a force majeure clause",
+   "supporting_contract_ids": [
+    "C014",
+    "C042",
+    "C085",
+    "C146",
+    "C159",
+    "C164",
+    "C181"
+   ],
+   "supporting_count": 7,
+   "test": "share of contracts with force_majeure present where the force majeure text excludes market conditions or economic hardship",
+   "testable_by_extraction": true,
+   "check": {
+    "verified_quotes": 2,
+    "supporting_ids_listed": 7
+   }
+  }
+ ],
+ "new_terms": [
+  {
+   "contract_ids": [
+    "C154"
+   ],
+   "definition": "A curtailment regime that splits load into Non-Curtailable Load (essential equipment) and curtailable load, with an Annual Non-compensated Curtailment Cap, an Automated Curtailment System, Compensated Curtailment triggered by an Energy Conversion Value notified by the customer, and a Market Curtailment Incentive equal to the applicable ISO load-zone price during a supplier-directed curtailment.",
+   "term": "Curtailment Regime / Automated Curtailment System"
+  },
+  {
+   "contract_ids": [
+    "C126",
+    "C184"
+   ],
+   "definition": "A customer-funded reserve account that pre-pays the delivered cost of excess and obsolete components, less any subsequent mitigation recoveries. It functions as a deposit against future inventory liability and is reconciled quarterly against the value of the inventory funded.",
+   "term": "Component Offset Inventory Reserve Account (Inventory Reserve Account, IRA)"
+  },
+  {
+   "contract_ids": [
+    "C051",
+    "C132",
+    "C143"
+   ],
+   "definition": "A planned accumulation of finished product or sub-assemblies ahead of a capacity reduction or facility transition, used to keep the customer supplied while the buyer builds a bank of inventory ('bank-built' volumes) outside the normal forecast.",
+   "term": "Bank Build / Order Banking"
+  },
+  {
+   "contract_ids": [
+    "C183",
+    "C176"
+   ],
+   "definition": "A defined category of supplier failure (e.g., repeated missed purchase orders, insolvency, or inability to supply) that automatically converts exclusivity into a contingent licence to manufacture or an escrow release, distinct from a mere warranty defect or late delivery.",
+   "term": "Supply Default / Triggering Event"
+  }
+ ],
+ "notes": "This is a small, SEC-skewed sample of filed agreements. Many are frameworks or partially filed exhibits, quantities and rates are often redacted, and several are intra-group manufacturing agreements (e.g., BorgWarner, LiveWire/Harley-Davidson, Worthington). Counts should be treated as directional rather than exact. The clearest supply-risk pattern is that real protection (second source, step-in, escrow, safety stock) appears only where the buyer is strategic, the product is regulated, or the buyer funds dedicated capacity; standard hardware and commodity contracts leave the buyer with warranty replacement and price indexation.",
+ "null_results": [
+  {
+   "looked_for": "A buyer right to take over manufacturing of a dominant hardware platform (e.g., mining rigs) on supplier failure.",
+   "what_was_found": "No contract in this sample provides a step-in or manufacturing licence for standard cryptocurrency-mining hardware; the Bitmain agreements expressly exclude it."
+  },
+  {
+   "looked_for": "Unrestricted technology transfer including the supplier's core manufacturing know-how after a supply failure.",
+   "what_was_found": "No contract grants unrestricted transfer of core process know-how; where step-in exists, the supplier's proprietary manufacturing processes are expressly carved out."
+  },
+  {
+   "looked_for": "Universal safety-stock obligations in long-term offtake agreements.",
+   "what_was_found": "No safety-stock obligation was found in the commodity, LNG, slag or offtake agreements; those contracts rely instead on price adjustment, force majeure and minimum quantities."
+  },
+  {
+   "looked_for": "IP escrow as a market-standard protection.",
+   "what_was_found": "Only C176 provides for source-code or technical-package escrow; no other agreement in the sample does."
+  },
+  {
+   "looked_for": "Absolute buyer priority over all other customers during shortage.",
+   "what_was_found": "No contract grants absolute priority; the standard is 'fair share', pro-rata allocation or historical-volume allocation, occasionally with a preference for the buyer."
+  },
+  {
+   "looked_for": "Excusal of the buyer's minimum purchase commitment for ordinary supplier late delivery.",
+   "what_was_found": "No contract fully excuses the minimum commitment for ordinary late delivery; remedies are generally price reductions, priority freight or limited forecast adjustments."
+  }
+ ]
+}

@@ -1,0 +1,4545 @@
+{
+ "transaction_types": [
+  {
+   "name": "contract_manufacturing",
+   "definition": "A manufacturer makes, assembles or fulfils goods to the customer's specifications, usually at its own facility, and sells them to the customer under a framework covering quality systems, tooling, forecasts, inspection, acceptance and transition obligations, with pricing based on cost, fixed fees or mark-up.",
+   "sources": [
+    "B1:contract_manufacturing_supply",
+    "B1:manufacturing_assembly",
+    "B2:contract_manufacturing"
+   ]
+  },
+  {
+   "name": "product_supply",
+   "definition": "A supplier sells and delivers physical goods (raw materials, components, equipment, finished units, wafers, slides) to a buyer, with the deal turning on quantity, quality, delivery, price and payment rather than a continuing service relationship, whether under a single purchase order or a supply agreement.",
+   "sources": [
+    "B1:supply_of_goods",
+    "B2:product_supply"
+   ]
+  },
+  {
+   "name": "supply_framework",
+   "definition": "A standing general-terms or master supply agreement under which individual purchase orders, releases or production pricing agreements set quantities and prices.",
+   "sources": [
+    "B1:supply_framework"
+   ]
+  },
+  {
+   "name": "offtake_and_allocation",
+   "definition": "A long-term sale of a produced commodity or output in which a producer allocates output to an offtaker or the offtaker commits to buy it, often with forecast, allocation-percentage, option or minimum-quantity mechanics, index-linked pricing and marketing fees.",
+   "sources": [
+    "B1:offtake",
+    "B2:offtake_and_allocation"
+   ]
+  },
+  {
+   "name": "distribution_and_reseller",
+   "definition": "A supplier or brand owner appoints a distributor, channel partner or reseller to market, lease, resell or support its products in a defined territory or channel, often exclusively, with resale margins, minimum performance targets and trademark licences.",
+   "sources": [
+    "B1:distribution",
+    "B2:distribution_and_reseller"
+   ]
+  },
+  {
+   "name": "sales_representation",
+   "definition": "A manufacturer appoints an independent sales representative to sell its products, usually with territory-based commissions, in a master agreement amended by successive amendments.",
+   "sources": [
+    "B1:sales_representation"
+   ]
+  },
+  {
+   "name": "professional_and_commercial_services",
+   "definition": "A provider delivers professional, technical, operational, management or outsourced services (IT, transition, marketing, field or network services, contract research) to a client, typically under a master agreement and statements of work, with fees, service levels and liability limits.",
+   "sources": [
+    "B1:professional_services",
+    "B2:professional_and_commercial_services"
+   ]
+  },
+  {
+   "name": "equipment_and_development_procurement",
+   "definition": "A buyer procures equipment, aircraft, hardware or other capital assets, including complex items such as satellites or converted aircraft that the seller designs, manufactures, tests and delivers, under a purchase agreement or order with delivery schedules, milestone payments, acceptance gates, change orders, warranties and sometimes liquidated damages.",
+   "sources": [
+    "B1:development_procurement",
+    "B2:equipment_and_capital_purchase"
+   ]
+  },
+  {
+   "name": "technology_license_and_development",
+   "definition": "A licensor grants rights to patents, technology, software or trademarks in a field and territory, sometimes with co-development or coupled manufacturing, in return for upfront, milestone and royalty payments, with diligence, regulatory and IP-ownership terms.",
+   "sources": [
+    "B1:ip_licensing",
+    "B2:technology_license_and_development"
+   ]
+  },
+  {
+   "name": "collaboration",
+   "definition": "Two companies combine capabilities, brands or technologies to prototype, validate, jointly develop, produce or commercialise a product, sharing technical work, costs or profits and funding, and allocating IP ownership, licences, field or territory and non-compete rights, rather than a straightforward sale.",
+   "sources": [
+    "B1:collaboration",
+    "B1:technology_collaboration",
+    "B2:strategic_partnership_and_collaboration"
+   ]
+  },
+  {
+   "name": "hosting_colocation",
+   "definition": "A host provides data-centre space, power, cooling, connectivity and security for customer-owned servers for a recurring fee, and the customer pays power costs plus a hosting fee, with service levels and acceptable-use terms.",
+   "sources": [
+    "B1:hosting_colocation",
+    "B2:software_and_compute_hosting"
+   ]
+  },
+  {
+   "name": "compute_capacity",
+   "definition": "A provider supplies GPU or other compute capacity, servers or hosted software for an hourly or recurring fee, often with a minimum or take-or-pay commitment, service levels, data terms and a related software or content licence.",
+   "sources": [
+    "B1:compute_capacity",
+    "B2:software_and_compute_hosting"
+   ]
+  },
+  {
+   "name": "power_and_energy_supply",
+   "definition": "A regulated utility, generator or power provider sells electricity, capacity or energy-related services (or a customer agrees to curtail demand for credits), typically under a tariff and rate schedule with a long term, capacity ramp, minimum charges, performance factors and a termination payment.",
+   "sources": [
+    "B1:power_and_energy",
+    "B2:power_and_energy_supply"
+   ]
+  },
+  {
+   "name": "capacity_purchase",
+   "definition": "A customer buys capacity or output (airline block hours, manufacturing capacity, wafer capacity) from an operator for a term, with scheduling caps, reservation commitments and wind-down mechanics.",
+   "sources": [
+    "B2:capacity_purchase"
+   ]
+  },
+  {
+   "name": "construction_epc",
+   "definition": "An owner engages a contractor for engineering, procurement and construction or field work on a fixed-price, cost-plus or unit-rate basis, administered through change orders and payment applications.",
+   "sources": [
+    "B1:construction_epc"
+   ]
+  },
+  {
+   "name": "midstream",
+   "definition": "A gatherer, terminal or pipeline operator provides throughput, storage, compression or transportation services with volume commitments and index or fee pricing.",
+   "sources": [
+    "B1:midstream"
+   ]
+  },
+  {
+   "name": "government_contract",
+   "definition": "A U.S. government agency orders work from a contractor under a FAR-based prime contract, IDIQ or modification, with CLINs or line items, funded and obligated amounts, milestones, periods of performance and regulatory approval.",
+   "sources": [
+    "B1:government",
+    "B2:government_contract"
+   ]
+  },
+  {
+   "name": "transition_services",
+   "definition": "One company provides services to another for a limited period after a separation or transaction under a master agreement plus service schedules.",
+   "sources": [
+    "B1:transition_services"
+   ]
+  },
+  {
+   "name": "airline_services",
+   "definition": "Commercial agreements with airlines or aircraft-related counterparties, including capacity-purchase, express-carrier and aircraft purchase-support amendments.",
+   "sources": [
+    "B1:airline_services"
+   ]
+  },
+  {
+   "name": "asset_purchase",
+   "definition": "An agreement for the sale and purchase of existing equipment or assets, often on an as-is basis with limited warranties.",
+   "sources": [
+    "B1:asset_purchase"
+   ]
+  },
+  {
+   "name": "brand_partnership",
+   "definition": "A retail or distribution partnership in which a retailer carries a brand owner's products and receives equity, options or earn-in warrants in the brand owner.",
+   "sources": [
+    "B1:brand_partnership"
+   ]
+  },
+  {
+   "name": "payment_processing_services",
+   "definition": "A bank or processor handles card payment transactions for a merchant, with settlement, chargeback and payment-network compliance obligations.",
+   "sources": [
+    "B1:payment_processing_services"
+   ]
+  },
+  {
+   "name": "pharmaceutical_distribution",
+   "definition": "One party distributes, markets and sells another party's pharmaceutical product in a territory, often with supply, milestone and revenue-share terms.",
+   "sources": [
+    "B1:pharmaceutical_distribution"
+   ]
+  },
+  {
+   "name": "feedstock_supply",
+   "definition": "An agreement for the sale and purchase of a commodity or industrial feedstock, often with delivery, term and pricing terms and amended over time.",
+   "sources": [
+    "B1:feedstock_supply"
+   ]
+  },
+  {
+   "name": "marketing_services",
+   "definition": "A company engages a marketing firm for investor-awareness or promotional services, often compensated partly in equity.",
+   "sources": [
+    "B1:marketing_services"
+   ]
+  },
+  {
+   "name": "clinical_documentation_services",
+   "definition": "A health system engages a vendor for remote clinical documentation or scribing services under statements of work.",
+   "sources": [
+    "B1:clinical_documentation_services"
+   ]
+  },
+  {
+   "name": "technology_reseller",
+   "definition": "A technology vendor appoints a partner to market and resell its hardware, software and services in a territory, typically non-exclusively.",
+   "sources": [
+    "B1:technology_reseller"
+   ]
+  },
+  {
+   "name": "satellite_services",
+   "definition": "A supplier builds and operates a satellite constellation and provides managed connectivity to a customer, typically in phases with customer elections to proceed.",
+   "sources": [
+    "B1:satellite_services"
+   ]
+  },
+  {
+   "name": "managed_network_services",
+   "definition": "A vendor builds, installs, tests and maintains a wireless network at cell sites for a carrier, which pays monthly recurring costs over a per-site service commitment.",
+   "sources": [
+    "B1:managed_network_services"
+   ]
+  },
+  {
+   "name": "asic_development_supply",
+   "definition": "A customer pays non-recurring engineering for a custom chip and then buys production units from the developer under forecast-driven purchase orders.",
+   "sources": [
+    "B1:asic_development_supply"
+   ]
+  },
+  {
+   "name": "nuclear_fuel_supply",
+   "definition": "A buyer commits to purchase enriched uranium product over a multi-year term at an indexed price, with delivery quantities set annually.",
+   "sources": [
+    "B1:nuclear_fuel_supply"
+   ]
+  },
+  {
+   "name": "agency_services",
+   "definition": "An agent performs an administrative service (such as acting as information agent for a rights offer) for a flat fee plus reimbursable expenses, with mutual indemnities and data-security obligations.",
+   "sources": [
+    "B1:agency_services"
+   ]
+  },
+  {
+   "name": "custom_build_profit_sharing",
+   "definition": "One party funds or owns inputs, the other builds or customizes a product, and the parties share sale proceeds or profit.",
+   "sources": [
+    "B1:custom_build_profit_sharing"
+   ]
+  },
+  {
+   "name": "software_transaction",
+   "definition": "A software or technology purchase, license or assignment transaction, often documented by a short purchase agreement plus an assignment or acceptance letter.",
+   "sources": [
+    "B1:software_transaction"
+   ]
+  },
+  {
+   "name": "investment_letter",
+   "definition": "A letter agreement recording a project investment, credit or discount between a technology provider and a project developer.",
+   "sources": [
+    "B1:investment_letter"
+   ]
+  },
+  {
+   "name": "hotel_management_agreement",
+   "definition": "A management agreement where the owner engages an operator to run a property for a fee (and often an incentive fee) with performance termination rights.",
+   "sources": [
+    "B1:hotel_management_agreement"
+   ]
+  },
+  {
+   "name": "strategic_partnership_or_loi",
+   "definition": "A letter of intent, memorandum of understanding, preferred-partner or similar preliminary agreement that records proposed commercial terms (offtake, credit, equity, cooperation, recycling), exclusivity or first-refusal rights, binding in whole or only in part, with a later definitive agreement often contemplated.",
+   "sources": [
+    "B1:strategic_partnership_or_loi",
+    "B2:memorandum_of_understanding"
+   ]
+  }
+ ],
+ "fields": [
+  {
+   "name": "products_and_services_scope",
+   "section": "scope",
+   "definition": "The commercial subject matter the supplier or provider must deliver (goods, services, licences, capacity or development work) in the contract's own words, taken from the recitals, scope clause or an incorporated, often redacted, exhibit or schedule.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 197,
+   "amended_count": 21,
+   "sources": [
+    "B1:product_scope",
+    "B2:products_and_services_scope"
+   ]
+  },
+  {
+   "name": "exclusivity_type",
+   "section": "scope",
+   "definition": "Whether exclusivity is granted and in which direction (exclusive supplier to buyer, exclusive purchase, exclusive distributor or reseller, exclusive licence or field, mutual, co-exclusive, requirements contract, sole source), including carve-outs that let a party sell directly or through others and any volume conditions. Record the operative pattern rather than merely the word 'exclusive'.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "exclusive_supply",
+    "exclusive_purchase",
+    "exclusive_distribution",
+    "exclusive_license",
+    "exclusive_field_of_use",
+    "mutual_exclusive",
+    "co_exclusive",
+    "limited_exclusive",
+    "exclusive_with_carve_outs",
+    "exclusivity_conditioned_on_volume",
+    "requirements_contract",
+    "sole_source",
+    "preferred_supplier",
+    "right_of_first_refusal",
+    "non_exclusive",
+    "expressly_non_exclusive",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "technology_license_and_development",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement",
+    "collaboration"
+   ],
+   "observed_in_count": 70,
+   "amended_count": 3,
+   "sources": [
+    "B1:exclusivity_arrangement",
+    "B2:exclusivity_type"
+   ]
+  },
+  {
+   "name": "territory",
+   "section": "scope",
+   "definition": "The geographic area, customer channel, facility or site in which the counterparty may sell, distribute, lease, use or commercialise the products, or in which the supplier must supply or perform, as stated in a Territory definition, schedule, country list or order-by-order delivery address.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "worldwide",
+    "named_region",
+    "named_countries",
+    "single_country",
+    "us_only",
+    "single_site",
+    "multi_site",
+    "per_purchase_order",
+    "not_stated_or_cross_referenced"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "supply_framework",
+    "distribution_and_reseller",
+    "technology_license_and_development",
+    "professional_and_commercial_services",
+    "offtake_and_allocation",
+    "power_and_energy_supply",
+    "equipment_and_development_procurement"
+   ],
+   "observed_in_count": 53,
+   "amended_count": 1,
+   "sources": [
+    "B1:territory",
+    "B2:territory"
+   ]
+  },
+  {
+   "name": "forecast_commitment",
+   "section": "scope",
+   "definition": "Whether the contract requires periodic forecasts or nominations and how much of the forecast binds the buyer: non-binding planning only, a rolling forecast with a firm window, partly or fully binding, firm releases, an annual plan, or no forecast.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "non_binding_only",
+    "rolling_with_binding_window",
+    "partly_binding",
+    "fully_binding",
+    "firm_releases",
+    "annual_operating_plan",
+    "demand_forecast_by_date",
+    "target_forecast_performance_metric",
+    "no_forecast_provided"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "capacity_purchase"
+   ],
+   "observed_in_count": 48,
+   "amended_count": 4,
+   "sources": [
+    "B1:forecast_commitment",
+    "B2:forecast_regime"
+   ]
+  },
+  {
+   "name": "forecast_horizon_months",
+   "section": "scope",
+   "definition": "The length of the rolling forecast horizon, in months.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "distribution_and_reseller",
+    "offtake_and_allocation"
+   ],
+   "observed_in_count": 12,
+   "amended_count": 0,
+   "sources": [
+    "B2:forecast_horizon_months"
+   ]
+  },
+  {
+   "name": "binding_forecast_window_days",
+   "section": "scope",
+   "definition": "The initial portion of the forecast that is binding on the buyer, in days from the forecast date.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "offtake_and_allocation"
+   ],
+   "observed_in_count": 8,
+   "amended_count": 0,
+   "sources": [
+    "B2:binding_forecast_window_days"
+   ]
+  },
+  {
+   "name": "specifications_reference",
+   "section": "scope",
+   "definition": "Where the technical, quality, performance or regulatory specifications for the goods or services live (contract body, exhibit or SOW, separate quality agreement or DMF, supplier's standard documents, external reference or industry standard) and who may change them.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "specifications_in_body",
+    "specifications_in_exhibit_or_sow",
+    "quality_agreement_referenced",
+    "supplier_standard_documents",
+    "specifications_defined_by_external_reference",
+    "industry_standard",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "equipment_and_development_procurement",
+    "technology_license_and_development",
+    "professional_and_commercial_services",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 59,
+   "amended_count": 6,
+   "sources": [
+    "B1:specifications_reference",
+    "B2:specifications_and_quality_standard"
+   ]
+  },
+  {
+   "name": "customer_supplied_materials",
+   "section": "scope",
+   "definition": "Whether the customer supplies materials, components, equipment, tooling or data to the supplier, and whether they remain customer-owned with risk of loss allocated.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "professional_and_commercial_services",
+    "product_supply"
+   ],
+   "observed_in_count": 16,
+   "amended_count": 0,
+   "sources": [
+    "B2:customer_supplied_materials"
+   ]
+  },
+  {
+   "name": "regulatory_responsibility",
+   "section": "scope",
+   "definition": "Which party is responsible for obtaining and maintaining regulatory approvals, registrations and compliance, and which is the legal manufacturer or importer.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "supplier_is_legal_manufacturer",
+    "buyer_is_legal_manufacturer",
+    "shared",
+    "customer_led",
+    "supplier_led",
+    "regulatory_approval_condition",
+    "not_allocated"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 29,
+   "amended_count": 1,
+   "sources": [
+    "B2:regulatory_responsibility"
+   ]
+  },
+  {
+   "name": "delivery_terms",
+   "section": "scope",
+   "definition": "The Incoterm or equivalent delivery basis (with named place) that fixes when risk, title and transport cost pass from supplier to buyer, as stated in the body or an exhibit.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "EXW",
+    "FCA",
+    "FOB",
+    "CIF",
+    "CPT",
+    "DAP",
+    "DDP",
+    "other_incoterm",
+    "delivery_point_only",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "equipment_and_development_procurement",
+    "distribution_and_reseller",
+    "offtake_and_allocation"
+   ],
+   "observed_in_count": 44,
+   "amended_count": 3,
+   "sources": [
+    "B1:delivery_term_incoterms",
+    "B2:delivery_terms"
+   ]
+  },
+  {
+   "name": "inspection_acceptance_period",
+   "section": "scope",
+   "definition": "The period and process after delivery within which the buyer may inspect, test and accept or reject non-conforming goods or services, or give notice of a defect (including latent defects), grouped into bands where stated as days.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "inspection_period",
+    "acceptance_test",
+    "deemed_acceptance",
+    "0_to_14_days",
+    "15_to_30_days",
+    "31_to_60_days",
+    "over_60_days",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 40,
+   "amended_count": 1,
+   "sources": [
+    "B1:inspection_acceptance_period",
+    "B2:warranty_claim_period"
+   ]
+  },
+  {
+   "name": "delivery_or_service_locations",
+   "section": "scope",
+   "definition": "The facilities, locations or affiliated entities to which the goods or services may be delivered or by which they may be used.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "designated_site_only",
+    "multiple_sites",
+    "affiliates_may_use"
+   ],
+   "applies_to": [
+    "feedstock_supply",
+    "payment_processing_services"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 1,
+   "sources": [
+    "B1:delivery_or_service_locations"
+   ]
+  },
+  {
+   "name": "facility_or_site",
+   "section": "scope",
+   "definition": "The manufacturing facility, mine, processing plant, warehouse, project site or service location(s) where the product is made or the services are performed, as named in the agreement.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "single_site",
+    "multiple_sites",
+    "described_by_schedule",
+    "customer_facility",
+    "supplier_facility"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "offtake_and_allocation",
+    "professional_and_commercial_services",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 11,
+   "amended_count": 1,
+   "sources": [
+    "B1:manufacturing_site",
+    "B2:facility_or_site"
+   ]
+  },
+  {
+   "name": "capacity_or_demand_limit",
+   "section": "scope",
+   "definition": "Any hard ceiling or reservation on what the seller must make available (firm power in kW, contracted hashrate, production capacity), with the unit recorded.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "supplier_must_maintain_capacity",
+    "buyer_reserves_capacity",
+    "both",
+    "none_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply"
+   ],
+   "observed_in_count": 10,
+   "amended_count": 1,
+   "sources": [
+    "B1:capacity_or_demand_limit"
+   ]
+  },
+  {
+   "name": "quantity_or_capacity_commitment",
+   "section": "scope",
+   "definition": "The stated quantity, capacity or volume being purchased or made available (units, runs, ship sets, square feet, kW, share of output), whether a target, maximum, reserved or committed amount, in the contract's own unit and period.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "equipment_and_development_procurement",
+    "capacity_purchase",
+    "offtake_and_allocation",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 59,
+   "amended_count": 12,
+   "sources": [
+    "B1:volume_or_capacity_commitment",
+    "B2:quantity_or_capacity_commitment"
+   ]
+  },
+  {
+   "name": "allocation_percentage",
+   "section": "scope",
+   "definition": "The percentage of a facility's output or available production allocated to a party, or of the buyer's needs it is entitled or obliged to take, as an explicit number.",
+   "value_type": "percentage",
+   "allowed_values": [],
+   "applies_to": [
+    "offtake_and_allocation"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 1,
+   "sources": [
+    "B1:purchase_share_percentage",
+    "B2:allocation_percentage"
+   ]
+  },
+  {
+   "name": "supply_commitment_type",
+   "section": "scope",
+   "definition": "The nature of the volume promise: a stated quantity, all of the buyer's requirements, all of the seller's output, an option the buyer may exercise, a fixed percentage share of output, or expressly no minimum.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "fixed_quantity",
+    "requirements",
+    "output_all",
+    "option_on_share",
+    "allocation_share",
+    "no_minimum",
+    "not_stated"
+   ],
+   "applies_to": [
+    "offtake_and_allocation",
+    "contract_manufacturing",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 6,
+   "amended_count": 1,
+   "sources": [
+    "B1:supply_commitment_type"
+   ]
+  },
+  {
+   "name": "supply_priority_allocation",
+   "section": "scope",
+   "definition": "How available product is divided when supply is short or manufacturing is constrained: this customer first ahead of others, pro rata to the buyer's share, supplier's discretion, or allocation against the latest forecast.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "buyer_first_priority",
+    "pro_rata_share",
+    "supplier_discretion",
+    "forecast_based_allocation",
+    "not_stated"
+   ],
+   "applies_to": [
+    "offtake_and_allocation",
+    "contract_manufacturing",
+    "product_supply"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B1:supply_priority_allocation",
+    "B2:supply_priority"
+   ]
+  },
+  {
+   "name": "second_source_rights",
+   "section": "scope",
+   "definition": "Rights that let the buyer obtain the product elsewhere: a pre-approved list of alternative suppliers, a right to take over manufacturing after a supply failure, a supplier right of first refusal before the buyer goes elsewhere, or free sourcing.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "customer_may_manufacture_after_supplier_failure",
+    "customer_preapproved_third_party_suppliers",
+    "supplier_right_of_first_refusal_before_third_party",
+    "customer_may_source_elsewhere_freely",
+    "none",
+    "not_stated"
+   ],
+   "applies_to": [
+    "offtake_and_allocation",
+    "contract_manufacturing",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 7,
+   "amended_count": 1,
+   "sources": [
+    "B1:second_source_rights"
+   ]
+  },
+  {
+   "name": "dedicated_equipment_tooling",
+   "section": "scope",
+   "definition": "Whether specific tooling, equipment or production assets are dedicated to the buyer's products and who maintains or insures them.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "yes",
+    "no",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B1:dedicated_equipment_tooling"
+   ]
+  },
+  {
+   "name": "inventory_transfer",
+   "section": "scope",
+   "definition": "Any provision transferring inventory, buyer materials or third-party supplier parts between the parties or obliging one party to hold the other's inventory.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "asset_purchase"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B1:inventory_transfer"
+   ]
+  },
+  {
+   "name": "preemptive_right_type",
+   "section": "scope",
+   "definition": "The type of pre-emptive right granted (right of first refusal, first offer or first negotiation), its subject matter (additional product, a new transaction, matching a third-party offer) and the response period if stated.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "right_of_first_refusal",
+    "right_of_first_offer",
+    "right_of_first_negotiation",
+    "none"
+   ],
+   "applies_to": [
+    "offtake_and_allocation",
+    "technology_license_and_development",
+    "distribution_and_reseller",
+    "product_supply",
+    "power_and_energy_supply",
+    "strategic_partnership_or_loi"
+   ],
+   "observed_in_count": 9,
+   "amended_count": 1,
+   "sources": [
+    "B1:right_of_first_refusal",
+    "B2:preemptive_right_type"
+   ]
+  },
+  {
+   "name": "minimum_order_quantity",
+   "section": "scope",
+   "definition": "The smallest quantity the buyer may order in a single order (in the body or an exhibit), or an express statement that no minimum applies.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply"
+   ],
+   "observed_in_count": 10,
+   "amended_count": 0,
+   "sources": [
+    "B1:minimum_order_quantity",
+    "B2:minimum_order_quantity"
+   ]
+  },
+  {
+   "name": "packaging_and_labeling",
+   "section": "scope",
+   "definition": "Any requirement for how goods are cleaned, preserved, packed, labelled, marked, temperature-controlled or prepared for shipment, and which party bears those duties.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 13,
+   "amended_count": 1,
+   "sources": [
+    "B1:packaging_requirements",
+    "B2:packaging_and_labeling"
+   ]
+  },
+  {
+   "name": "delivery_schedule",
+   "section": "scope",
+   "definition": "The stated delivery date, shipping period, service commencement date, milestones or order-release timing for when goods or services must be provided, in the contract or an exhibit.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "date",
+    "period",
+    "milestone"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "equipment_and_development_procurement"
+   ],
+   "observed_in_count": 14,
+   "amended_count": 2,
+   "sources": [
+    "B1:delivery_timeline",
+    "B2:delivery_schedule"
+   ]
+  },
+  {
+   "name": "post_production_support",
+   "section": "scope",
+   "definition": "Whether the supplier must provide spare parts, repairs, service support, technical publications or inventory after delivery or after serial production ends.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "spare_parts_and_repairs",
+    "post_production_parts",
+    "sell_off",
+    "service_support",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B1:spare_parts_aftermarket_support",
+    "B2:post_production_support"
+   ]
+  },
+  {
+   "name": "customer_capacity_ramp",
+   "section": "scope",
+   "definition": "The committed capacity ramp by which the customer's maximum demand may increase over time under a utility supply agreement.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 1,
+   "sources": [
+    "B1:customer_capacity_ramp"
+   ]
+  },
+  {
+   "name": "rate_schedule_reference",
+   "section": "scope",
+   "definition": "The named utility rate schedule under which service is provided, including any right to change to another qualifying schedule.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 1,
+   "sources": [
+    "B1:rate_schedule_reference"
+   ]
+  },
+  {
+   "name": "tax_credit_incentive",
+   "section": "scope",
+   "definition": "Any tax credit or incentive whose eligibility is expressly addressed in the agreement.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "45x_advanced_manufacturing",
+    "federal_ev_credit",
+    "state_or_local",
+    "none"
+   ],
+   "applies_to": [
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B1:tax_credit_incentive"
+   ]
+  },
+  {
+   "name": "order_mechanism",
+   "section": "scope",
+   "definition": "Whether the contract contemplates further operational documents (purchase orders, task orders, releases, SOWs) that carry scope, quantity and price, and whether they must be accepted.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "purchase_order",
+    "task_order",
+    "release",
+    "blanket_order",
+    "statement_of_work",
+    "no_further_orders"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement"
+   ],
+   "observed_in_count": 21,
+   "amended_count": 0,
+   "sources": [
+    "B2:order_mechanism"
+   ]
+  },
+  {
+   "name": "change_request_process",
+   "section": "scope",
+   "definition": "The written procedure by which either party can request a change to scope, specifications, schedule or price, whether a written change order signed by both parties is required before extra work or price changes, who has authority to approve it, and whether work continues pending agreement.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "written_change_order",
+    "mutual_written_amendment",
+    "supplier_discretion",
+    "owner_directed_change",
+    "not_addressed"
+   ],
+   "applies_to": [
+    "construction_epc",
+    "professional_and_commercial_services",
+    "contract_manufacturing",
+    "product_supply"
+   ],
+   "observed_in_count": 10,
+   "amended_count": 2,
+   "sources": [
+    "B1:change_order_process",
+    "B2:change_request_process"
+   ]
+  },
+  {
+   "name": "affiliate_or_subdistributor_participation",
+   "section": "scope",
+   "definition": "Whether affiliates, subdistributors or third-party manufacturers may perform or receive the obligations, and on what conditions.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "allowed_to_named_affiliate",
+    "allowed_with_consent",
+    "allowed_with_notice",
+    "not_allowed",
+    "not_addressed"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 16,
+   "amended_count": 0,
+   "sources": [
+    "B2:affiliate_or_subdistributor_participation"
+   ]
+  },
+  {
+   "name": "subcontracting_restriction",
+   "section": "scope",
+   "definition": "Whether and how the performing party may subcontract or delegate performance to affiliates, subcontractors or sub-distributors, whether the counterparty's prior written consent or notice is needed, and whether the performing party remains liable.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "prohibited",
+    "allowed_with_consent",
+    "allowed_to_affiliates_only",
+    "allowed_with_notice",
+    "unrestricted",
+    "not_addressed"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement",
+    "distribution_and_reseller",
+    "technology_license_and_development",
+    "collaboration"
+   ],
+   "observed_in_count": 52,
+   "amended_count": 2,
+   "sources": [
+    "B1:subcontracting_restriction",
+    "B2:subcontracting_rights"
+   ]
+  },
+  {
+   "name": "field_of_use",
+   "section": "scope",
+   "definition": "A defined technical or commercial field in which licensed rights may be exercised, separate from territory.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "technology_license_and_development",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B2:field_of_use"
+   ]
+  },
+  {
+   "name": "product_model_or_sku",
+   "section": "scope",
+   "definition": "The specific product model, part number, SKU, aircraft model or server model identified in the contract or exhibit.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "equipment_and_development_procurement"
+   ],
+   "observed_in_count": 16,
+   "amended_count": 2,
+   "sources": [
+    "B2:product_model_or_sku"
+   ]
+  },
+  {
+   "name": "conditions_precedent",
+   "section": "scope",
+   "definition": "Whether delivery or payment obligations are conditional on events such as financing, regulatory clearance, approval or execution of a companion agreement.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 10,
+   "amended_count": 0,
+   "sources": [
+    "B2:conditions_precedent"
+   ]
+  },
+  {
+   "name": "safety_stock",
+   "section": "scope",
+   "definition": "Whether the supplier must hold safety stock or critical inventory to cover a stated period of demand, and the period expressed in months or weeks of forecast.",
+   "value_type": "duration",
+   "allowed_values": [
+    "months_of_minimum_quantity",
+    "none"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 8,
+   "amended_count": 1,
+   "sources": [
+    "B2:safety_stock"
+   ]
+  },
+  {
+   "name": "product_discontinuation_notice",
+   "section": "scope",
+   "definition": "Notice the supplier must give before ending production of a product, together with any last-buy right.",
+   "value_type": "duration",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:product_discontinuation_notice"
+   ]
+  },
+  {
+   "name": "authorized_market_or_vertical",
+   "section": "scope",
+   "definition": "The industry, field, vertical market or channel in which distribution or use rights are granted.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "distribution_and_reseller",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B2:authorized_market_or_vertical"
+   ]
+  },
+  {
+   "name": "brand_license",
+   "section": "scope",
+   "definition": "Any right to use the other party's brand, marks or franchise system under the contract.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "trademark_license",
+    "franchise_license",
+    "co_branding",
+    "none"
+   ],
+   "applies_to": [
+    "distribution_and_reseller",
+    "product_supply",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B2:brand_license"
+   ]
+  },
+  {
+   "name": "inventory_ownership",
+   "section": "scope",
+   "definition": "Who holds title to inventory before sale or use (including consignment).",
+   "value_type": "categorical",
+   "allowed_values": [
+    "supplier_owned",
+    "buyer_owned",
+    "consignment",
+    "distributor_owned"
+   ],
+   "applies_to": [
+    "distribution_and_reseller",
+    "product_supply"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B2:inventory_ownership"
+   ]
+  },
+  {
+   "name": "local_hiring_goal",
+   "section": "scope",
+   "definition": "Whether the contract includes local-hiring or local-sourcing goals.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:local_hiring_goal"
+   ]
+  },
+  {
+   "name": "diverse_supplier_requirement",
+   "section": "scope",
+   "definition": "Whether the supplier must report or meet spend targets with diverse suppliers.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "product_supply"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B2:diverse_supplier_requirement"
+   ]
+  },
+  {
+   "name": "party_identity",
+   "section": "scope",
+   "definition": "The legal names and roles of the parties (and any successor by novation), used for relationship grouping.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 20,
+   "amended_count": 0,
+   "sources": [
+    "B2:party_identity"
+   ]
+  },
+  {
+   "name": "service_components_bundled",
+   "section": "scope",
+   "definition": "Whether the instrument bundles distinct deliverables such as development, maintenance, support, hosting, warranty or training under one contract.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "single_service",
+    "multiple_bundled_services",
+    "product_plus_service"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services",
+    "product_supply",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 6,
+   "amended_count": 1,
+   "sources": [
+    "B2:service_components_bundled"
+   ]
+  },
+  {
+   "name": "sublicensing_right",
+   "section": "scope",
+   "definition": "Whether the licensee may grant sublicenses of the licensed rights.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "distribution_and_reseller",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:sublicensing_right"
+   ]
+  },
+  {
+   "name": "initial_term_length",
+   "section": "term_and_cancellation",
+   "definition": "The stated initial duration of the agreement (or per-product term) before renewal, in months or years or as a fixed end date, or the event that ends it; indefinite where the agreement runs until terminated or completion. Do not include renewal periods.",
+   "value_type": "duration",
+   "allowed_values": [],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 150,
+   "amended_count": 27,
+   "sources": [
+    "B1:initial_term_length",
+    "B2:initial_term_length"
+   ]
+  },
+  {
+   "name": "term_end_trigger",
+   "section": "term_and_cancellation",
+   "definition": "What ends the initial term: a fixed duration or calendar date, completion of scope, regulatory or market approval, termination of a related agreement, or indefinite/evergreen.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "fixed_duration",
+    "fixed_calendar_date",
+    "completion_of_scope",
+    "regulatory_or_market_approval",
+    "termination_of_related_agreement",
+    "indefinite"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "professional_and_commercial_services",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 15,
+   "amended_count": 2,
+   "sources": [
+    "B2:term_end_trigger"
+   ]
+  },
+  {
+   "name": "renewal_mechanism",
+   "section": "term_and_cancellation",
+   "definition": "How the agreement continues after the initial term: automatic renewal (with or without opt-out), evergreen, year to year, a renewal or extension option held by one party, mutual written extension, a good-faith extension discussion, extension by amendment, or no renewal.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "automatic_renewal",
+    "automatic_renewal_with_opt_out",
+    "evergreen",
+    "year_to_year",
+    "option_to_extend",
+    "mutual_written_extension",
+    "mutual_extension_discussion",
+    "extension_by_amendment",
+    "non_extension_notice"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 84,
+   "amended_count": 14,
+   "sources": [
+    "B1:renewal_mechanism",
+    "B2:renewal_mechanism"
+   ]
+  },
+  {
+   "name": "renewal_term_length",
+   "section": "term_and_cancellation",
+   "definition": "The length of each renewal period when renewal is automatic or optional, in months or years.",
+   "value_type": "duration",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 14,
+   "amended_count": 0,
+   "sources": [
+    "B1:renewal_term_length",
+    "B2:renewal_term_length"
+   ]
+  },
+  {
+   "name": "non_renewal_notice_days",
+   "section": "term_and_cancellation",
+   "definition": "The number of days before a renewal or the end of the term by which a party must give notice to prevent automatic renewal or extension.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "sales_representation",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 35,
+   "amended_count": 5,
+   "sources": [
+    "B1:renewal_notice_days",
+    "B2:non_renewal_notice_days"
+   ]
+  },
+  {
+   "name": "termination_for_convenience",
+   "section": "term_and_cancellation",
+   "definition": "Whether a party may end the agreement or a service without cause, which party, and whether that right is conditioned or time-limited (for example only after the initial term, on an exit plan, a project stage, or there being no open statements of work).",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "either_party",
+    "customer_only",
+    "customer_only_with_conditions",
+    "supplier_only",
+    "owner_only",
+    "after_initial_term_only",
+    "limited_to_certain_services"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 61,
+   "amended_count": 3,
+   "sources": [
+    "B1:termination_for_convenience",
+    "B2:termination_for_convenience"
+   ]
+  },
+  {
+   "name": "convenience_notice_days",
+   "section": "term_and_cancellation",
+   "definition": "The notice period required to exercise a termination-for-convenience right, in days.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement"
+   ],
+   "observed_in_count": 34,
+   "amended_count": 0,
+   "sources": [
+    "B1:convenience_notice_days",
+    "B2:convenience_notice_days"
+   ]
+  },
+  {
+   "name": "breach_cure_period_days",
+   "section": "term_and_cancellation",
+   "definition": "The cure period after written notice of material breach before the non-breaching party may terminate, in days; where different periods apply (for example to payment and other breaches) record each, with the shortest as the headline value.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 106,
+   "amended_count": 3,
+   "sources": [
+    "B1:breach_cure_period",
+    "B2:breach_cure_period_days"
+   ]
+  },
+  {
+   "name": "termination_for_insolvency",
+   "section": "term_and_cancellation",
+   "definition": "Whether insolvency, bankruptcy, receivership or a similar proceeding of a party gives the other party an express right to terminate (and whether immediately or after a waiting period).",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 71,
+   "amended_count": 0,
+   "sources": [
+    "B1:termination_for_insolvency",
+    "B2:termination_for_insolvency"
+   ]
+  },
+  {
+   "name": "termination_for_supply_or_quality_failure",
+   "section": "term_and_cancellation",
+   "definition": "Whether repeated delivery or quality failures give the buyer a specific termination right beyond general breach.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B2:termination_for_supply_or_quality_failure"
+   ]
+  },
+  {
+   "name": "change_of_control_provision",
+   "section": "term_and_cancellation",
+   "definition": "What happens on a merger, sale of assets or change of control of a party: a termination right (and for whom, including where the acquirer is a competitor), a consent requirement, notice only, permitted assignment, an early-termination fee, or nothing.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "customer_may_terminate",
+    "supplier_may_terminate",
+    "either_party_may_terminate",
+    "termination_right_if_competitor",
+    "consent_required",
+    "notice_only",
+    "assignment_permitted",
+    "early_termination_fee"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 43,
+   "amended_count": 2,
+   "sources": [
+    "B1:change_of_control_provision",
+    "B2:change_of_control_termination"
+   ]
+  },
+  {
+   "name": "effects_of_termination",
+   "section": "term_and_cancellation",
+   "definition": "The stated consequences of termination or expiry: payment of accrued amounts or work done, return or destruction of materials and data, inventory buy-out, a sell-off window, transition or wind-down assistance, licence survival, and survival of specified obligations.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "payment_for_work_done",
+    "return_or_destroy_materials",
+    "inventory_purchase",
+    "sell_off_period",
+    "transition_assistance",
+    "license_survival",
+    "survival_of_terms",
+    "none",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 72,
+   "amended_count": 2,
+   "sources": [
+    "B1:post_termination_transition_support",
+    "B2:effects_of_termination"
+   ]
+  },
+  {
+   "name": "transition_assistance",
+   "section": "term_and_cancellation",
+   "definition": "Whether the supplier must provide transition, wind-down, technical or reverse-transition assistance after termination, at whose cost, and for how long.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "supplier_assistance_at_customer_cost",
+    "supplier_assistance_at_supplier_cost",
+    "transition_services_paid",
+    "technology_transfer"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "professional_and_commercial_services",
+    "product_supply"
+   ],
+   "observed_in_count": 30,
+   "amended_count": 2,
+   "sources": [
+    "B2:transition_assistance"
+   ]
+  },
+  {
+   "name": "post_termination_survival",
+   "section": "term_and_cancellation",
+   "definition": "The period or list of provisions that survive expiration or termination (confidentiality, indemnity, records, payment), where stated.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "survival_clause_stated",
+    "by_nature",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "supply_framework",
+    "professional_and_commercial_services",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 14,
+   "amended_count": 0,
+   "sources": [
+    "B1:post_termination_survival"
+   ]
+  },
+  {
+   "name": "inventory_buyout_on_termination",
+   "section": "term_and_cancellation",
+   "definition": "Whether the buyer (or seller) must purchase remaining inventory, work in progress or committed materials at termination or expiry, and the valuation basis (cost or gross book value).",
+   "value_type": "categorical",
+   "allowed_values": [
+    "yes_at_cost",
+    "yes_at_gross_book_value",
+    "yes_other_basis",
+    "no",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "supply_framework",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 6,
+   "amended_count": 0,
+   "sources": [
+    "B1:inventory_repurchase_on_termination",
+    "B2:inventory_buyout_on_termination"
+   ]
+  },
+  {
+   "name": "termination_payment_or_buyout",
+   "section": "term_and_cancellation",
+   "definition": "Whether early termination triggers a payment (termination charges, buy-out formula, unpaid or accrued fees, wind-down costs, reimbursement of non-cancellable costs, liquidated damages, cancellation charges) and on what basis.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "termination_charges_calculated",
+    "buy_out",
+    "accrued_fees_only",
+    "reimbursement_of_non_cancellable_costs",
+    "liquidated_damages",
+    "zone_based_cancellation_charges",
+    "no_payment_provided"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "professional_and_commercial_services",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 15,
+   "amended_count": 1,
+   "sources": [
+    "B1:termination_charges_or_compensation",
+    "B2:termination_payment_or_buyout"
+   ]
+  },
+  {
+   "name": "force_majeure_termination_threshold_days",
+   "section": "term_and_cancellation",
+   "definition": "Days of continuous force majeure after which a party may terminate the agreement, if such a right is given.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "technology_license_and_development",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B1:force_majeure_termination_threshold",
+    "B2:force_majeure_termination_threshold_days"
+   ]
+  },
+  {
+   "name": "suspension_right",
+   "section": "term_and_cancellation",
+   "definition": "A right to suspend performance or deliveries for non-payment or another cause, and the notice required.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "professional_and_commercial_services",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 12,
+   "amended_count": 0,
+   "sources": [
+    "B2:suspension_right"
+   ]
+  },
+  {
+   "name": "regulatory_approval_condition",
+   "section": "term_and_cancellation",
+   "definition": "Whether the agreement or product must be approved by a government body or regulator (such as a public utility commission, the FAA or the Rural Utilities Service) before it becomes fully effective.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "power_and_energy_supply",
+    "contract_manufacturing",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 8,
+   "amended_count": 1,
+   "sources": [
+    "B1:regulatory_approval_condition",
+    "B2:government_regulatory_approval"
+   ]
+  },
+  {
+   "name": "termination_on_related_agreement_termination",
+   "section": "term_and_cancellation",
+   "definition": "Whether termination of a related agreement (a license, energy storage agreement or parent agreement) automatically terminates or permits termination of this agreement.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "yes",
+    "no",
+    "not_stated"
+   ],
+   "applies_to": [
+    "power_and_energy_supply",
+    "contract_manufacturing",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B1:termination_on_related_agreement_termination"
+   ]
+  },
+  {
+   "name": "ramp_grace_period",
+   "section": "term_and_cancellation",
+   "definition": "The period during which the customer may delay implementation of an increase in committed capacity without losing its rights under the ramp schedule.",
+   "value_type": "duration",
+   "allowed_values": [],
+   "applies_to": [
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B1:ramp_grace_period"
+   ]
+  },
+  {
+   "name": "effective_date",
+   "section": "term_and_cancellation",
+   "definition": "The date the agreement or amendment is signed or becomes effective, however labelled, or the defined commencement date if later.",
+   "value_type": "date",
+   "allowed_values": [],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 38,
+   "amended_count": 0,
+   "sources": [
+    "B1:effective_date",
+    "B2:effective_date"
+   ]
+  },
+  {
+   "name": "stop_work_right",
+   "section": "term_and_cancellation",
+   "definition": "Whether the buyer may direct the supplier to stop work temporarily, and the cost, notice and continuation consequences if the stop-work period continues.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B1:stop_work_right",
+    "B2:stop_work_right"
+   ]
+  },
+  {
+   "name": "termination_notice_due_date",
+   "section": "term_and_cancellation",
+   "definition": "A specific date or notice window by which a termination notice must be delivered.",
+   "value_type": "date",
+   "allowed_values": [
+    "date",
+    "days_before_term_end"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 1,
+   "sources": [
+    "B2:termination_notice_due_date"
+   ]
+  },
+  {
+   "name": "sell_off_period",
+   "section": "term_and_cancellation",
+   "definition": "The period after termination during which the distributor or licensee may sell remaining inventory.",
+   "value_type": "duration",
+   "allowed_values": [],
+   "applies_to": [
+    "distribution_and_reseller",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:sell_off_period"
+   ]
+  },
+  {
+   "name": "performance_termination_threshold",
+   "section": "term_and_cancellation",
+   "definition": "A performance threshold (for example a gross operating profit variance) below which the other party may terminate.",
+   "value_type": "percentage",
+   "allowed_values": [
+    "percent_gop_variance"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:performance_termination_threshold"
+   ]
+  },
+  {
+   "name": "exclusive_termination_trigger",
+   "section": "term_and_cancellation",
+   "definition": "A termination right triggered when product claims exceed a liability limit or exclusivity conditions fail.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "liability_limit_exceeded",
+    "product_claim",
+    "none"
+   ],
+   "applies_to": [
+    "product_supply"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B2:exclusive_termination_trigger"
+   ]
+  },
+  {
+   "name": "pricing_basis",
+   "section": "unit_economics",
+   "definition": "The primary method by which price or fee is set: fixed unit price, fixed fee, cost plus mark-up, cost-based (COGS), time and materials or hourly rate, index-linked or market price less discount, revenue share, royalty, commission, milestone payments, rate card, regulated tariff or rate schedule, or a formula.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "fixed_unit_price",
+    "fixed_fee",
+    "cost_plus_markup",
+    "cost_based",
+    "time_and_materials",
+    "index_linked",
+    "market_price_less_discount",
+    "revenue_share",
+    "royalty",
+    "commission",
+    "milestone_based",
+    "formula",
+    "rate_card",
+    "regulated_tariff",
+    "redacted"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 176,
+   "amended_count": 22,
+   "sources": [
+    "B1:pricing_basis",
+    "B2:pricing_mechanism"
+   ]
+  },
+  {
+   "name": "unit_price_or_rate",
+   "section": "unit_economics",
+   "definition": "The stated price per unit (per unit, kWh, ton, test kit, hour, barrel, share, milestone or machine) or the per-unit rate formula used to compute charges, in the contract currency, with the unit recorded.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 72,
+   "amended_count": 16,
+   "sources": [
+    "B1:unit_price_or_rate",
+    "B2:unit_price_or_fee_rate"
+   ]
+  },
+  {
+   "name": "total_contract_value",
+   "section": "unit_economics",
+   "definition": "The total headline monetary value of the deal, whether stated as a purchase price, aggregate fee or consideration, project cost or projected sum.",
+   "value_type": "currency_amount",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement"
+   ],
+   "observed_in_count": 13,
+   "amended_count": 3,
+   "sources": [
+    "B1:total_contract_value",
+    "B2:contract_value"
+   ]
+  },
+  {
+   "name": "price_adjustment_mechanism",
+   "section": "unit_economics",
+   "definition": "The mechanism by which prices may move after signing: a capped annual increase, annual or periodic cost review or cost-down, index/CPI/PPI change, raw-material cost pass-through, exchange-rate adjustment, market or benchmark repricing, change order, supplier-set price list on notice, volume tiers, a formula, hardship renegotiation, or none.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "annual_rate_increase_cap",
+    "annual_review",
+    "index_or_cpi",
+    "raw_material_cost_pass_through",
+    "exchange_rate_adjustment",
+    "market_or_benchmark_repricing",
+    "change_order",
+    "supplier_notice",
+    "volume_tiers",
+    "formula",
+    "hardship_renegotiation"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 73,
+   "amended_count": 14,
+   "sources": [
+    "B1:price_adjustment_mechanism",
+    "B2:price_adjustment_mechanism"
+   ]
+  },
+  {
+   "name": "price_hold_period",
+   "section": "unit_economics",
+   "definition": "The period at the start of the term during which the supplier may not increase price.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B2:price_hold_period"
+   ]
+  },
+  {
+   "name": "price_escalation_index",
+   "section": "unit_economics",
+   "definition": "The named index used to adjust price over time (CPI, PPI, FERC oil pipeline index, GDP deflator, commodity index).",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B2:price_escalation_index"
+   ]
+  },
+  {
+   "name": "price_escalation_cap_percent",
+   "section": "unit_economics",
+   "definition": "The maximum percentage by which price may increase in a single year under a price-adjustment clause.",
+   "value_type": "percentage",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 1,
+   "sources": [
+    "B1:price_adjustment_cap_pct",
+    "B2:price_escalation_cap_percent"
+   ]
+  },
+  {
+   "name": "price_change_notice_period",
+   "section": "unit_economics",
+   "definition": "Advance notice the supplier must give before a price change, in days.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "professional_and_commercial_services",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B2:price_change_notice_period"
+   ]
+  },
+  {
+   "name": "minimum_volume_commitment",
+   "section": "unit_economics",
+   "definition": "Whether the buyer is obliged to buy a committed minimum quantity, annual volume or payment, a firm short-horizon forecast, all of a seller's production or its own requirements, a market-penetration or minimum-sales target, an option volume, or take-or-pay, and whether there is a shortfall consequence.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "binding_forecast",
+    "minimum_volume",
+    "committed_volume",
+    "take_or_pay",
+    "requirements_only",
+    "option",
+    "market_penetration_target",
+    "minimum_sales"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "technology_license_and_development",
+    "power_and_energy_supply",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 68,
+   "amended_count": 15,
+   "sources": [
+    "B1:minimum_volume_commitment",
+    "B2:minimum_purchase_or_take_or_pay"
+   ]
+  },
+  {
+   "name": "shortfall_penalty",
+   "section": "unit_economics",
+   "definition": "What happens if the buyer takes less than the committed volume or the customer uses less than the minimum: a per-unit deficiency payment, a true-up invoice, a minimum monthly charge, liquidated damages, mandatory purchase of shortfall units, or a cancellation fee.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "deficiency_payment",
+    "invoice_true_up",
+    "minimum_monthly_charge",
+    "liquidated_damages",
+    "shortfall_units_must_be_taken",
+    "cancellation_fee"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 5,
+   "amended_count": 2,
+   "sources": [
+    "B1:shortfall_penalty",
+    "B2:take_or_pay_penalty_type"
+   ]
+  },
+  {
+   "name": "minimum_fee_or_spend",
+   "section": "unit_economics",
+   "definition": "Any minimum monthly, quarterly or annual fee or dollar spend the customer must pay or generate regardless of usage, distinct from a minimum unit quantity.",
+   "value_type": "currency_amount",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "professional_and_commercial_services",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 17,
+   "amended_count": 2,
+   "sources": [
+    "B1:minimum_fee_or_spend",
+    "B2:minimum_annual_commitment"
+   ]
+  },
+  {
+   "name": "minimum_revenue_or_growth_commitment",
+   "section": "unit_economics",
+   "definition": "A minimum annual purchase, sales or growth target the buyer or distributor must meet, including any cure payment.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 5,
+   "amended_count": 2,
+   "sources": [
+    "B2:minimum_revenue_or_growth_commitment"
+   ]
+  },
+  {
+   "name": "payment_terms_days",
+   "section": "unit_economics",
+   "definition": "The number of days after invoice, receipt or delivery within which an undisputed amount must be paid (record prepayment where required); if several payment streams exist, record each with its period and the shortest standard period as the headline value.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 127,
+   "amended_count": 9,
+   "sources": [
+    "B1:payment_term_days",
+    "B2:payment_terms_days"
+   ]
+  },
+  {
+   "name": "invoicing_frequency",
+   "section": "unit_economics",
+   "definition": "How often invoices are issued and what triggers them, including any staged payment schedule tied to signing, delivery, shipment, arrival, acceptance, completion or other milestones.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "monthly",
+    "quarterly",
+    "per_shipment_or_on_delivery",
+    "per_milestone",
+    "on_completion",
+    "in_advance",
+    "other",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement"
+   ],
+   "observed_in_count": 31,
+   "amended_count": 2,
+   "sources": [
+    "B1:payment_milestones",
+    "B2:invoicing_frequency"
+   ]
+  },
+  {
+   "name": "currency",
+   "section": "unit_economics",
+   "definition": "The currency or payment medium (including crypto tokens) in which prices are denominated and amounts invoiced and paid.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "USD",
+    "EUR",
+    "GBP",
+    "JPY",
+    "KRW",
+    "TWD",
+    "SEK",
+    "HKD",
+    "RMB",
+    "USDT",
+    "local_currency",
+    "other",
+    "multiple_currencies",
+    "not_stated"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 88,
+   "amended_count": 0,
+   "sources": [
+    "B1:currency",
+    "B2:currency"
+   ]
+  },
+  {
+   "name": "late_payment_interest",
+   "section": "unit_economics",
+   "definition": "The interest regime or late charge applied to overdue undisputed amounts: none, a statutory rate, a prime-based rate, a fixed monthly percentage, a central-bank rate or a stated annual percentage, with period and compounding basis.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "statutory_rate",
+    "prime_plus",
+    "fixed_monthly_rate",
+    "central_bank_rate",
+    "percentage_per_annum"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 49,
+   "amended_count": 2,
+   "sources": [
+    "B1:late_payment_interest",
+    "B2:late_payment_interest"
+   ]
+  },
+  {
+   "name": "revenue_share_or_royalty",
+   "section": "unit_economics",
+   "definition": "Whether a payment is calculated as a share of sales, revenue, proceeds or margin (royalty on net sales, revenue split, share of proceeds, margin share, per-sale commission, marketing fee), with its base and rate.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "royalty_on_net_sales",
+    "revenue_split",
+    "share_of_proceeds",
+    "margin_share",
+    "per_sale_commission",
+    "marketing_fee",
+    "management_fee",
+    "formula_based"
+   ],
+   "applies_to": [
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "technology_license_and_development",
+    "professional_and_commercial_services",
+    "product_supply"
+   ],
+   "observed_in_count": 18,
+   "amended_count": 1,
+   "sources": [
+    "B1:revenue_share_or_royalty",
+    "B2:royalty_or_revenue_share"
+   ]
+  },
+  {
+   "name": "tax_allocation",
+   "section": "unit_economics",
+   "definition": "Which party bears sales, use, VAT, withholding or similar taxes on the payments, and whether prices are inclusive or exclusive of tax.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "buyer_bears",
+    "seller_bears",
+    "each_party_own_taxes",
+    "shared",
+    "withholding_grossed_up",
+    "fees_exclusive_of_tax",
+    "fees_inclusive_of_tax",
+    "not_allocated"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 69,
+   "amended_count": 0,
+   "sources": [
+    "B1:tax_allocation",
+    "B2:tax_allocation"
+   ]
+  },
+  {
+   "name": "prepayment_or_deposit",
+   "section": "unit_economics",
+   "definition": "Any deposit, advance payment or prepayment required before the supplier performs or ships, how it is expressed, whether it is credited against future fees, and whether it is refundable.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "percentage_of_price",
+    "fixed_amount",
+    "refundable",
+    "non_refundable",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 12,
+   "amended_count": 0,
+   "sources": [
+    "B1:prepayment_or_deposit",
+    "B2:prepayment_or_deposit"
+   ]
+  },
+  {
+   "name": "upfront_or_reservation_fee",
+   "section": "unit_economics",
+   "definition": "Any one-off payment made at or near signature that is not for delivered goods (capacity or right-of-first-refusal reservation fee, one-time licence or platform fee, technology access fee, mobilisation fee), with its amount and currency.",
+   "value_type": "currency_amount",
+   "allowed_values": [
+    "reservation_fee",
+    "one_time_license_fee",
+    "technology_access_fee",
+    "mobilization_fee"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "technology_license_and_development",
+    "professional_and_commercial_services",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 6,
+   "amended_count": 1,
+   "sources": [
+    "B1:upfront_or_reservation_fee",
+    "B2:one_time_license_fee",
+    "B2:reservation_fee",
+    "B2:mobilization_fee"
+   ]
+  },
+  {
+   "name": "upfront_or_milestone_payment",
+   "section": "unit_economics",
+   "definition": "A payment triggered by signing, equity issuance, a development or sales milestone, an NRE deliverable or a deposit, as opposed to per-unit fees.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "upfront_cash",
+    "equity_investment",
+    "development_milestone",
+    "sales_milestone",
+    "nre_milestone",
+    "deposit",
+    "none"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "distribution_and_reseller",
+    "technology_license_and_development",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 17,
+   "amended_count": 2,
+   "sources": [
+    "B2:upfront_or_milestone_payment"
+   ]
+  },
+  {
+   "name": "cost_pass_through",
+   "section": "unit_economics",
+   "definition": "Costs incurred by the supplier that are passed through to the customer, and any administrative fee added to them.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "raw_materials",
+    "utilities",
+    "logistics",
+    "third_party_fees",
+    "admin_fee",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 7,
+   "amended_count": 0,
+   "sources": [
+    "B1:cost_pass_through"
+   ]
+  },
+  {
+   "name": "supplier_markup",
+   "section": "unit_economics",
+   "definition": "A percentage or fixed amount added to the supplier's cost or pass-through expense as compensation.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "percentage",
+    "fixed_fee",
+    "not_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 5,
+   "amended_count": 0,
+   "sources": [
+    "B1:supplier_markup"
+   ]
+  },
+  {
+   "name": "expense_reimbursement",
+   "section": "unit_economics",
+   "definition": "Whether and how the customer reimburses the supplier's out-of-pocket expenses, travel or pass-through costs, including any cap or pre-approval threshold.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "reimbursable_with_cap",
+    "reimbursable_without_cap",
+    "pre_approval_required",
+    "not_reimbursable"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services",
+    "product_supply"
+   ],
+   "observed_in_count": 6,
+   "amended_count": 0,
+   "sources": [
+    "B1:expense_reimbursement",
+    "B2:cost_reimbursement"
+   ]
+  },
+  {
+   "name": "rebate_or_credit",
+   "section": "unit_economics",
+   "definition": "Any price reduction, discount, rebate (including over-purchase rebates), credit memo, coupon, patronage distribution, marketing fee, performance bonus or profit-sharing payment that moves value back to the customer or partner.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "rebate",
+    "discount",
+    "credit",
+    "patronage_distribution",
+    "profit_share",
+    "marketing_fee",
+    "performance_incentive",
+    "none"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "professional_and_commercial_services",
+    "distribution_and_reseller",
+    "custom_build_profit_sharing"
+   ],
+   "observed_in_count": 7,
+   "amended_count": 1,
+   "sources": [
+    "B1:rebate_or_credit",
+    "B2:discount_or_rebate"
+   ]
+  },
+  {
+   "name": "liquidated_damages",
+   "section": "unit_economics",
+   "definition": "A pre-agreed sum, daily rate or formula payable for delay, shortfall, buy-out or other specified non-performance, and whether it is the exclusive remedy.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "amount_per_day",
+    "fixed_amount",
+    "percentage",
+    "not_disclosed"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "equipment_and_development_procurement",
+    "capacity_purchase"
+   ],
+   "observed_in_count": 5,
+   "amended_count": 0,
+   "sources": [
+    "B1:liquidated_damages_or_buyout",
+    "B2:liquidated_damages_per_day"
+   ]
+  },
+  {
+   "name": "liquidated_damages_cap",
+   "section": "unit_economics",
+   "definition": "Aggregate cap on liquidated damages per unit.",
+   "value_type": "currency_amount",
+   "allowed_values": [
+    "USD"
+   ],
+   "applies_to": [
+    "equipment_and_development_procurement",
+    "capacity_purchase"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:liquidated_damages_cap"
+   ]
+  },
+  {
+   "name": "price_floor",
+   "section": "unit_economics",
+   "definition": "Whether an index-linked or market-based pricing mechanism includes a minimum price the buyer will pay regardless of the index or market (record no_floor where the contract expressly says there is none).",
+   "value_type": "categorical",
+   "allowed_values": [
+    "floor",
+    "no_floor",
+    "not_stated"
+   ],
+   "applies_to": [
+    "offtake_and_allocation"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B1:price_floor",
+    "B2:price_floor"
+   ]
+  },
+  {
+   "name": "cost_savings_sharing",
+   "section": "unit_economics",
+   "definition": "Whether savings from productivity or process improvements are shared with the buyer, the share passed on, and any target savings rate the supplier commits to.",
+   "value_type": "percentage",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B1:cost_savings_sharing",
+    "B2:cost_savings_sharing"
+   ]
+  },
+  {
+   "name": "cost_sharing",
+   "section": "unit_economics",
+   "definition": "How project or capital costs are split between the parties, and any sharing of savings.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "equal_split",
+    "other_split"
+   ],
+   "applies_to": [
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:cost_sharing"
+   ]
+  },
+  {
+   "name": "minimum_royalty",
+   "section": "unit_economics",
+   "definition": "A minimum royalty the licensee must pay in each period, with the shortfall payable or a termination right.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B1:minimum_royalty"
+   ]
+  },
+  {
+   "name": "commission_rate",
+   "section": "unit_economics",
+   "definition": "The percentage of net sales price payable to a sales agent.",
+   "value_type": "percentage",
+   "allowed_values": [],
+   "applies_to": [
+    "sales_representation"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B1:commission_rate"
+   ]
+  },
+  {
+   "name": "tax_credit_or_rebate_share",
+   "section": "unit_economics",
+   "definition": "The percentage or formula by which a government tax credit (such as the 45X credit), rebate or discount generated by the transaction is shared between the parties.",
+   "value_type": "percentage",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B1:tax_credit_shared_payment",
+    "B2:tax_credit_or_rebate_share"
+   ]
+  },
+  {
+   "name": "cooperative_marketing_fund",
+   "section": "unit_economics",
+   "definition": "Whether the parties fund a joint marketing, co-op or promotional reserve.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B1:cooperative_marketing_fund"
+   ]
+  },
+  {
+   "name": "credit_limit",
+   "section": "unit_economics",
+   "definition": "The credit limit the supplier has approved for the buyer, and the consequences of exceeding it.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B1:credit_limit"
+   ]
+  },
+  {
+   "name": "price_schedule_incorporated",
+   "section": "unit_economics",
+   "definition": "Whether the contract attaches or incorporates a price schedule, exhibit or statement-of-work pricing table.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "distribution_and_reseller",
+    "product_supply"
+   ],
+   "observed_in_count": 8,
+   "amended_count": 1,
+   "sources": [
+    "B1:price_schedule_incorporated"
+   ]
+  },
+  {
+   "name": "equity_or_in_kind_payment",
+   "section": "unit_economics",
+   "definition": "Whether consideration is paid wholly or partly in shares, warrants or options rather than cash.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "stock_consideration",
+    "warrants_or_options",
+    "advance_in_stock"
+   ],
+   "applies_to": [
+    "product_supply",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B2:equity_or_in_kind_payment"
+   ]
+  },
+  {
+   "name": "earn_in_or_option",
+   "section": "unit_economics",
+   "definition": "Warrants, options or earn-in shares given based on performance or vesting, including any buy-out option.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "distribution_and_reseller",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B2:earn_in_or_option"
+   ]
+  },
+  {
+   "name": "invoice_dispute_mechanism",
+   "section": "unit_economics",
+   "definition": "Whether the buyer may withhold disputed amounts and the deadline to raise a dispute with supporting documentation.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 5,
+   "amended_count": 0,
+   "sources": [
+    "B2:invoice_dispute_mechanism"
+   ]
+  },
+  {
+   "name": "reconciliation_payment",
+   "section": "unit_economics",
+   "definition": "A one-off payment settling amounts accrued under prior pricing (a true-up), and its amount.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 1,
+   "sources": [
+    "B2:reconciliation_payment"
+   ]
+  },
+  {
+   "name": "management_fee",
+   "section": "unit_economics",
+   "definition": "A fee paid to an operator or manager as a percentage of revenue.",
+   "value_type": "percentage",
+   "allowed_values": [
+    "percent_of_revenue"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:management_fee"
+   ]
+  },
+  {
+   "name": "incentive_fee",
+   "section": "unit_economics",
+   "definition": "A performance fee based on gross operating profit above budget.",
+   "value_type": "percentage",
+   "allowed_values": [
+    "percent_of_gop"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:incentive_fee"
+   ]
+  },
+  {
+   "name": "credit_line_max_amount",
+   "section": "unit_economics",
+   "definition": "The maximum advance credit line or borrowing capacity, in USD.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "strategic_partnership_or_loi"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:credit_line_max_amount"
+   ]
+  },
+  {
+   "name": "revolving_credit_conversion_option",
+   "section": "unit_economics",
+   "definition": "Whether the customer may convert an advance credit line into a revolving credit facility.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "strategic_partnership_or_loi"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:revolving_credit_conversion_option"
+   ]
+  },
+  {
+   "name": "interest_rate",
+   "section": "unit_economics",
+   "definition": "The interest rate on a credit facility, expressed as benchmark plus margin.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "strategic_partnership_or_loi"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:interest_rate"
+   ]
+  },
+  {
+   "name": "service_credits_or_demand_credits",
+   "section": "unit_economics",
+   "definition": "Credits or rebates earned for performance or service levels (SLA credits, demand-response credits), as opposed to penalties.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "sla_credit",
+    "demand_response_credit",
+    "rebate",
+    "none"
+   ],
+   "applies_to": [
+    "distribution_and_reseller",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B2:service_credits_or_demand_credits"
+   ]
+  },
+  {
+   "name": "warranty_period",
+   "section": "strategic_rights_and_protections",
+   "definition": "The duration of the express product or services warranty, from delivery, acceptance or commissioning (or an event-based period such as shelf life), recorded in months or days.",
+   "value_type": "duration",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement"
+   ],
+   "observed_in_count": 47,
+   "amended_count": 0,
+   "sources": [
+    "B1:warranty_period",
+    "B2:warranty_period_months"
+   ]
+  },
+  {
+   "name": "warranty_scope",
+   "section": "strategic_rights_and_protections",
+   "definition": "The substance of the express product or service warranty given (or expressly disclaimed): conformity to specifications, freedom from defects and workmanship, title, quiet enjoyment, authority, performance, professional performance of services, regulatory compliance, non-infringement.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "conformance_to_spec",
+    "free_from_defects",
+    "title",
+    "quiet_enjoyment",
+    "authority",
+    "performance_warranty",
+    "services_performed_professionally",
+    "regulatory_compliance",
+    "non_infringement",
+    "as_is_no_warranty",
+    "none"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 57,
+   "amended_count": 1,
+   "sources": [
+    "B1:warranty_scope",
+    "B2:warranty_scope"
+   ]
+  },
+  {
+   "name": "warranty_disclaimer",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether implied warranties (merchantability, fitness for purpose) are disclaimed and whether services or deliverables are provided as-is, with any carve-out for the express warranty.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "all_implied_warranties_disclaimed",
+    "partial_disclaimer",
+    "no_disclaimer",
+    "as_is_service"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "professional_and_commercial_services",
+    "technology_license_and_development",
+    "hosting_colocation",
+    "compute_capacity"
+   ],
+   "observed_in_count": 8,
+   "amended_count": 1,
+   "sources": [
+    "B1:warranty_disclaimer",
+    "B2:warranty_disclaimer_as_is"
+   ]
+  },
+  {
+   "name": "warranty_remedy",
+   "section": "strategic_rights_and_protections",
+   "definition": "The remedy for breach of warranty or defective goods or services (repair, replacement, refund or re-performance) and whether that remedy is stated to be exclusive.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "repair",
+    "replace",
+    "repair_or_replace",
+    "refund",
+    "reperform",
+    "sole_and_exclusive_remedy",
+    "no_remedy_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 10,
+   "amended_count": 0,
+   "sources": [
+    "B1:warranty_remedy",
+    "B2:warranty_remedy"
+   ]
+  },
+  {
+   "name": "liability_cap",
+   "section": "strategic_rights_and_protections",
+   "definition": "How each party's aggregate liability is capped: uncapped, uncapped with carve-outs, a fixed amount, fees paid (overall or in a period), a percentage of fees or revenue, the purchase price, or only excluded categories with no numeric cap. Record the formula, not just the number.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "uncapped",
+    "uncapped_with_carveouts",
+    "fixed_amount",
+    "fees_paid",
+    "fees_paid_in_period",
+    "percentage_of_fees",
+    "purchase_price",
+    "excluded_categories_only",
+    "redacted"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 89,
+   "amended_count": 4,
+   "sources": [
+    "B1:liability_cap",
+    "B2:liability_cap"
+   ]
+  },
+  {
+   "name": "liability_cap_basis",
+   "section": "strategic_rights_and_protections",
+   "definition": "The formula underlying the cap: fees paid in 12 or 3 months, a percentage of fees, purchase order value, amounts paid to date, price of products, or a fixed amount.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "fees_paid_12_months",
+    "fees_paid_3_months",
+    "percent_of_fees",
+    "fixed_amount",
+    "purchase_order_value",
+    "amounts_paid_to_date",
+    "price_of_products",
+    "uncapped_with_carveouts",
+    "redacted"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 38,
+   "amended_count": 0,
+   "sources": [
+    "B2:liability_cap_basis"
+   ]
+  },
+  {
+   "name": "consequential_damages_exclusion",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether indirect, incidental, special, punitive or consequential damages (including lost profits) are expressly excluded, whether the exclusion is mutual or one-way, and any carve-outs.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "mutual_exclusion",
+    "one_way_exclusion",
+    "not_excluded",
+    "silent"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 86,
+   "amended_count": 2,
+   "sources": [
+    "B1:consequential_damages_excluded",
+    "B2:consequential_damages_exclusion"
+   ]
+  },
+  {
+   "name": "indemnification",
+   "section": "strategic_rights_and_protections",
+   "definition": "How indemnities for third-party claims are allocated between the parties, whether mutual or one-way, what triggers them (breach, negligence, IP infringement, product liability, personal injury, data, regulatory) and any procedural conditions or caps.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "mutual",
+    "supplier_indemnifies_only",
+    "customer_indemnifies_only",
+    "ip_indemnity_only",
+    "one_way",
+    "none"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 108,
+   "amended_count": 1,
+   "sources": [
+    "B1:indemnity_structure",
+    "B2:indemnification"
+   ]
+  },
+  {
+   "name": "supplier_indemnity",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the supplier indemnifies the customer, and for what categories.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "mutual",
+    "supplier_indemnifies_customer",
+    "customer_indemnifies_supplier",
+    "none"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 7,
+   "amended_count": 0,
+   "sources": [
+    "B2:supplier_indemnity"
+   ]
+  },
+  {
+   "name": "customer_indemnity",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the customer indemnifies the supplier, and for what categories.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "mutual",
+    "supplier_indemnifies_customer",
+    "customer_indemnifies_supplier",
+    "none"
+   ],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 6,
+   "amended_count": 0,
+   "sources": [
+    "B2:customer_indemnity"
+   ]
+  },
+  {
+   "name": "ip_ownership",
+   "section": "strategic_rights_and_protections",
+   "definition": "Who owns pre-existing (background) and newly developed (foreground) intellectual property in products, deliverables, improvements and data, whether background IP stays with each party, and what licence the other party gets.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "customer_owns_foreground",
+    "supplier_owns_foreground",
+    "customer_owns_deliverables",
+    "each_party_retains_background",
+    "joint_ownership",
+    "supplier_retains_with_license",
+    "licensed_not_transferred",
+    "allocation_by_category",
+    "not_addressed"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 104,
+   "amended_count": 2,
+   "sources": [
+    "B1:ip_ownership",
+    "B2:ip_ownership"
+   ]
+  },
+  {
+   "name": "ip_license_grant",
+   "section": "strategic_rights_and_protections",
+   "definition": "Any licence of IP granted under the agreement (limited use or manufacturing licence, trademark licence, data-use licence or full IP licence, to the supplier or to the customer), with its scope, exclusivity, sublicensing and term.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "limited_use_license",
+    "license_to_manufacture",
+    "trademark_license",
+    "data_license",
+    "exclusive_license",
+    "non_exclusive_license",
+    "co_exclusive_license",
+    "conditional_license",
+    "sublicensable",
+    "non_sublicensable"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 37,
+   "amended_count": 1,
+   "sources": [
+    "B1:ip_license_grant",
+    "B2:ip_license_grant"
+   ]
+  },
+  {
+   "name": "audit_right",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether a party may inspect or audit the other's books, records, facilities, quality systems or cost data, who holds the right, and whether it is financial, quality/facility-based or both; record any frequency limit.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "customer_audit_right",
+    "supplier_audit_right",
+    "mutual_audit_right",
+    "financial_audit",
+    "quality_or_facility_audit",
+    "financial_and_quality_audit",
+    "inspection_or_records_access_only"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 57,
+   "amended_count": 2,
+   "sources": [
+    "B1:audit_right",
+    "B2:audit_right"
+   ]
+  },
+  {
+   "name": "audit_notice_period",
+   "section": "strategic_rights_and_protections",
+   "definition": "Advance notice required before an audit, in business days.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "contract_manufacturing",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 6,
+   "amended_count": 0,
+   "sources": [
+    "B2:audit_notice_period"
+   ]
+  },
+  {
+   "name": "audit_cost_allocation",
+   "section": "strategic_rights_and_protections",
+   "definition": "Who pays for an audit, especially where under-reporting exceeds a threshold.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "auditor_bears",
+    "audited_party_bears_if_underreporting_exceeds_threshold",
+    "split_equally"
+   ],
+   "applies_to": [
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 1,
+   "sources": [
+    "B2:audit_cost_allocation"
+   ]
+  },
+  {
+   "name": "non_compete_non_solicit",
+   "section": "strategic_rights_and_protections",
+   "definition": "Any restriction on a party dealing in competing products or services, or on soliciting or hiring the other party's personnel, during the term, with its scope and how long it lasts after termination.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "non_compete",
+    "non_solicit",
+    "both",
+    "none"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 15,
+   "amended_count": 0,
+   "sources": [
+    "B1:non_compete_non_solicit",
+    "B2:non_compete",
+    "B2:non_solicitation"
+   ]
+  },
+  {
+   "name": "restrictive_covenant",
+   "section": "strategic_rights_and_protections",
+   "definition": "A covenant limiting what a party may do during the term (competing products, acquisitions, other business), beyond a simple non-compete.",
+   "value_type": "text",
+   "allowed_values": [],
+   "applies_to": [
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B2:restrictive_covenant"
+   ]
+  },
+  {
+   "name": "post_termination_non_compete",
+   "section": "strategic_rights_and_protections",
+   "definition": "A period after termination during which the buyer may not manufacture or source identical products.",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B2:post_termination_non_compete"
+   ]
+  },
+  {
+   "name": "insurance_requirement",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the contract requires a party to carry insurance (general liability, products liability, umbrella, professional, D&O, cyber, cargo, workers' compensation, aviation), whether minimum limits are stated, and any post-termination period.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "yes",
+    "no",
+    "not_stated"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 58,
+   "amended_count": 1,
+   "sources": [
+    "B1:insurance_required",
+    "B2:insurance_requirement"
+   ]
+  },
+  {
+   "name": "supply_assurance",
+   "section": "strategic_rights_and_protections",
+   "definition": "Any obligation or right aimed at keeping supply flowing: business-continuity or disaster-recovery plan, capacity reservation, customer-owned tooling, safety stock or inventory buffer, priority allocation, step-in manufacturing licence, licence on termination, second-source right or inventory buy-back.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "business_continuity_plan",
+    "capacity_commitment",
+    "tooling_ownership",
+    "inventory_buffer",
+    "safety_stock",
+    "second_source_right",
+    "step_in_manufacturing_license",
+    "priority_allocation",
+    "license_on_termination",
+    "inventory_buyback"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "capacity_purchase"
+   ],
+   "observed_in_count": 25,
+   "amended_count": 2,
+   "sources": [
+    "B1:supply_assurance",
+    "B2:supply_assurance_mechanism"
+   ]
+  },
+  {
+   "name": "confidentiality",
+   "section": "strategic_rights_and_protections",
+   "definition": "The confidentiality covenant covering the other party's information and the terms of the agreement: whether it is mutual or one-way, its scope and exceptions.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "mutual",
+    "one_way",
+    "none"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 44,
+   "amended_count": 0,
+   "sources": [
+    "B1:confidentiality_survival",
+    "B2:confidentiality"
+   ]
+  },
+  {
+   "name": "confidentiality_survival_years",
+   "section": "strategic_rights_and_protections",
+   "definition": "How many years confidentiality obligations survive after termination or disclosure (trade secrets may be indefinite).",
+   "value_type": "number",
+   "allowed_values": [],
+   "applies_to": [
+    "product_supply",
+    "contract_manufacturing",
+    "technology_license_and_development"
+   ],
+   "observed_in_count": 22,
+   "amended_count": 0,
+   "sources": [
+    "B2:confidentiality_survival_years"
+   ]
+  },
+  {
+   "name": "force_majeure",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether non-performance is excused for force majeure, for whom, what events qualify (and whether financial difficulty or payment obligations are excluded), notice and mitigation duties, and whether prolonged events permit termination.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "both_parties_excused",
+    "supplier_only_excused",
+    "partial_excuse_with_notice",
+    "termination_after_extended_event",
+    "financial_difficulty_excluded",
+    "not_addressed"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 71,
+   "amended_count": 1,
+   "sources": [
+    "B1:force_majeure",
+    "B2:force_majeure"
+   ]
+  },
+  {
+   "name": "dispute_resolution",
+   "section": "strategic_rights_and_protections",
+   "definition": "The forum and sequence for resolving disputes: courts, arbitration under named rules, expert determination, or executive escalation, negotiation or mediation first; record the seat or venue if named.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "courts",
+    "arbitration_AAA",
+    "arbitration_ICC",
+    "arbitration_WIPO",
+    "arbitration_JAMS",
+    "arbitration_HKIAC",
+    "arbitration_other",
+    "mediation_then_arbitration",
+    "mediation_then_courts",
+    "escalation_then_courts",
+    "expert_determination",
+    "negotiation_only",
+    "not_stated"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 96,
+   "amended_count": 1,
+   "sources": [
+    "B1:dispute_resolution_forum",
+    "B2:dispute_resolution"
+   ]
+  },
+  {
+   "name": "governing_law",
+   "section": "strategic_rights_and_protections",
+   "definition": "The jurisdiction whose law governs interpretation and enforcement of the agreement, as named in the governing-law clause.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "Delaware",
+    "New York",
+    "California",
+    "Colorado",
+    "Nevada",
+    "Texas",
+    "Illinois",
+    "Pennsylvania",
+    "Massachusetts",
+    "Tennessee",
+    "Washington",
+    "Arizona",
+    "Utah",
+    "Idaho",
+    "Minnesota",
+    "Michigan",
+    "Indiana",
+    "Mississippi",
+    "North Dakota",
+    "South Carolina",
+    "British Columbia",
+    "Ontario",
+    "Singapore",
+    "England and Wales",
+    "Netherlands",
+    "Spain",
+    "Sweden",
+    "Germany",
+    "Switzerland",
+    "Japan",
+    "Malaysia",
+    "Hong Kong",
+    "Republic of Korea",
+    "People's Republic of China",
+    "United States (federal)",
+    "other",
+    "not_stated"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 114,
+   "amended_count": 3,
+   "sources": [
+    "B1:governing_law",
+    "B2:governing_law"
+   ]
+  },
+  {
+   "name": "assignment_restriction",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether assignment or delegation of the agreement requires the other party's consent, is permitted to affiliates, successors, lenders or on a change of control, is permitted on notice, is free, or is prohibited.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "consent_required",
+    "consent_required_with_affiliate_exception",
+    "affiliates_permitted",
+    "permitted_with_notice",
+    "free_assignment",
+    "prohibited",
+    "not_addressed"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 76,
+   "amended_count": 3,
+   "sources": [
+    "B1:assignment_restriction",
+    "B2:assignment_restriction"
+   ]
+  },
+  {
+   "name": "quality_agreement_reference",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether quality obligations sit in a separate quality agreement or annex, whether it is attached, incorporated or only referenced, to be signed later, and whether it controls on quality matters.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "separate_exhibit_attached",
+    "incorporated_by_reference",
+    "referenced_only",
+    "executed_later",
+    "controls_on_quality_matters",
+    "none_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "technology_license_and_development",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 27,
+   "amended_count": 1,
+   "sources": [
+    "B1:quality_agreement_reference",
+    "B2:quality_agreement_reference"
+   ]
+  },
+  {
+   "name": "export_control_sanctions",
+   "section": "strategic_rights_and_protections",
+   "definition": "Representations, covenants and allocation of duties about economic sanctions, export controls, restricted parties, anti-boycott and anti-money-laundering compliance, including suspension or termination rights if a party becomes sanctioned.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "sanctions_representations",
+    "export_control_obligations",
+    "antiboycott",
+    "restricted_end_user_warranties",
+    "termination_for_sanctions_breach",
+    "none"
+   ],
+   "applies_to": [
+    "all"
+   ],
+   "observed_in_count": 10,
+   "amended_count": 1,
+   "sources": [
+    "B1:export_control_sanctions",
+    "B2:export_sanctions_controls"
+   ]
+  },
+  {
+   "name": "anti_corruption",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the agreement contains anti-bribery, anti-corruption or anti-money-laundering representations, undertakings and termination rights.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B1:anti_corruption",
+    "B2:anti_corruption_compliance"
+   ]
+  },
+  {
+   "name": "performance_security",
+   "section": "strategic_rights_and_protections",
+   "definition": "The form of security required to support a party's payment or performance: letter of credit, performance bond, cash or security deposit, reserve account, equity pledge, security interest, prepayment or parent guaranty.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "letter_of_credit",
+    "performance_bond",
+    "cash_deposit",
+    "reserve_account",
+    "equity_pledge",
+    "security_interest",
+    "prepayment",
+    "parent_guaranty"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "power_and_energy_supply",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 11,
+   "amended_count": 1,
+   "sources": [
+    "B1:performance_security",
+    "B2:credit_support_or_security"
+   ]
+  },
+  {
+   "name": "parent_guarantee",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether a parent, affiliate or other guarantor guarantees the counterparty's payment or performance obligations, and whether the guarantee is primary and unconditional.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services",
+    "power_and_energy_supply"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 1,
+   "sources": [
+    "B1:parent_guarantee_credit_support",
+    "B2:parent_guarantee"
+   ]
+  },
+  {
+   "name": "security_interest_or_lien",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the contract grants a lien, pledge, security interest or collateral right over equity, products or receivables.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "product_supply",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 4,
+   "amended_count": 0,
+   "sources": [
+    "B2:security_interest_or_lien"
+   ]
+  },
+  {
+   "name": "service_level_terms",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the contract sets measurable service levels (uptime, fill rate, response times, performance factors) and any credits or remedies for missing them or for service interruption.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "uptime",
+    "outage_credit",
+    "response_time",
+    "fill_rate_or_performance_factor",
+    "none",
+    "not_stated"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services",
+    "contract_manufacturing",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 15,
+   "amended_count": 1,
+   "sources": [
+    "B1:service_level_agreement",
+    "B2:service_level_terms"
+   ]
+  },
+  {
+   "name": "specific_performance_right",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether a party has an express right to seek specific performance or injunctive relief, sometimes without proving damages or posting a bond.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "product_supply",
+    "technology_license_and_development",
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B1:specific_performance_right"
+   ]
+  },
+  {
+   "name": "joint_steering_committee",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the agreement creates a joint steering or transition committee to oversee performance.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "transition_services"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B1:joint_steering_committee"
+   ]
+  },
+  {
+   "name": "recall_responsibility",
+   "section": "strategic_rights_and_protections",
+   "definition": "Who investigates, decides, conducts and pays for a product recall, withdrawal or field correction, and how the parties cooperate.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "buyer_responsible",
+    "seller_responsible",
+    "shared",
+    "none"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B1:recall_obligations",
+    "B2:recall_responsibility"
+   ]
+  },
+  {
+   "name": "responsible_sourcing_esg",
+   "section": "strategic_rights_and_protections",
+   "definition": "Environmental, social, labour, traceability or responsible-sourcing obligations or assessments imposed on the supplier, such as a named due-diligence framework, a code of conduct, an ESG committee, or permit compliance.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "responsible_minerals_framework",
+    "supplier_code_of_conduct",
+    "human_rights_policy",
+    "esg_committee",
+    "environmental_permits",
+    "none_stated"
+   ],
+   "applies_to": [
+    "offtake_and_allocation",
+    "contract_manufacturing"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B1:responsible_sourcing_esg",
+    "B2:esg_responsible_sourcing"
+   ]
+  },
+  {
+   "name": "data_protection",
+   "section": "strategic_rights_and_protections",
+   "definition": "Obligations for personal data, cardholder data or confidential systems: privacy-law compliance, processor/controller roles, data processing agreements, security standards, breach notification, sub-processor approval and cross-border transfer restrictions.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "processor_controller_terms",
+    "data_processing_agreement_required",
+    "data_transfer_restriction",
+    "security_measures_required",
+    "cardholder_data_security",
+    "breach_notification",
+    "privacy_law_compliance_only",
+    "none_stated"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "professional_and_commercial_services",
+    "product_supply"
+   ],
+   "observed_in_count": 13,
+   "amended_count": 1,
+   "sources": [
+    "B1:data_protection_terms",
+    "B2:data_protection"
+   ]
+  },
+  {
+   "name": "publicity_restriction",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether a party may publicise the agreement, issue press releases or use the other's name, and whether the other party's prior consent is required (with any regulatory-disclosure carve-out).",
+   "value_type": "categorical",
+   "allowed_values": [
+    "none",
+    "mutual_consent_required",
+    "supplier_may_reference_client",
+    "regulatory_disclosure_carve_out"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services",
+    "technology_license_and_development",
+    "collaboration",
+    "distribution_and_reseller"
+   ],
+   "observed_in_count": 14,
+   "amended_count": 0,
+   "sources": [
+    "B1:publicity_restriction",
+    "B2:publicity_restriction"
+   ]
+  },
+  {
+   "name": "most_favoured_customer",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the seller must give the buyer the best price or terms it gives any comparable customer, usually with a notice, matching or audit right.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "product_supply",
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 5,
+   "amended_count": 0,
+   "sources": [
+    "B1:most_favoured_customer",
+    "B2:mfn_clause"
+   ]
+  },
+  {
+   "name": "board_observer_rights",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether an investor or counterparty may appoint a board observer or board seat.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 2,
+   "amended_count": 0,
+   "sources": [
+    "B2:board_observer_rights"
+   ]
+  },
+  {
+   "name": "prevailing_party_fees",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether the losing party in litigation must pay the winner's attorneys' fees.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "distribution_and_reseller",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 5,
+   "amended_count": 0,
+   "sources": [
+    "B2:prevailing_party_fees"
+   ]
+  },
+  {
+   "name": "set_off_rights",
+   "section": "strategic_rights_and_protections",
+   "definition": "Whether a party may withhold amounts otherwise owed to satisfy the other's debts under the same contract.",
+   "value_type": "boolean",
+   "allowed_values": [
+    "yes",
+    "no"
+   ],
+   "applies_to": [
+    "contract_manufacturing",
+    "professional_and_commercial_services"
+   ],
+   "observed_in_count": 3,
+   "amended_count": 0,
+   "sources": [
+    "B2:set_off_rights"
+   ]
+  },
+  {
+   "name": "tooling_ownership",
+   "section": "strategic_rights_and_protections",
+   "definition": "Who owns moulds, dies, tooling and equipment used to make the product, including buyer-owned tooling held at the supplier.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "buyer_owns",
+    "supplier_owns",
+    "ownership_split",
+    "mixed"
+   ],
+   "applies_to": [
+    "product_supply"
+   ],
+   "observed_in_count": 6,
+   "amended_count": 0,
+   "sources": [
+    "B2:tooling_ownership"
+   ]
+  },
+  {
+   "name": "equity_investment_right",
+   "section": "strategic_rights_and_protections",
+   "definition": "Any right or proposal for the counterparty to invest equity, including amount, share count and price.",
+   "value_type": "categorical",
+   "allowed_values": [
+    "amount_in_usd",
+    "shares_and_price"
+   ],
+   "applies_to": [
+    "strategic_partnership_or_loi"
+   ],
+   "observed_in_count": 1,
+   "amended_count": 0,
+   "sources": [
+    "B2:equity_investment_right"
+   ]
+  }
+ ],
+ "filters": [
+  {
+   "name": "transaction_type",
+   "definition": "The commercial kind of deal the document records, assigned from its title, recitals and operative grant or supply clause.",
+   "allowed_values": [
+    "contract_manufacturing",
+    "product_supply",
+    "supply_framework",
+    "offtake_and_allocation",
+    "distribution_and_reseller",
+    "sales_representation",
+    "professional_and_commercial_services",
+    "equipment_and_development_procurement",
+    "technology_license_and_development",
+    "collaboration",
+    "hosting_colocation",
+    "compute_capacity",
+    "power_and_energy_supply",
+    "capacity_purchase",
+    "construction_epc",
+    "midstream",
+    "government_contract",
+    "transition_services",
+    "airline_services",
+    "asset_purchase",
+    "brand_partnership",
+    "payment_processing_services",
+    "pharmaceutical_distribution",
+    "feedstock_supply",
+    "marketing_services",
+    "clinical_documentation_services",
+    "technology_reseller",
+    "satellite_services",
+    "managed_network_services",
+    "asic_development_supply",
+    "nuclear_fuel_supply",
+    "agency_services",
+    "custom_build_profit_sharing",
+    "software_transaction",
+    "investment_letter",
+    "hotel_management_agreement",
+    "strategic_partnership_or_loi"
+   ],
+   "how_to_read": "Start from the title (Supply, Manufacturing, Distribution, Master Services, License, Offtake, Order Form) and confirm from the first recital and the operative clause describing what is supplied, licensed or performed. For amendments, classify by the underlying deal and use is_amendment/document_role for the document kind."
+  },
+  {
+   "name": "is_amendment",
+   "definition": "Whether the document amends, restates, supplements, novates or is a change order to an earlier agreement rather than creating a new relationship.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Look for 'Amendment No.', 'Amendment Number', 'Supplement', 'Change Order', 'Amended and Restated' in the title, or a recital or preamble referring to an existing agreement 'as amended' and stating it is amended."
+  },
+  {
+   "name": "document_role",
+   "definition": "The role the document plays in the deal paper trail or contract family.",
+   "allowed_values": [
+    "master_agreement",
+    "base_agreement",
+    "general_terms",
+    "amendment",
+    "amended_and_restated",
+    "letter_amendment",
+    "change_order",
+    "supplement",
+    "letter_agreement",
+    "statement_of_work",
+    "order_form",
+    "purchase_order",
+    "quality_agreement",
+    "mou_or_letter",
+    "bill_of_sale",
+    "government_modification"
+   ],
+   "how_to_read": "Use the title and structure ('Master ... Agreement', 'Statement of Work', 'Amendment No. X', 'Purchase Order', 'Quality Agreement', 'Memorandum of Understanding', 'Order Form', a signed letter) and whether the document creates rights or only modifies an earlier instrument; use the relationship id to see whether a base agreement is present."
+  },
+  {
+   "name": "industry_of_goods_or_services",
+   "definition": "The industry of the goods or services that are the subject of the contract.",
+   "allowed_values": [
+    "aerospace_defense_and_aviation",
+    "automotive_and_ev",
+    "battery_and_energy_storage",
+    "biotech_and_pharmaceuticals",
+    "cannabis",
+    "chemicals",
+    "compute_cloud_and_data_centers",
+    "construction_and_engineering",
+    "consumer_products",
+    "crypto_mining_and_digital_assets",
+    "distribution_and_resale",
+    "electric_utility_and_power",
+    "electronics_and_semiconductors",
+    "equipment_and_industrial_machinery",
+    "financial_services_and_fintech",
+    "food_and_beverage",
+    "government",
+    "healthcare_and_medical_devices",
+    "hospitality",
+    "industrial_gas_and_helium",
+    "lng_and_oil_gas",
+    "logistics_and_transportation",
+    "manufacturing",
+    "marketing_and_communications",
+    "mining_and_metals",
+    "nuclear",
+    "payment_processing",
+    "professional_services",
+    "recycling_and_waste",
+    "satellite_and_telecom",
+    "software_and_it_services",
+    "solar_and_renewables",
+    "other"
+   ],
+   "how_to_read": "Read the recitals, product and service definitions and technical standards (satellites, cells, tools, medical devices, wafers, graphite, miners, GPU services, aircraft, etc.) and the parties' business described there; do not infer from the party name alone."
+  },
+  {
+   "name": "governing_law",
+   "definition": "The governing-law jurisdiction stated in the contract.",
+   "allowed_values": [
+    "Delaware",
+    "New York",
+    "California",
+    "Colorado",
+    "Nevada",
+    "Texas",
+    "Illinois",
+    "Pennsylvania",
+    "Massachusetts",
+    "Tennessee",
+    "Washington",
+    "Arizona",
+    "Utah",
+    "Idaho",
+    "Minnesota",
+    "Michigan",
+    "Indiana",
+    "Mississippi",
+    "North Dakota",
+    "South Carolina",
+    "British Columbia",
+    "Ontario",
+    "Singapore",
+    "England and Wales",
+    "Netherlands",
+    "Spain",
+    "Sweden",
+    "Germany",
+    "Switzerland",
+    "Japan",
+    "Malaysia",
+    "Hong Kong",
+    "Republic of Korea",
+    "People's Republic of China",
+    "United States (federal)",
+    "other",
+    "not_stated"
+   ],
+   "how_to_read": "Search for 'governed by', 'construed in accordance with the laws of', 'Governing Law' or 'Choice of Law' and take the named state or country."
+  },
+  {
+   "name": "registrant_role",
+   "definition": "The role of the SEC filing company in the deal.",
+   "allowed_values": [
+    "registrant_is_buyer",
+    "registrant_is_supplier",
+    "registrant_is_licensee",
+    "registrant_is_licensor",
+    "joint_venture_or_split",
+    "not_determinable"
+   ],
+   "how_to_read": "Compare the registrant named in the exhibit heading or parties block with 'Customer', 'Supplier', 'Licensee' or 'Licensor'."
+  },
+  {
+   "name": "party_role",
+   "definition": "The functional role each party (filer or counterparty) plays in the transaction, as the contract labels it and as confirmed by who performs and who pays.",
+   "allowed_values": [
+    "supplier_or_manufacturer",
+    "customer_or_buyer",
+    "distributor_or_reseller",
+    "service_provider",
+    "service_recipient",
+    "lessor_or_owner",
+    "developer",
+    "contractor",
+    "client",
+    "licensor",
+    "licensee",
+    "offtaker",
+    "sales_representative",
+    "principal",
+    "guarantor",
+    "assignor",
+    "assignee"
+   ],
+   "how_to_read": "Read the defined terms in the preamble ('Supplier', 'Customer', 'Distributor', 'Service Provider', 'Owner', 'Client', 'Developer', 'Contractor', 'Licensor', 'Licensee') and confirm who performs the work and who pays; labels can reverse between related agreements."
+  },
+  {
+   "name": "exclusivity_status",
+   "definition": "Whether any party is given exclusivity in the relevant territory or activity, in either direction.",
+   "allowed_values": [
+    "exclusive",
+    "non_exclusive",
+    "requirements_contract",
+    "sole_source",
+    "not_stated"
+   ],
+   "how_to_read": "Search for 'exclusive', 'non-exclusive', 'sole supplier', 'sole source', '100% of requirements', 'preferred', 'right of first refusal', 'shall not engage any other provider'; check schedules because exclusivity is often there."
+  },
+  {
+   "name": "redaction_level",
+   "definition": "Whether the filed text contains redaction markers and how much of the operative or commercial substance is hidden.",
+   "allowed_values": [
+    "none",
+    "light",
+    "moderate",
+    "heavy"
+   ],
+   "how_to_read": "Count markers ([***], [* * *], [*], [**], [ ], [XXX], [...***...], 'Brackets with triple asterisks') or a legend such as 'Certain confidential portions of this Exhibit have been omitted' relative to document length and commercial clauses; heavy where whole articles, schedules or pricing sections are bracketed."
+  },
+  {
+   "name": "contract_family",
+   "definition": "The document family, i.e. whether key terms live in companion documents.",
+   "allowed_values": [
+    "master_and_sow",
+    "master_and_pricing_agreement",
+    "master_and_order_forms",
+    "transition_services_triplet",
+    "standalone"
+   ],
+   "how_to_read": "Note references to SOWs, production pricing agreements, purchase orders, TSA/TDSA/TCMA or subject purchase agreements."
+  },
+  {
+   "name": "currency",
+   "definition": "The currency or token in which payment obligations are denominated.",
+   "allowed_values": [
+    "USD",
+    "EUR",
+    "GBP",
+    "JPY",
+    "KRW",
+    "TWD",
+    "SEK",
+    "HKD",
+    "RMB",
+    "USDT",
+    "local_currency",
+    "other",
+    "multiple",
+    "not_stated"
+   ],
+   "how_to_read": "From the price and payment clauses: 'Dollars', 'USD', 'US$', '$', 'EUR', '\u20ac', 'KRW', 'JPY', '\u00a5', 'USDT' or a local-currency clause; note that '$' may mean USD or a local dollar."
+  },
+  {
+   "name": "pricing_visibility",
+   "definition": "Whether a price or rate can actually be read from the document.",
+   "allowed_values": [
+    "visible",
+    "partially_visible",
+    "formula_only",
+    "redacted",
+    "deferred_to_unfiled_document",
+    "blank_placeholder",
+    "not_applicable"
+   ],
+   "how_to_read": "Read the pricing or fee section: visible if a number is stated, partially visible if some numbers are stated, formula_only if only a formula or index is given, redacted if [***], deferred if it points to an unfiled exhibit or rate schedule, blank if '$XX' or '____', not_applicable if no price term appears."
+  },
+  {
+   "name": "regulatory_approval_required",
+   "definition": "Whether performance or effectiveness depends on a regulator's approval.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Search for 'subject to approval', 'Administrator of the Rural Utilities Service', 'FDA', 'OCC', 'Marketing Approval' or 'regulatory approvals'."
+  },
+  {
+   "name": "regulatory_regime",
+   "definition": "The regulatory regime visible on the face of the contract.",
+   "allowed_values": [
+    "federal_energy_regulator",
+    "fda_medical",
+    "faa_commercial_space",
+    "occ_banking",
+    "securities_only",
+    "other_regulator",
+    "none"
+   ],
+   "how_to_read": "From references to the Rural Electrification/USDA Administrator, FDA/BLA, FAA/Commercial Space Transportation Regulations, OCC, or SEC filings."
+  },
+  {
+   "name": "dispute_forum",
+   "definition": "The dispute-resolution forum and sequence chosen by the agreement.",
+   "allowed_values": [
+    "courts",
+    "arbitration_AAA",
+    "arbitration_ICC",
+    "arbitration_WIPO",
+    "arbitration_JAMS",
+    "arbitration_HKIAC",
+    "arbitration_other",
+    "mediation_then_arbitration",
+    "mediation_then_courts",
+    "courts_after_escalation",
+    "expert_determination",
+    "negotiation_only",
+    "not_stated"
+   ],
+   "how_to_read": "Find the Dispute Resolution or Arbitration article and identify the rules named (AAA, ICC, WIPO, JAMS, HKIAC, SIAC, LCIA), whether it names courts ('exclusive jurisdiction'), or an executive-escalation ladder before litigation."
+  },
+  {
+   "name": "term_type",
+   "definition": "The shape of the term provision.",
+   "allowed_values": [
+    "fixed_term",
+    "evergreen",
+    "product_by_product",
+    "until_completion",
+    "at_will",
+    "not_stated"
+   ],
+   "how_to_read": "From the Term article: a fixed end date, 'and thereafter until terminated', product-by-product terms, 'until completion', or 'at will'."
+  },
+  {
+   "name": "term_length_bucket",
+   "definition": "A coarse band for the stated initial term.",
+   "allowed_values": [
+    "under_1_year",
+    "1_to_3_years",
+    "3_to_5_years",
+    "5_to_10_years",
+    "over_10_years",
+    "until_completion",
+    "perpetual_or_auto_renewing",
+    "not_stated"
+   ],
+   "how_to_read": "Read the term clause or the defined Initial Term or Product Term and convert months or years into a band."
+  },
+  {
+   "name": "has_minimum_commitment",
+   "definition": "Whether the agreement contains a minimum purchase, minimum spend, sales or production minimum, take-or-pay or capacity commitment.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Search for 'minimum', 'take or pay', 'shall purchase', 'production target', 'Minimum Sales Requirements', 'Annual Base Quantities', 'Minimum Spend', 'Base MRC', 'minimum monthly charge'."
+  },
+  {
+   "name": "relationship_document_count",
+   "definition": "How many documents in this set share the same relationship id (base agreement plus amendments or companion agreements), i.e. how much amendment history is visible.",
+   "allowed_values": [
+    "1",
+    "2",
+    "3_or_more"
+   ],
+   "how_to_read": "Count documents with the same relationship id in the metadata, cross-checked against recitals naming prior amendments, before judging durability."
+  },
+  {
+   "name": "same_parties_group",
+   "definition": "Whether the document belongs to the same disclosed relationship package as another document in the set, and in what capacity.",
+   "allowed_values": [
+    "amendment",
+    "original",
+    "related_agreement_of_same_transaction"
+   ],
+   "how_to_read": "Match party names and the relationship footnote in the exhibit index; the same relationship id in the metadata is the strongest signal."
+  },
+  {
+   "name": "has_royalty",
+   "definition": "Whether any payment is a royalty on sales.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Look for 'royalty', a rate applied to Net Sales, and a royalty term."
+  },
+  {
+   "name": "has_liability_cap",
+   "definition": "Whether the contract states an aggregate liability cap.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Search 'Limitation of Liability', 'aggregate liability', 'shall not exceed'."
+  },
+  {
+   "name": "has_attachments_or_exhibits",
+   "definition": "Whether the contract refers to or incorporates schedules, exhibits, attachments, SOWs or order forms.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Look for Exhibit, Schedule, Attachment, Statement of Work or Work Order references and for exhibit headings."
+  },
+  {
+   "name": "cross_border",
+   "definition": "Whether the parties are established in different countries.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Compare the addresses in the preamble."
+  },
+  {
+   "name": "has_quality_agreement",
+   "definition": "Whether a Quality Agreement or quality annex governs the transaction.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Search for 'Quality Agreement', 'Quality Assurance Agreement', 'GMP responsibilities'."
+  },
+  {
+   "name": "has_equity_consideration",
+   "definition": "Whether any part of the consideration is shares, warrants or options.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Look for stock transfer, warrant, option or share issuance language in the price and payment clauses."
+  },
+  {
+   "name": "has_price_index",
+   "definition": "Whether pricing is tied to an external index or market quotation.",
+   "allowed_values": [
+    "true",
+    "false"
+   ],
+   "how_to_read": "Search for named indices such as 'Fastmarkets MB Price', 'CPI', 'PPI', 'FERC Oil Pipeline Index' or market-price formulas."
+  },
+  {
+   "name": "drafting_bias",
+   "definition": "A rough reading of which side the drafting favours.",
+   "allowed_values": [
+    "customer_favorable",
+    "supplier_favorable",
+    "balanced",
+    "unclear"
+   ],
+   "how_to_read": "Look at who has unilateral termination, whose liability is capped, and who gives the warranties."
+  },
+  {
+   "name": "document_language",
+   "definition": "Language of the document.",
+   "allowed_values": [
+    "english",
+    "english_and_other"
+   ],
+   "how_to_read": "Note where parallel English and Chinese (or Korean/Japanese) columns appear; extract from the English column and check which language prevails."
+  },
+  {
+   "name": "purchase_channel",
+   "definition": "Whether the deal runs between the named parties directly or through affiliates or resellers.",
+   "allowed_values": [
+    "direct",
+    "affiliate_involved",
+    "third_party_reseller"
+   ],
+   "how_to_read": "From the parties recital and any 'Affiliates' definition; some deals cover purchases through authorized resellers."
+  }
+ ],
+ "gaps_and_biases": [
+  {
+   "level": "sample",
+   "issue": "Buyer/customer or larger-party drafting dominates",
+   "explanation": "Most documents are the buyer's, customer's or larger party's paper, filed by large US-listed companies, so warranty, liability, IP, audit, transition, inventory and acceptance clauses skew toward buyer protections; supplier-drafted forms (Dell, 3M, Powin, BOOST RUN) show the reverse, so 'typical' depends on who drafted, and small-supplier positions are underrepresented."
+  },
+  {
+   "level": "sample",
+   "issue": "Amendments filed without their base agreement",
+   "explanation": "Many documents are amendments, letter agreements, supplements or change orders to agreements not in the set, so the base term, price and liability provisions they modify are invisible, only the changes can be read, and durability judgements rest on very few documents."
+  },
+  {
+   "level": "sample",
+   "issue": "Very wide range of deal sophistication and type",
+   "explanation": "A marketing services agreement, a telecom build letter, a FAR-based DOE modification and a 1962 power contract sit alongside aerospace, satellite and manufacturing agreements, so 'typical' terms vary widely by deal size and type."
+  },
+  {
+   "level": "sample",
+   "issue": "Duplicate filings inflate frequencies",
+   "explanation": "The same agreement is sometimes filed twice under different party names or exhibit numbers (C083/C084, C092/C093, C144/C145, C231/C232, C239/C240, C283/C284), which double-counts its terms unless documents are de-duplicated by relationship id or document hash."
+  },
+  {
+   "level": "sample",
+   "issue": "One very old, heavily amended relationship",
+   "explanation": "C061 is a 1962 wholesale power contract amended through 2015; its current terms are the product of decades of renegotiation, not a starting position a principal could expect today."
+  },
+  {
+   "level": "sample",
+   "issue": "Only public-company SEC filings represented",
+   "explanation": "Every document is an SEC-filed exhibit from a public registrant, selected for filing obligations and materiality rather than randomly, so small private suppliers, short-form purchase deals and ordinary mid-market agreements are absent."
+  },
+  {
+   "level": "sample",
+   "issue": "Related-party and transition agreements over-represented",
+   "explanation": "Several documents are separation, transition, intra-group or strategic-partner arrangements between related or formerly affiliated parties, so their risk allocation and pricing reflect a corporate transaction rather than arm's-length supplier negotiation."
+  },
+  {
+   "level": "sample",
+   "issue": "Sector concentration and limited industry depth",
+   "explanation": "The set is dominated by a handful of industries (pharma/biotech, semiconductors, energy, compute/hosting, services) with very different deal shapes, so no single industry has enough examples to be a reliable benchmark."
+  },
+  {
+   "level": "sample",
+   "issue": "Exclusive and offtake deals look more common than they are",
+   "explanation": "The visible numbers (100% of output, exclusive territory, 55/45 split, royalty rates) come from long-term exclusive deals large enough to require filing; a normal mid-market purchase-order-style agreement looks nothing like them."
+  },
+  {
+   "level": "sample",
+   "issue": "Crypto and hosting over-represented",
+   "explanation": "Bitcoin mining and data-centre hosting, crypto, fintech and digital-asset deals are over-represented relative to the wider economy because of who files in this set."
+  },
+  {
+   "level": "sample",
+   "issue": "Outliers and unexecuted forms",
+   "explanation": "The set includes atypical documents such as an EPC amendment that only corrects a corporate jurisdiction, a DOE contract modification on a standard form, and an unexecuted template with blank party names and prices; these contribute structure, not negotiated terms."
+  },
+  {
+   "level": "schema",
+   "issue": "Short-form documents carry no commercial terms",
+   "explanation": "A quality agreement has no price or term, a purchase order has no negotiated term or liability clause, and an MOU may be at-will and non-committal; they should not be pooled with full supply agreements."
+  },
+  {
+   "level": "schema",
+   "issue": "Price, volume and caps redacted",
+   "explanation": "Price schedules, per-unit rates, volume commitments, liability caps, insurance limits, product lists and totals are routinely omitted as confidential, so the schema can record that a term exists but not what it was worth, and the economically decisive numbers cannot be compared across contracts."
+  },
+  {
+   "level": "schema",
+   "issue": "Terms deferred to companion documents",
+   "explanation": "Key terms are deliberately left to subject purchase agreements, production pricing agreements, SOWs, order forms, rate schedules, exhibits or master agreements that are not filed or are incorporated by reference, so a single contract cannot be read as a complete deal and a field can be present without a readable value."
+  },
+  {
+   "level": "schema",
+   "issue": "Quality and regulatory terms live elsewhere",
+   "explanation": "Quality, regulatory and HSE obligations sit in separate quality agreements, DMFs or manuals referenced but not attached, so quality terms are under-captured: the tool can record that a quality regime exists but not its content."
+  },
+  {
+   "level": "schema",
+   "issue": "Definitions by cross-reference",
+   "explanation": "Key definitions ('Commercially Reasonable Efforts', 'Confidential Information', 'Net Sales', 'Required Amount') are often defined in omitted attachments or other instruments, so a field value may be 'defined elsewhere' rather than absent."
+  },
+  {
+   "level": "schema",
+   "issue": "Inconsistent redaction markers",
+   "explanation": "Filers use different markers ([***], [* * *], [*], [**], [\u25cf], [ ], [...***...], 'Brackets with triple asterisks', {J)) and sometimes redact whole articles or cross-reference appendices that are themselves redacted, making automated counting unreliable."
+  },
+  {
+   "level": "schema",
+   "issue": "Blank, placeholder, OCR-degraded or duplicated text",
+   "explanation": "Some documents show placeholders ('$XX', '____', '[ ]') rather than [***]; others have OCR errors ('shell', 'cither', 'Clicnt', 'LIABLITY'), duplicated pages (C076, C110), garbled text around redactions or bilingual columns. A parser must treat these values as unknown and flag the text for human review."
+  },
+  {
+   "level": "schema",
+   "issue": "Inconsistent numbering and internal contradictions",
+   "explanation": "Documents contain inconsistent numbering, wrong cross-references and internal contradictions (for example two Section 10s, or a dollar amount that does not match its words), so extraction must flag conflicts rather than pick one value."
+  },
+  {
+   "level": "schema",
+   "issue": "Unexecuted forms, templates and excerpts",
+   "explanation": "Some documents are unexecuted 'FORM OF' agreements, purchase orders with unfilled blanks, templates with every commercial value bracketed, or excerpts (such as an aircraft purchase agreement with only a table of contents); treating them as executed deals distorts frequency counts."
+  },
+  {
+   "level": "schema",
+   "issue": "Amendments do not restate the base agreement",
+   "explanation": "Amendments inherit most terms from an agreement not in the set, so many fields will be 'not stated in this document' even though the underlying deal has them."
+  },
+  {
+   "level": "schema",
+   "issue": "Event-based terms and inconsistent units resist numeric capture",
+   "explanation": "Terms end on completion of the SOW, on market approval or on a date, and caps or fees are expressed in different units (MWh, kg, \u00a3/month, kW, square feet, ship sets), so a single numeric field is often null and cross-contract comparison is unreliable without normalisation."
+  },
+  {
+   "level": "schema",
+   "issue": "Party labels vary across contracts",
+   "explanation": "The same role is called Customer, Recipient, Purchaser, Buyer, Partner or Supplier across documents, so role extraction must be based on defined labels and function, not titles."
+  },
+  {
+   "level": "user",
+   "issue": "Filed exhibits and a small sample are not market",
+   "explanation": "These are publicly filed exhibits selected by the registrant, possibly the most polished or favourable version of a deal, and negotiated one-off deals with very different durations (1 to 28 years) and subject matter; frequency counts from this set should not be treated as a benchmark of what is typical."
+  },
+  {
+   "level": "user",
+   "issue": "Over-reading frequent clauses as standard",
+   "explanation": "A principal could over-weight exclusivity, liability caps and lengthy transition obligations as 'standard' when they appear only in a handful of often-drafted agreements."
+  },
+  {
+   "level": "user",
+   "issue": "Leverage-driven terms look like norms",
+   "explanation": "Liability caps like 'three months of fees' or the price paid in a year, broad IP assignments and step-in manufacturing licences reflect who had leverage, not a norm or floor a new supplier relationship can expect."
+  },
+  {
+   "level": "user",
+   "issue": "Superseded terms quoted as market",
+   "explanation": "Later agreements and amendments quietly supersede earlier ones (five-year term replaced by ten-year, 50% ASP model replaced by 60/40 revenue share, exclusivity cut from ten to five years), so a principal reading only the first document sees stale terms."
+  },
+  {
+   "level": "user",
+   "issue": "Amendments over-represent renegotiation",
+   "explanation": "Filed amendments are a selected subset that extend deadlines, change indices or adjust commitments, so a principal may conclude terms are routinely renegotiated when only stressed or material relationships tend to file amendments."
+  },
+  {
+   "level": "user",
+   "issue": "Industry-specific, regulated and government mechanics look general",
+   "explanation": "Midstream, commodity, utility and government contracts follow specialised volume, priority and index mechanisms, tariffs and procurement rules; their minimum charges, termination payments and cure periods are not comparable to generic commercial supply terms."
+  },
+  {
+   "level": "user",
+   "issue": "Related-party, intra-group and non-binding documents",
+   "explanation": "Some documents are between a parent and its subsidiary, spin-off or related party, or are LOIs that are only partly binding; their IP and non-compete terms are not comparable to arm's-length supplier terms."
+  },
+  {
+   "level": "user",
+   "issue": "Filing date is not the deal date",
+   "explanation": "Documents are filed years after signature or after several amendments, so 'market' at a filing date may reflect terms negotiated much earlier."
+  },
+  {
+   "level": "user",
+   "issue": "Disclosure selection bias",
+   "explanation": "The visible terms are the ones the filer chose to disclose; the redacted price, volume and cap fields are exactly the ones a principal most needs, so the tool should show redaction rates alongside every field rather than hide them."
+  },
+  {
+   "level": "user",
+   "issue": "Equity-based payments look like a norm",
+   "explanation": "Paying suppliers in stock (graphite ore, furniture) is legally unusual and carries securities-law risk; it appears here because small public companies file these deals, not because it is common."
+  },
+  {
+   "level": "user",
+   "issue": "Long-dated and amended terms look typical",
+   "explanation": "Because the Basin contract has been extended repeatedly to 2075 and the Bridger agreement was restated, a principal could infer long terms are normal, when these reflect a long-standing financed relationship and a restructuring."
+  },
+  {
+   "level": "user",
+   "issue": "Standard forms mistaken for negotiated terms",
+   "explanation": "Several agreements are evergreen or auto-renewing supplier forms used for all customers (Dell CTS, Taylor services form, BV hosting terms); they show a supplier's default position, not what a well-advised customer negotiated."
+  },
+  {
+   "level": "user",
+   "issue": "Durability signals are thin",
+   "explanation": "Durability judgements rest on only a handful of amendments in the whole set, so a principal should not read 'durable' as proven."
+  },
+  {
+   "level": "user",
+   "issue": "Non-contract or noisy documents in the set",
+   "explanation": "A press release describing an agreement, a document with repeated OCR pages and a government standard form are not negotiated commercial agreements; fields extracted from them can be unreliable or misleading."
+  }
+ ],
+ "notes": "Merge decisions: transaction types were matched by concept. Dropped as document kinds rather than deal types: B1 amendment_agreement and B2 amendment_or_change_order (amendments are captured by the is_amendment and document_role filters), and B1 quality_assurance (a quality agreement is a supporting document role, also listed in document_role). B2 memorandum_of_understanding was merged with B1 strategic_partnership_or_loi; note this type straddles deal and document kind. B2 software_and_compute_hosting is listed as a source of both hosting_colocation and compute_capacity because B1 split that concept in two. B1 collaboration and technology_collaboration were merged with B2 strategic_partnership_and_collaboration; B1 manufacturing_assembly with contract_manufacturing; B1 development_procurement with B2 equipment_and_capital_purchase. applies_to values were remapped to merged type names, including B1 references to undefined types (supply_offtake to offtake_and_allocation, requirements_supply to product_supply, technology_licensing to technology_license_and_development, manufacturing_supply to contract_manufacturing, transition_support to transition_services). Several B2 fields that B1 treated as one concept were merged (one_time_license_fee, reservation_fee and mobilization_fee into upfront_or_reservation_fee; non_compete and non_solicitation into non_compete_non_solicit). Where runs differed on value type, banded categoricals for day counts were reconciled to numbers or durations. The runs' per-field durability and redaction ratings are not carried because the output schema has no slot for them; amendments most often change term, price/index terms, fees, volumes, scope, territory and payment mechanics and rarely touch liability caps, IP ownership, warranties or governing law. Data cautions from both runs: counts are document counts, not deal counts; deduplicate duplicate filings (C083/C084, C092/C093, C144/C145, C231/C232, C239/C240, C283/C284, where C283 and C284 are the same agreement under different party names) and mirrored agreements (C052/C053, C198/C199); C250 bundles three AT&T/NextNav amendments and C260 contains a management agreement plus a fee rider. Many amendments lack their base agreement (e.g. C022, C025, C027, C029, C031, C034, C039, C085, C086, C094, C099, C107, C115-C118, C141, C143, C152, C155, C158, C163, C166, C170, C172, C176, C179, C222, C224, C226, C230, C233, C235, C236, C247, C250, C251, C265, C266, C269, C273, C274, C275, C281, C287, C293, C298, C300); join amendments to base agreements by relationship id before filling term fields and do not treat an amendment's terms as a fresh deal. Redaction is heavy in pricing, volume, liability caps, insurance limits, notice periods and term economics: treat every marker as unknown, never zero, report redaction rates with each field, and read 'present' as 'the term exists', not 'its value is known'. Key values are often delegated to quality agreements, DMFs, SOWs, PPAs, rate schedules, price exhibits, order forms or websites (e.g. Rate Schedule A in C061, the Quality Agreement and Exhibit C in C067, the MFA in C004, the Order Form in C006, the Product Website in C237); record a pointer and its location rather than treating the value as absent. Party-role labels reverse between related agreements and metadata sometimes differs from parties named in the text, so record the functional role. Text quality varies (OCR errors in C001 and C011, repeated pages in C076 and C110, bilingual C082 and C200, curly quotes, mis-typed names): normalise or fuzzy-match and extract from the English column while recording which language prevails. Unexecuted templates or blank purchase orders (C064, C074, C290), LOIs, MoUs and press releases should be flagged and excluded from term statistics.",
+ "method": "batch",
+ "runs": [
+  "B1",
+  "B2"
+ ]
+}
