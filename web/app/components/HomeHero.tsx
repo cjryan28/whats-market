@@ -38,9 +38,9 @@ export default function HomeHero({ n, initial, types, industries }: { n: number;
     <section className="hero">
       <div className="hero-words">
         <p className="kicker">
-          Are you negotiating a new, material commercial agreement? Use this tool to review &lsquo;what&rsquo;s market&rsquo;.
+          Keep contracting simple. Standardize it where you can. Focus your negotiations on what really matters.
         </p>
-        <h1>Know what&rsquo;s normal before you sign a material commercial agreement.</h1>
+        <h1>Review &lsquo;what&rsquo;s market&rsquo; as you negotiate a new, material commercial agreement.</h1>
         <p className="lede">
           <Link href="/about" className="dotted">See how {n.toLocaleString()} real commercial agreements</Link> handled each
           term, and read the clauses behind every number.

@@ -6,7 +6,7 @@ import type { Metadata, Viewport } from "next";
 const serif = Newsreader({ subsets: ["latin"], variable: "--font-serif", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "What's Market? · Know what's normal before you sign",
+  title: "What's Market? · Review what's market as you negotiate",
   description: "See what is normal in a material commercial agreement: how 3,516 real commercial agreements handled each term, with the clauses behind every number.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };

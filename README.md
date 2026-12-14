@@ -1,6 +1,6 @@
 # What's Market?
 
-**Know what's normal before you sign a material commercial agreement.** Pick the kind of agreement and the industry, and the site drafts a term sheet from real filed agreements. Each term shows what most of them say and how many include it, and you can click it to read the clauses behind it.
+**Review 'what's market' as you negotiate a new, material commercial agreement.** Keep contracting simple: standardize it where you can, and focus your negotiations on what really matters. Pick the kind of agreement and the industry, and the site drafts a term sheet from real filed agreements. Each term shows what most of them say and how many include it, and you can click it to read the clauses behind it.
 
 Built for the Subquadratic **ContextMaxxing** contest with **SubQ Savant** (`subq-savant-1.4`, 4M-token window) and **Claude**.
 

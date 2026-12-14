@@ -6,7 +6,9 @@ Links:
 
 ## X post (one post plus the demo video)
 
-> Know what's normal before you sign a material commercial agreement.
+> Review 'what's market' as you negotiate a new, material commercial agreement.
+>
+> Keep contracting simple. Standardize it where you can. Focus your negotiations on what really matters.
 >
 > Pick the kind of agreement and the industry, and get a term sheet drawn from 3,516 real agreements filed with the SEC. Every term shows how many agreements include it, and you can read the clauses behind it.
 >
@@ -19,7 +21,7 @@ Links:
 
 This runs over 280 characters, so it needs X Premium's long posts. A short version:
 
-> Know what's normal before you sign a supplier contract: a term sheet drawn from 3,516 real agreements filed with the SEC, with the clauses behind every number.
+> Review 'what's market' as you negotiate a supplier contract: a term sheet drawn from 3,516 real agreements filed with the SEC, with the clauses behind every number.
 >
 > Savant read 300 contracts in one 4M-token window to decide what to measure.
 >
@@ -32,7 +34,7 @@ This runs over 280 characters, so it needs X Premium's long posts. A short versi
 
 **Project name:** What's Market?
 
-**One-liner:** Know what's normal before you sign a material commercial agreement: a term sheet drawn from 3,516 real supply, manufacturing, services and licensing agreements filed with the SEC, with the clauses behind every number.
+**One-liner:** Review 'what's market' as you negotiate a new, material commercial agreement: a term sheet drawn from 3,516 real supply, manufacturing, services and licensing agreements filed with the SEC, with the clauses behind every number.
 
 **Track:** Document intelligence
 
@@ -59,7 +61,7 @@ Total: about 105M input tokens across 880 requests.
 
 ## Demo script (60–90 seconds, screen recording at laptop width)
 
-1. **0:00** Home page. Read the headline: "Know what's normal before you sign a material commercial agreement." Point at the term sheet on the right.
+1. **0:00** Home page. Read the headline: "Review 'what's market' as you negotiate a new, material commercial agreement." Point at the term sheet on the right.
 2. **0:10** On the sheet, set Agreement to Supply and manufacturing and Industry to Pharma and biotech. Draft turns dark; press it. The sheet redraws from 184 first agreements and the strokes slide to their new lengths.
 3. **0:25** Point at one line, e.g. "Time to fix a breach · 30 days · 82%". The stroke length is the share of agreements that include the term.
 4. **0:35** Click "Delivery terms". The clauses open with links to the filed contracts, plus the note to check the clauses yourself.
