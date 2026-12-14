@@ -3,9 +3,10 @@
  "extracted": 3728,
  "values": 109626,
  "kept": 106667,
- "changes": 5177,
- "changes_kept": 4924,
+ "changes": 4683,
+ "changes_kept": 4456,
  "dropped_unverified": 2959,
+ "contracts_without_values": 212,
  "stages": {
   "later agreement": 270,
   "first agreement": 1811,
@@ -13,20 +14,20 @@
   "order or SOW": 158
  },
  "types": {
-  "management_and_professional_services": 738,
-  "supply_and_manufacturing": 1087,
-  "facility_and_hosting_services": 194,
-  "none_fit": 228,
-  "ip_license_and_co_development": 174,
-  "distribution_and_reseller": 373,
-  "equipment_purchase": 122,
-  "construction_epc_services": 178,
-  "sales_agent_representation": 38,
-  "power_and_energy_supply": 110,
-  "transition_services": 70,
-  "strategic_alliance_joint_development": 92,
-  "raw_material_supply": 172,
-  "financial_processing_services": 152
+  "management_and_professional_services": 693,
+  "supply_and_manufacturing": 1038,
+  "facility_and_hosting_services": 182,
+  "none_fit": 207,
+  "distribution_and_reseller": 354,
+  "equipment_purchase": 117,
+  "construction_epc_services": 168,
+  "ip_license_and_co_development": 163,
+  "power_and_energy_supply": 108,
+  "transition_services": 64,
+  "strategic_alliance_joint_development": 87,
+  "sales_agent_representation": 35,
+  "raw_material_supply": 154,
+  "financial_processing_services": 146
  },
  "per_field": {
   "acceptance_testing": {

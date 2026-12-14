@@ -27,7 +27,7 @@ export default function Cites({ field, examples, label }: { field: string; examp
         <div className="cite" key={e.id}>
           <a href={e.link} target="_blank" rel="noreferrer">{e.company}</a>{" "}
           <span className="small">filed {e.filed}{e.holder ? ` · favours ${e.holder}` : ""}</span>
-          {e.raw ? <div>{e.raw}</div> : null}
+          {e.raw ? <div>{/^[a-z_]+$/.test(e.raw) ? (e.raw.charAt(0).toUpperCase() + e.raw.slice(1)).replace(/_/g, " ") : e.raw}</div> : null}
           {quotes[e.id] ? <div className="q">&ldquo;{quotes[e.id]}&rdquo;</div> : null}
         </div>
       ))}

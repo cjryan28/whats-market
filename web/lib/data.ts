@@ -272,3 +272,7 @@ export function termSheet(rows: Contract[]): Term[] {
 }
 
 export const MIN_N = 30;
+
+// Fields under 90% in the 50-contract hand check (reports/hand-check-50.md): shown with a caveat
+export const CHECK_SOURCE = new Set(["specifications_reference", "unit_price_or_rate", "delivery_terms",
+  "expense_reimbursement", "pricing_basis", "performance_site"]);

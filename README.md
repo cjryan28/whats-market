@@ -58,11 +58,15 @@ Each question went to two disjoint ~3M-token samples, so a finding counts only i
 
 ## Coverage and quality
 
-- **Coverage:** 3,728 of 3,762 in-scope contracts extracted. 34 failed in packed requests and were not rerun before the deadline.
+- **Coverage:** 3,728 of 3,762 in-scope contracts extracted. 34 failed in packed requests and were not rerun before the deadline. 212 more returned no values, often press releases or blank templates filed as exhibits, and are left out. **The app uses 3,516 contracts.**
 - **Quote check:**
   - 106,667 values kept;
   - every present value's quote was checked word for word against the contract text;
   - 2,959 values whose quotes weren't found were dropped (97% verified).
+- **Hand check:** 196 values in 42 randomly chosen contracts were checked against the contract text ([`reports/hand-check-50.md`](reports/hand-check-50.md)). 174 were right (88.8%), or 91.1% leaving out 5 unclear cases.
+  - Categorical 89%, duration 94%, number 94%, boolean 82%, currency 80%.
+  - The main error: a real quote from a nearby clause that answers a different question. The quote check can't catch that.
+  - Formatting errors (for example `.true` as a yes/no value) are now normalised. The weakest fields carry a "check the source" flag in the app: specifications reference, unit price, delivery terms, expense reimbursement, pricing basis and performance site.
 - **Stages:** 1,811 first agreements, 270 later agreements, 1,489 amendments, 158 orders and statements of work.
 - **Known limits.** Public-company filers only; deals material to the filer; heavy redaction of prices and volumes; industry mix skewed toward pharma, medical devices and oil and gas; many terms live in unfiled documents. See [`reports/limits-and-bias.md`](reports/limits-and-bias.md).
 

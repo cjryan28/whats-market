@@ -4,7 +4,7 @@ import type { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
   title: "What's Market? — material commercial contracts",
-  description: "See what is market for material commercial contracts: how 3,728 signed supply, services and licensing contracts filed with the SEC handled each term.",
+  description: "See what is market for material commercial contracts: how 3,500+ signed supply, services and licensing contracts filed with the SEC handled each term.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };
 

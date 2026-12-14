@@ -108,9 +108,9 @@
    "claim": "Product warranties run from supplier to buyer, and the remedy is usually limited to repair, replacement, credit or refund.",
    "tier": "Measured",
    "measured": {
-    "n": 413,
+    "n": 423,
     "value": "90%",
-    "text": "Where the contract says whether the warranty remedy is exclusive, 90% of 413 make the stated remedy (repair, replace, credit or refund) the only one."
+    "text": "Where the contract says whether the warranty remedy is exclusive, 90% of 423 make the stated remedy (repair, replace, credit or refund) the only one."
    },
    "segment": "contracts with an express warranty remedy",
    "replicated": "both samples",
@@ -289,9 +289,9 @@
    "claim": "Most first agreements start on signature or a set date; formal conditions precedent are rare.",
    "tier": "Measured",
    "measured": {
-    "n": 1811,
-    "value": "15%",
-    "text": "15% of 1811 first agreements state a condition precedent (approval, financing, related agreement or other) before obligations start."
+    "n": 1709,
+    "value": "16%",
+    "text": "16% of 1709 first agreements state a condition precedent (approval, financing, related agreement or other) before obligations start."
    },
    "segment": "first agreements",
    "replicated": "both samples",
@@ -320,9 +320,9 @@
    "claim": "Most pharma manufacturing agreements include a technology-transfer or qualification phase before commercial supply.",
    "tier": "Not borne out",
    "measured": {
-    "n": 195,
+    "n": 181,
     "value": "4%",
-    "text": "Only 4% of 195 pharma/biotech supply and manufacturing first agreements have an extracted qualification, pilot or ramp-up phase (the extraction may miss phases described only in work orders)."
+    "text": "Only 4% of 181 pharma/biotech supply and manufacturing first agreements have an extracted qualification, pilot or ramp-up phase (the extraction may miss phases described only in work orders)."
    },
    "segment": "pharma/biotech supply and manufacturing first agreements",
    "replicated": "both samples",
@@ -354,9 +354,9 @@
    "claim": "Deliveries usually come with a 10-60 day inspection window, and silence counts as acceptance.",
    "tier": "Measured",
    "measured": {
-    "n": 412,
+    "n": 424,
     "value": "96%",
-    "text": "96% of 412 contracts that address it treat silence as acceptance; stated inspection windows have a median of 21 days and 74% of 367 fall in 10-60 days."
+    "text": "96% of 424 contracts that address it treat silence as acceptance; stated inspection windows have a median of 21 days and 74% of 367 fall in 10-60 days."
    },
    "segment": "contracts addressing acceptance of deliveries",
    "replicated": "both samples",
@@ -486,9 +486,9 @@
    "claim": "Upfront deposits or prepayments appear in only a minority of first agreements.",
    "tier": "Measured",
    "measured": {
-    "n": 1811,
-    "value": "12%",
-    "text": "12% of 1811 first agreements require a prepayment or deposit."
+    "n": 1709,
+    "value": "13%",
+    "text": "13% of 1709 first agreements require a prepayment or deposit."
    },
    "segment": "first agreements",
    "replicated": "contradicted",
@@ -519,9 +519,9 @@
    "claim": "Termination for convenience is common in services deals but rare in supply deals, where it usually carries a fee.",
    "tier": "Not borne out",
    "measured": {
-    "n": 609,
-    "value": "39%",
-    "text": "Convenience termination appears in 39% of 609 supply/manufacturing first agreements vs 59% of 607 services ones; where supply deals allow it, 28% attach a fee or wind-down."
+    "n": 577,
+    "value": "41%",
+    "text": "Convenience termination appears in 41% of 577 supply/manufacturing first agreements vs 63% of 569 services ones; where supply deals allow it, 28% attach a fee or wind-down."
    },
    "segment": "first agreements, supply/manufacturing vs services",
    "replicated": "both samples",
@@ -552,9 +552,9 @@
    "claim": "In pharma and biotech, quality matters are usually handed to a separate quality agreement.",
    "tier": "Measured",
    "measured": {
-    "n": 222,
-    "value": "74%",
-    "text": "74% of 222 pharma/biotech supply and manufacturing agreements refer quality matters to a separate quality agreement."
+    "n": 204,
+    "value": "80%",
+    "text": "80% of 204 pharma/biotech supply and manufacturing agreements refer quality matters to a separate quality agreement."
    },
    "segment": "pharma/biotech supply and manufacturing agreements",
    "replicated": "both samples",
@@ -573,9 +573,9 @@
      "quote": "In the event of inconsistencies between this Agreement and the Quality Agreement, this Agreement shall control except for matters related to quality, compliance, or regulatory affairs."
     },
     {
-     "link": "https://mcc.law.stanford.edu/data/1157601/000162828025007980/exhibit1035-upmcommercials.htm",
-     "company": "MADRIGAL PHARMACEUTICALS, INC.",
-     "quote": "The Parties shall enter into a Quality Agreement with respect to the Manufacture of Drug Product within three (3) months of the Effective Date, but in any event prior to the Manufacture of Drug Product for commercial purposes."
+     "link": "https://mcc.law.stanford.edu/data/1645113/000164511322000048/ctcsa-novocurexttfieldsg.htm",
+     "company": "NovoCure Ltd",
+     "quote": "The Parties (or their respective Affiliates) will execute a pharmacovigilance agreement (the “Pharmacovigilance Agreement”) prior to the initiation of clinical activities under the Study, but in any event within [***] days after the Effective Date"
     }
    ]
   },
@@ -681,9 +681,9 @@
    "claim": "Buyer rights to make the product themselves after a supplier failure are rare.",
    "tier": "Measured",
    "measured": {
-    "n": 720,
-    "value": "15%",
-    "text": "15% of 720 supply and manufacturing agreements let the buyer take over manufacture, get a manufacturing licence or a technology transfer if the supplier fails."
+    "n": 680,
+    "value": "16%",
+    "text": "16% of 680 supply and manufacturing agreements let the buyer take over manufacture, get a manufacturing licence or a technology transfer if the supplier fails."
    },
    "segment": "supply and manufacturing agreements",
    "replicated": "both samples",
@@ -716,7 +716,7 @@
    "measured": {
     "n": 279,
     "value": "49%",
-    "text": "49% of 279 supply agreements with a stated quantity or capacity also have a buyer minimum or reservation fee, vs 18% of those without."
+    "text": "49% of 279 supply agreements with a stated quantity or capacity also have a buyer minimum or reservation fee, vs 20% of those without."
    },
    "segment": "supply agreements with stated quantity or capacity",
    "replicated": "both samples",
@@ -748,9 +748,9 @@
    "claim": "Safety stock obligations appear in only a minority of supply and manufacturing agreements.",
    "tier": "Measured",
    "measured": {
-    "n": 720,
-    "value": "8%",
-    "text": "8% of 720 supply and manufacturing agreements include a safety stock obligation."
+    "n": 680,
+    "value": "9%",
+    "text": "9% of 680 supply and manufacturing agreements include a safety stock obligation."
    },
    "segment": "supply and manufacturing agreements",
    "replicated": "both samples",
@@ -883,9 +883,9 @@
    "claim": "Transition assistance after exit is common in manufacturing and outsourcing, lasting about 90 days to six months, at the customer's cost.",
    "tier": "Not borne out",
    "measured": {
-    "n": 622,
-    "value": "26%",
-    "text": "Only 26% of 622 manufacturing and transition-services agreements provide exit transition assistance; where a wind-down period is stated (n=116) the median is 180 days."
+    "n": 586,
+    "value": "27%",
+    "text": "Only 27% of 586 manufacturing and transition-services agreements provide exit transition assistance; where a wind-down period is stated (n=116) the median is 180 days."
    },
    "segment": "manufacturing and transition-services agreements",
    "replicated": "both samples",
@@ -981,9 +981,9 @@
    "claim": "Termination agreements settle the exit with negotiated payments, often paid over time, rather than a simple walk-away.",
    "tier": "Observed",
    "measured": {
-    "n": 8,
-    "value": "12%",
-    "text": "Only 8 documents in the extraction are titled as termination agreements; 1 of them carries a negotiated exit payment."
+    "n": 6,
+    "value": "17%",
+    "text": "Only 6 documents in the extraction are titled as termination agreements; 1 of them carries a negotiated exit payment."
    },
    "segment": "termination agreements",
    "replicated": "both samples",
@@ -1015,9 +1015,9 @@
    "claim": "When a later document changes the contract term, it almost always extends it.",
    "tier": "Measured",
    "measured": {
-    "n": 219,
-    "value": "99%",
-    "text": "99% of 219 amendment changes to the contract term lengthen it; 3 shorten it."
+    "n": 206,
+    "value": "100%",
+    "text": "100% of 206 amendment changes to the contract term lengthen it; 1 shorten it."
    },
    "segment": "amendment changes to the contract term",
    "replicated": "both samples",
@@ -1047,9 +1047,9 @@
    "claim": "Price and fee terms are what amendments change most often.",
    "tier": "Measured",
    "measured": {
-    "n": 1439,
-    "value": "49%",
-    "text": "49% of 1439 amendments change price or fee terms, vs 22% that change the term and 15% that change scope or quantity."
+    "n": 1368,
+    "value": "48%",
+    "text": "48% of 1368 amendments change price or fee terms, vs 22% that change the term and 14% that change scope or quantity."
    },
    "segment": "amendments",
    "replicated": "both samples",
@@ -1082,9 +1082,9 @@
    "claim": "Later documents tend to add payment security (deposits, guarantees, set-off) that earlier versions lacked.",
    "tier": "Measured",
    "measured": {
-    "n": 52,
+    "n": 51,
     "value": "90%",
-    "text": "Across 52 recorded amendment changes to deposits, guarantees or set-off, 90% add or increase security."
+    "text": "Across 51 recorded amendment changes to deposits, guarantees or set-off, 90% add or increase security."
    },
    "segment": "amendments and later agreements",
    "replicated": "both samples",
@@ -1116,9 +1116,9 @@
    "claim": "When amendments change minimum commitments, they cut or relieve them more often than they raise them.",
    "tier": "Not borne out",
    "measured": {
-    "n": 82,
-    "value": "21%",
-    "text": "Of 82 amendment changes to minimum or volume commitments with a clear direction, 21% reduce, remove or relieve the buyer's commitment and 79% raise or add one."
+    "n": 79,
+    "value": "18%",
+    "text": "Of 79 amendment changes to minimum or volume commitments with a clear direction, 18% reduce, remove or relieve the buyer's commitment and 82% raise or add one."
    },
    "segment": "amendment changes to minimum or volume commitments",
    "replicated": "both samples",
@@ -1152,9 +1152,9 @@
    "claim": "Amendments that extend the contract end date are common.",
    "tier": "Measured",
    "measured": {
-    "n": 1489,
-    "value": "14%",
-    "text": "14% of 1489 amendments extend the contract term."
+    "n": 1400,
+    "value": "15%",
+    "text": "15% of 1400 amendments extend the contract term."
    },
    "segment": "amendments",
    "replicated": "contradicted",
@@ -1187,9 +1187,9 @@
    "claim": "Price changes in amendments run in both directions: cuts and discounts as well as increases.",
    "tier": "Measured",
    "measured": {
-    "n": 167,
-    "value": "80% up / 20% down",
-    "text": "Of 167 amendment price changes with a direction, 80% raise prices or value and 20% lower them."
+    "n": 146,
+    "value": "78% up / 22% down",
+    "text": "Of 146 amendment price changes with a direction, 78% raise prices or value and 22% lower them."
    },
    "segment": "amendment price changes",
    "replicated": "contradicted",
@@ -1222,9 +1222,9 @@
    "claim": "Some renegotiations add protections for the supplier, not just relief for the buyer.",
    "tier": "Measured",
    "measured": {
-    "n": 1439,
+    "n": 1368,
     "value": "11%",
-    "text": "11% of 1439 amendments include a change that relieves or protects the supplier, vs 14% with relief for the buyer."
+    "text": "11% of 1368 amendments include a change that relieves or protects the supplier, vs 14% with relief for the buyer."
    },
    "segment": "amendments",
    "replicated": "both samples",
@@ -1286,9 +1286,9 @@
    "claim": "Set-off is usually the buyer's alone or excluded entirely; mutual set-off is uncommon.",
    "tier": "Measured",
    "measured": {
-    "n": 492,
+    "n": 503,
     "value": "65%",
-    "text": "65% of 492 set-off clauses either give set-off to the buyer only or exclude it; 13% are mutual and 21% favour the supplier."
+    "text": "65% of 503 set-off clauses either give set-off to the buyer only or exclude it; 14% are mutual and 21% favour the supplier."
    },
    "segment": "contracts addressing set-off",
    "replicated": "one sample",

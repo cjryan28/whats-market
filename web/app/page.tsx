@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Cites from "./components/Cites";
 import {
-  applyFilters, contracts, fmtNum, label, MIN_N, options, parseFilters, schema, SECTION_LABEL, shownFields, stat, Stat,
+  applyFilters, CHECK_SOURCE, contracts, fmtNum, label, MIN_N, options, parseFilters, schema, SECTION_LABEL, shownFields, stat, Stat,
 } from "@/lib/data";
 
 export const dynamic = "force-dynamic";
@@ -25,6 +25,7 @@ function FieldCard({ s }: { s: Stat }) {
         </span>
       </div>
       <div className="def">{f.definition}</div>
+      {CHECK_SOURCE.has(f.name) ? <div className="small low">Less reliable: under 90% right in our hand check. Check the source contract.</div> : null}
       {s.present < MIN_N && s.present > 0 ? <div className="small low">Small sample: {s.present} contracts state a value.</div> : null}
       {numeric ? (
         <>

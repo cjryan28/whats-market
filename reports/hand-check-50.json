@@ -1,0 +1,2248 @@
+{
+ "summary": {
+  "n": 196,
+  "correct": 174,
+  "unclear": 5,
+  "accuracy": 0.888,
+  "accuracy_excl_unclear": 0.911,
+  "n_checks": 196,
+  "n_contracts_sampled": 50,
+  "n_contracts_with_checks": 42,
+  "verdicts": {
+   "correct": 174,
+   "unclear": 5,
+   "wrong_value": 15,
+   "wrong_status": 1,
+   "wrong_holder": 1
+  },
+  "per_field": {
+   "acceptance_testing": {
+    "n": 3,
+    "correct": 2,
+    "unclear": 1,
+    "accuracy": 0.667,
+    "accuracy_excl_unclear": 1.0
+   },
+   "attorneys_fees_allocation": {
+    "n": 3,
+    "correct": 3,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "audit_right": {
+    "n": 3,
+    "correct": 2,
+    "unclear": 0,
+    "accuracy": 0.667,
+    "accuracy_excl_unclear": 0.667
+   },
+   "breach_cure_period_days": {
+    "n": 4,
+    "correct": 3,
+    "unclear": 1,
+    "accuracy": 0.75,
+    "accuracy_excl_unclear": 1.0
+   },
+   "confidentiality_obligation": {
+    "n": 3,
+    "correct": 3,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "currency": {
+    "n": 8,
+    "correct": 8,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "delivery_terms": {
+    "n": 3,
+    "correct": 2,
+    "unclear": 0,
+    "accuracy": 0.667,
+    "accuracy_excl_unclear": 0.667
+   },
+   "dispute_resolution": {
+    "n": 4,
+    "correct": 3,
+    "unclear": 0,
+    "accuracy": 0.75,
+    "accuracy_excl_unclear": 0.75
+   },
+   "expense_reimbursement": {
+    "n": 3,
+    "correct": 2,
+    "unclear": 0,
+    "accuracy": 0.667,
+    "accuracy_excl_unclear": 0.667
+   },
+   "force_majeure": {
+    "n": 4,
+    "correct": 4,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "force_majeure_termination_threshold_days": {
+    "n": 3,
+    "correct": 3,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "governing_law": {
+    "n": 7,
+    "correct": 7,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "initial_term_length": {
+    "n": 10,
+    "correct": 9,
+    "unclear": 0,
+    "accuracy": 0.9,
+    "accuracy_excl_unclear": 0.9
+   },
+   "ip_ownership": {
+    "n": 6,
+    "correct": 6,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "order_mechanism": {
+    "n": 5,
+    "correct": 5,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "payment_terms_days": {
+    "n": 6,
+    "correct": 6,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "performance_site": {
+    "n": 5,
+    "correct": 4,
+    "unclear": 0,
+    "accuracy": 0.8,
+    "accuracy_excl_unclear": 0.8
+   },
+   "performance_standard": {
+    "n": 3,
+    "correct": 3,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "pricing_basis": {
+    "n": 6,
+    "correct": 5,
+    "unclear": 0,
+    "accuracy": 0.833,
+    "accuracy_excl_unclear": 0.833
+   },
+   "regulatory_responsibility": {
+    "n": 3,
+    "correct": 2,
+    "unclear": 1,
+    "accuracy": 0.667,
+    "accuracy_excl_unclear": 1.0
+   },
+   "renewal_mechanism": {
+    "n": 4,
+    "correct": 4,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "revenue_share_royalty_or_commission_rate": {
+    "n": 3,
+    "correct": 3,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "specifications_reference": {
+    "n": 5,
+    "correct": 3,
+    "unclear": 0,
+    "accuracy": 0.6,
+    "accuracy_excl_unclear": 0.6
+   },
+   "subcontracting_restriction": {
+    "n": 3,
+    "correct": 3,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "term_end_trigger": {
+    "n": 7,
+    "correct": 7,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "unit_price_or_rate": {
+    "n": 9,
+    "correct": 7,
+    "unclear": 0,
+    "accuracy": 0.778,
+    "accuracy_excl_unclear": 0.778
+   },
+   "volume_commitment_type": {
+    "n": 3,
+    "correct": 2,
+    "unclear": 1,
+    "accuracy": 0.667,
+    "accuracy_excl_unclear": 1.0
+   }
+  },
+  "per_value_type": {
+   "boolean": {
+    "n": 17,
+    "correct": 14,
+    "unclear": 1,
+    "accuracy": 0.824,
+    "accuracy_excl_unclear": 0.875
+   },
+   "categorical": {
+    "n": 121,
+    "correct": 108,
+    "unclear": 3,
+    "accuracy": 0.893,
+    "accuracy_excl_unclear": 0.915
+   },
+   "currency_amount": {
+    "n": 15,
+    "correct": 12,
+    "unclear": 0,
+    "accuracy": 0.8,
+    "accuracy_excl_unclear": 0.8
+   },
+   "duration": {
+    "n": 18,
+    "correct": 17,
+    "unclear": 0,
+    "accuracy": 0.944,
+    "accuracy_excl_unclear": 0.944
+   },
+   "number": {
+    "n": 18,
+    "correct": 17,
+    "unclear": 1,
+    "accuracy": 0.944,
+    "accuracy_excl_unclear": 1.0
+   },
+   "percentage": {
+    "n": 5,
+    "correct": 5,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   },
+   "text": {
+    "n": 2,
+    "correct": 1,
+    "unclear": 0,
+    "accuracy": 0.5,
+    "accuracy_excl_unclear": 0.5
+   }
+  },
+  "per_status": {
+   "present": {
+    "n": 172,
+    "correct": 153,
+    "unclear": 5,
+    "accuracy": 0.89,
+    "accuracy_excl_unclear": 0.916
+   },
+   "redacted": {
+    "n": 18,
+    "correct": 15,
+    "unclear": 0,
+    "accuracy": 0.833,
+    "accuracy_excl_unclear": 0.833
+   },
+   "referenced": {
+    "n": 6,
+    "correct": 6,
+    "unclear": 0,
+    "accuracy": 1.0,
+    "accuracy_excl_unclear": 1.0
+   }
+  },
+  "method": "random.Random(50).sample of 50 rows from data/extract_verified.jsonl; up to 6 kept values per contract (>=2 categorical/boolean, >=1 numeric where present); skipped document_type, parties_and_roles, effective_date, products_and_services_scope; each judged against contract text and schema/v1.json definition.",
+  "scoring": "accuracy = correct / all checks (unclear counted as not correct); accuracy_excl_unclear drops unclear."
+ },
+ "checks": [
+  {
+   "contract": "1852633/000110465923113073/tm2320766d5_ex10-19.htm",
+   "field": "cost_pass_through",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "multiple_categories",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Prices move with Don's product cost and inbound freight; multiple cost categories passed through."
+  },
+  {
+   "contract": "1852633/000110465923113073/tm2320766d5_ex10-19.htm",
+   "field": "performance_site",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "supplier_facilities_generally",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Six national distribution centres, not individually named."
+  },
+  {
+   "contract": "1852633/000110465923113073/tm2320766d5_ex10-19.htm",
+   "field": "renewal_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "1 year",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Auto-renews for successive one-year periods."
+  },
+  {
+   "contract": "1852633/000110465923113073/tm2320766d5_ex10-19.htm",
+   "field": "price_adjustment_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "cost_pass_through",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Prices updated monthly based only on Don's cost changes."
+  },
+  {
+   "contract": "1852633/000110465923113073/tm2320766d5_ex10-19.htm",
+   "field": "delivery_terms",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "other: local stock orders over $150 shipped freight-free; other freight billed to customer",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "No Incoterm; local freight-free over $150, other freight billed; 'other' fits."
+  },
+  {
+   "contract": "1852633/000110465923113073/tm2320766d5_ex10-19.htm",
+   "field": "delivery_schedule",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "lead_time_from_order",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Stock orders processed within 24 hours of receipt."
+  },
+  {
+   "contract": "1534525/000168316822001839/xenetic_ex1029.htm",
+   "field": "subcontracting_restriction",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "consent_required",
+   "holder": "supplier",
+   "verdict": "correct",
+   "note": "Third-party vendors require sponsor written consent; consent given for listed vendors."
+  },
+  {
+   "contract": "1534525/000168316822001839/xenetic_ex1029.htm",
+   "field": "term_end_trigger",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "completion_of_scope",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Work order runs until services completed."
+  },
+  {
+   "contract": "1534525/000168316822001839/xenetic_ex1029.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Attachment 1 scope/budget is fully redacted [***]."
+  },
+  {
+   "contract": "1534525/000168316822001839/xenetic_ex1029.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "until Services completed",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Term runs until services are completed."
+  },
+  {
+   "contract": "1534525/000168316822001839/xenetic_ex1029.htm",
+   "field": "order_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "statements_of_work_or_task_orders",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Document is a work order under master agreement."
+  },
+  {
+   "contract": "1534525/000168316822001839/xenetic_ex1029.htm",
+   "field": "specifications_reference",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "in_exhibit_or_sow",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Services set out in Attachment 1."
+  },
+  {
+   "contract": "827099/000165495425000296/cpwr_ex1069.htm",
+   "field": "expense_reimbursement",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "not_reimbursable",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Fixed/NTE price includes all expenses; no additional amounts paid."
+  },
+  {
+   "contract": "827099/000165495425000296/cpwr_ex1069.htm",
+   "field": "regulatory_responsibility",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "supplier",
+   "holder": "not_applicable",
+   "verdict": "unclear",
+   "note": "Consultant must design to governmental requirements; not really about obtaining approvals or filings."
+  },
+  {
+   "contract": "827099/000165495425000296/cpwr_ex1069.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "17 December 2024 to 30 September 2026",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Services from 12/17/2024 to completion by 9/30/2026."
+  },
+  {
+   "contract": "827099/000165495425000296/cpwr_ex1069.htm",
+   "field": "performance_standard",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "professional_or_industry_standard",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Standard of care of similar design professionals."
+  },
+  {
+   "contract": "827099/000165495425000296/cpwr_ex1069.htm",
+   "field": "dispute_resolution",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "escalation_or_mediation_then_arbitration",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Negotiation, optional mediation, then AAA construction arbitration."
+  },
+  {
+   "contract": "827099/000165495425000296/cpwr_ex1069.htm",
+   "field": "termination_for_supply_or_quality_failure",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Default termination for failing standard of care or diligence, separate from general breach."
+  },
+  {
+   "contract": "1735556/000110465924070866/tm2416995d1_ex10-1.htm",
+   "field": "specific_performance_right",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "supplier",
+   "verdict": "correct",
+   "note": "Company (device supplier) entitled to injunctive relief and specific performance."
+  },
+  {
+   "contract": "1735556/000110465924070866/tm2416995d1_ex10-1.htm",
+   "field": "audit_right",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "financial_records",
+   "holder": "supplier",
+   "verdict": "correct",
+   "note": "Company has full access to Representative's revenue information to compute commission."
+  },
+  {
+   "contract": "1735556/000110465924070866/tm2416995d1_ex10-1.htm",
+   "field": "liquidated_damages",
+   "value_type": "currency_amount",
+   "status": "present",
+   "value": "0.1% of delayed Device value per day, capped at 1%",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Daily penalty 1/1000 of delayed devices' value, capped at 1/100."
+  },
+  {
+   "contract": "1735556/000110465924070866/tm2416995d1_ex10-1.htm",
+   "field": "prepayment_or_deposit",
+   "value_type": "currency_amount",
+   "status": "present",
+   "value": "$1,000,000 advance payment",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "USD 1,000,000 advance payment credited toward purchase orders."
+  },
+  {
+   "contract": "1735556/000110465924070866/tm2416995d1_ex10-1.htm",
+   "field": "assignment_restriction",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "consent_required",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Neither party may assign without the other's consent."
+  },
+  {
+   "contract": "1735556/000110465924070866/tm2416995d1_ex10-1.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "12 months",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Term of twelve months from effective date."
+  },
+  {
+   "contract": "1605057/000147793223001381/vemanti_ex1010.htm",
+   "field": "performance_standard",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "professional_or_industry_standard",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Reasonable skill and care is a professional standard."
+  },
+  {
+   "contract": "1605057/000147793223001381/vemanti_ex1010.htm",
+   "field": "price_adjustment_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "index_linked",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Annual increase tied to Singapore CPI plus 3%."
+  },
+  {
+   "contract": "1605057/000147793223001381/vemanti_ex1010.htm",
+   "field": "price_increase_cap",
+   "value_type": "percentage",
+   "status": "present",
+   "value": "8% (CPI + 3%, capped at 8%)",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "CPI + 3% capped at 8%."
+  },
+  {
+   "contract": "1605057/000147793223001381/vemanti_ex1010.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "present",
+   "value": "USD 325,000 Year 1; USD 450,000 Year 2; USD 500,000 Years 3\u20135 per annum",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Annual fees 325k/450k/500k per year table."
+  },
+  {
+   "contract": "1605057/000147793223001381/vemanti_ex1010.htm",
+   "field": "tax_allocation",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "buyer_bears",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Fees exclusive of VAT and sales tax, payable by client."
+  },
+  {
+   "contract": "1605057/000147793223001381/vemanti_ex1010.htm",
+   "field": "force_majeure",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "payment_obligations_not_excused",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "FM does not relieve client from fee payment obligations."
+  },
+  {
+   "contract": "1747009/000174700922000007/etrn12312021ex1034m.htm",
+   "field": "indemnification",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "other",
+   "holder": "buyer",
+   "verdict": "correct",
+   "note": "Producer (buyer) indemnifies gatherer for installation and maintenance losses; scope fits 'other'."
+  },
+  {
+   "contract": "1747009/000174700922000007/etrn12312021ex1034m.htm",
+   "field": "performance_site",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "single_named_site",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Ealy North receipt point named in recitals."
+  },
+  {
+   "contract": "1747009/000174700922000007/etrn12312021ex1034m.htm",
+   "field": "payment_terms_days",
+   "value_type": "number",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Payment within [***] business days; redacted."
+  },
+  {
+   "contract": "1747009/000174700922000007/etrn12312021ex1034m.htm",
+   "field": "acceptance_testing",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "acceptance_tests_or_criteria",
+   "holder": "not_applicable",
+   "verdict": "unclear",
+   "note": "Gatherer (supplier) inspects buyer's installation work; field semantics fit poorly."
+  },
+  {
+   "contract": "1747009/000174700922000007/etrn12312021ex1034m.htm",
+   "field": "cost_pass_through",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "other",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Producer reimburses all maintenance costs."
+  },
+  {
+   "contract": "1747009/000174700922000007/etrn12312021ex1034m.htm",
+   "field": "audit_right",
+   "value_type": "categorical",
+   "status": "referenced",
+   "value": "",
+   "holder": "buyer",
+   "verdict": "correct",
+   "note": "Producer audit rights by reference to Section 13.3 of gathering agreement."
+  },
+  {
+   "contract": "1604821/000155837025001869/ntra-20241231xex10d29.htm",
+   "field": "governing_law",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "California",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "California law governs the amendment."
+  },
+  {
+   "contract": "1604821/000155837025001869/ntra-20241231xex10d29.htm",
+   "field": "regulatory_responsibility",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "shared",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Customer seeks site approvals; Illumina must provide documentation support."
+  },
+  {
+   "contract": "1604821/000155837025001869/ntra-20241231xex10d29.htm",
+   "field": "specifications_reference",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "in_exhibit_or_sow",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Exhibit B-1 is a redacted list of covered products, not specifications."
+  },
+  {
+   "contract": "1604821/000155837025001869/ntra-20241231xex10d29.htm",
+   "field": "change_request_process",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "supplier_may_change_on_notice",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Illumina must give advance notice of product changes."
+  },
+  {
+   "contract": "1297184/000129718422000060/amph-20221115xex10d1.htm",
+   "field": "order_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "purchase_orders",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Customer issues purchase orders."
+  },
+  {
+   "contract": "1297184/000129718422000060/amph-20221115xex10d1.htm",
+   "field": "volume_commitment_type",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "none",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "No obligation to buy any minimum quantity."
+  },
+  {
+   "contract": "1297184/000129718422000060/amph-20221115xex10d1.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "3 years",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Three contract years."
+  },
+  {
+   "contract": "1297184/000129718422000060/amph-20221115xex10d1.htm",
+   "field": "packaging_and_labeling",
+   "value_type": "text",
+   "status": "present",
+   "value": "Supplier performs bulk packaging and labeling as part of Manufacturing; Customer specifications govern",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Manufacturing defined to include bulk packaging and labeling by supplier."
+  },
+  {
+   "contract": "1297184/000129718422000060/amph-20221115xex10d1.htm",
+   "field": "payment_terms_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "30",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Payment due 30 days after invoice."
+  },
+  {
+   "contract": "1297184/000129718422000060/amph-20221115xex10d1.htm",
+   "field": "performance_site",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "supplier_facilities_generally",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Unnamed supplier manufacturing facility."
+  },
+  {
+   "contract": "1293971/000129397122000048/blue-20220630xex101.htm",
+   "field": "term_end_trigger",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "fixed_duration_or_date",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Expires December 31, 2022."
+  },
+  {
+   "contract": "1293971/000129397122000048/blue-20220630xex101.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "until December 31, 2022",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Expires December 31, 2022."
+  },
+  {
+   "contract": "744825/000143774924026762/ex_714405.htm",
+   "field": "customer_supplied_materials",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "unclear",
+   "note": "Buyer buys radiation monitoring for its own site; not materials supplied to supplier for performance."
+  },
+  {
+   "contract": "744825/000143774924026762/ex_714405.htm",
+   "field": "performance_site",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "buyer_or_customer_site",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Equipment installed at medical center's site."
+  },
+  {
+   "contract": "1843588/000121390024078760/ea021464001ex99-1_reeauto.htm",
+   "field": "equity_consideration",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "shares",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Press release; share sale to investors is a financing, not consideration for supply."
+  },
+  {
+   "contract": "1843588/000121390024078760/ea021464001ex99-1_reeauto.htm",
+   "field": "field_of_use",
+   "value_type": "text",
+   "status": "present",
+   "value": "electrified commercial vehicle market, including OEMs and global fleet owners",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Marketing statement in press release; no licensed or distribution field restriction."
+  },
+  {
+   "contract": "1966983/000095017025046424/lac-ex10_10.htm",
+   "field": "term_end_trigger",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "fixed_duration_or_date",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Phase two term of twenty years."
+  },
+  {
+   "contract": "1966983/000095017025046424/lac-ex10_10.htm",
+   "field": "currency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "USD",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Dollars defined as US dollars."
+  },
+  {
+   "contract": "1966983/000095017025046424/lac-ex10_10.htm",
+   "field": "force_majeure_termination_threshold_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "12 months",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "FM termination after 12 months (value given in months, not days)."
+  },
+  {
+   "contract": "1966983/000095017025046424/lac-ex10_10.htm",
+   "field": "specifications_reference",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "in_exhibit_or_sow",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Specifications set out in Exhibit C."
+  },
+  {
+   "contract": "1966983/000095017025046424/lac-ex10_10.htm",
+   "field": "termination_for_insolvency",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Insolvency event is an event of default allowing termination under s.17."
+  },
+  {
+   "contract": "1966983/000095017025046424/lac-ex10_10.htm",
+   "field": "subcontracting_restriction",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "consent_required",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "No party may subcontract without other's prior written consent."
+  },
+  {
+   "contract": "1391135/000109690623000099/lsfp_ex10z72.htm",
+   "field": "attorneys_fees_allocation",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "prevailing_party_recovers",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Substantially prevailing party recovers attorneys' fees."
+  },
+  {
+   "contract": "1391135/000109690623000099/lsfp_ex10z72.htm",
+   "field": "governing_law",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "other",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Wisconsin law, not in list, so other."
+  },
+  {
+   "contract": "1391135/000109690623000099/lsfp_ex10z72.htm",
+   "field": "revenue_share_royalty_or_commission_rate",
+   "value_type": "percentage",
+   "status": "present",
+   "value": "60% to Lifted / 40% to Cali of net sales revenue",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Net revenue split 60% Lifted, 40% Cali."
+  },
+  {
+   "contract": "1391135/000109690623000099/lsfp_ex10z72.htm",
+   "field": "renewal_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "mutual_written_extension",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Renewal only if agreed in writing; otherwise terminates."
+  },
+  {
+   "contract": "1391135/000109690623000099/lsfp_ex10z72.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "5 years",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Five-year initial term."
+  },
+  {
+   "contract": "1391135/000109690623000099/lsfp_ex10z72.htm",
+   "field": "subcontracting_restriction",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "consent_required",
+   "holder": "supplier",
+   "verdict": "correct",
+   "note": "Lifted (supplier) needs Cali consent to appoint sub-distributors."
+  },
+  {
+   "contract": "1914818/000149315223024878/ex10-1.htm",
+   "field": "post_production_support",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "service_and_technical_support",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Software maintenance and problem-resolution support."
+  },
+  {
+   "contract": "1914818/000149315223024878/ex10-1.htm",
+   "field": "dispute_resolution",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "courts",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Exclusive jurisdiction of Malaysian courts."
+  },
+  {
+   "contract": "1914818/000149315223024878/ex10-1.htm",
+   "field": "liability_cap",
+   "value_type": "currency_amount",
+   "status": "present",
+   "value": "Charges paid by User to SRSB for the Software Maintenance that is the subject of the claim",
+   "holder": "supplier",
+   "verdict": "correct",
+   "note": "SRSB liability capped at charges for the maintenance at issue."
+  },
+  {
+   "contract": "1914818/000149315223024878/ex10-1.htm",
+   "field": "payment_terms_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "30 days",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Pay within 30 days of invoice."
+  },
+  {
+   "contract": "1914818/000149315223024878/ex10-1.htm",
+   "field": "liability_cap_basis",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "contract_or_order_value",
+   "holder": "supplier",
+   "verdict": "correct",
+   "note": "Cap tied to charges paid for the services at issue."
+  },
+  {
+   "contract": "1914818/000149315223024878/ex10-1.htm",
+   "field": "specifications_reference",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "in_exhibit_or_sow",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "System details in Schedule 2."
+  },
+  {
+   "contract": "1854963/000149315226005705/ex10-1.htm",
+   "field": "confidentiality_obligation",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Mutual confidentiality covenant."
+  },
+  {
+   "contract": "1854963/000149315226005705/ex10-1.htm",
+   "field": "force_majeure",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "silent_on_payment",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "FM clause does not address payment."
+  },
+  {
+   "contract": "1854963/000149315226005705/ex10-1.htm",
+   "field": "late_payment_interest",
+   "value_type": "percentage",
+   "status": "present",
+   "value": "1.5% per month",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Late charge 1.5% per month."
+  },
+  {
+   "contract": "1854963/000149315226005705/ex10-1.htm",
+   "field": "performance_standard",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "professional_or_industry_standard",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Loans serviced per applicable industry standards."
+  },
+  {
+   "contract": "1854963/000149315226005705/ex10-1.htm",
+   "field": "ip_ownership",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "split_by_category",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "SHF keeps software; credit union keeps own derivative works."
+  },
+  {
+   "contract": "1854963/000149315226005705/ex10-1.htm",
+   "field": "data_protection",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "security_and_breach_notification",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Mutual breach notification and security safeguards."
+  },
+  {
+   "contract": "1005757/000156459022018177/csgs-ex10_275.htm",
+   "field": "order_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "statements_of_work_or_task_orders",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Services committed via statements of work and campaign orders."
+  },
+  {
+   "contract": "1519472/000164033426000032/solarmax_ex992.htm",
+   "field": "warranty_remedy_exclusive",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Warranty service is owner's sole and exclusive remedy."
+  },
+  {
+   "contract": "1519472/000164033426000032/solarmax_ex992.htm",
+   "field": "attorneys_fees_allocation",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "each_party_bears_own",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Each party bears own fees, except enforcing final judgments."
+  },
+  {
+   "contract": "1519472/000164033426000032/solarmax_ex992.htm",
+   "field": "breach_cure_period_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "10",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "10-day payment cure is shortest; 60 days for other breaches."
+  },
+  {
+   "contract": "1519472/000164033426000032/solarmax_ex992.htm",
+   "field": "late_delivery_remedy",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "liquidated_damages_or_credits",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Delay LDs accrue daily against guaranteed completion dates."
+  },
+  {
+   "contract": "1519472/000164033426000032/solarmax_ex992.htm",
+   "field": "currency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "USD",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Money amounts are in US dollars."
+  },
+  {
+   "contract": "1519472/000164033426000032/solarmax_ex992.htm",
+   "field": "ip_ownership",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "split_by_category",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Contractor keeps its IP with licence; owner owns work product as work for hire."
+  },
+  {
+   "contract": "1759136/000173112224001377/e5926_ex10-1.htm",
+   "field": "pricing_basis",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "fixed_unit_price",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Unit price in yuan per gram (template, blank figures)."
+  },
+  {
+   "contract": "1759136/000173112224001377/e5926_ex10-1.htm",
+   "field": "change_of_control",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "other: counterparty may request written clarification and amend/supplement the agreement",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Change of control lets counterparty request clarification and amend; 'other' fits."
+  },
+  {
+   "contract": "1759136/000173112224001377/e5926_ex10-1.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "wrong_status",
+   "note": "Price fields are blank in an unsigned template, not redacted."
+  },
+  {
+   "contract": "1759136/000173112224001377/e5926_ex10-1.htm",
+   "field": "acceptance_testing",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "inspection_and_rejection_only",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Buyer inspects specification, weight and colour on receipt."
+  },
+  {
+   "contract": "1759136/000173112224001377/e5926_ex10-1.htm",
+   "field": "governing_law",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "People's Republic of China",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Agreement made under PRC Civil Code; PRC courts; no other law named."
+  },
+  {
+   "contract": "1759136/000173112224001377/e5926_ex10-1.htm",
+   "field": "deemed_acceptance",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Acceptance only on signing; no deemed acceptance after silence."
+  },
+  {
+   "contract": "1814114/000155837025004161/obio-20241231xex10d18.htm",
+   "field": "expense_reimbursement",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "reimbursable_with_cap",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Cap limits Orchestra's development obligations, not expense reimbursement."
+  },
+  {
+   "contract": "1814114/000155837025004161/obio-20241231xex10d18.htm",
+   "field": "pricing_basis",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "cost reimbursement subject to cap",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Not an allowed category; cap on development obligations, not a pricing method."
+  },
+  {
+   "contract": "1814114/000155837025004161/obio-20241231xex10d18.htm",
+   "field": "milestone_payments",
+   "value_type": "currency_amount",
+   "status": "referenced",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Milestone payments sit in the underlying agreement."
+  },
+  {
+   "contract": "1814114/000155837025004161/obio-20241231xex10d18.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Redacted figure is an obligations cap, not a unit price or rate."
+  },
+  {
+   "contract": "1814114/000155837025004161/obio-20241231xex10d18.htm",
+   "field": "currency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "USD",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Amounts stated in dollars."
+  },
+  {
+   "contract": "1367083/000168316825004546/sonoma_ex1031.htm",
+   "field": "invoice_dispute_mechanism",
+   "value_type": "boolean",
+   "status": "present",
+   "value": ".true",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Invoices payable without deduction or set-off; disputes noted, no withholding right. Value also malformed '.true'."
+  },
+  {
+   "contract": "1367083/000168316825004546/sonoma_ex1031.htm",
+   "field": "delivery_terms",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "FOB",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "FOB supplier's facility in Zapopan, Mexico."
+  },
+  {
+   "contract": "1367083/000168316825004546/sonoma_ex1031.htm",
+   "field": "minimum_order_quantity",
+   "value_type": "number",
+   "status": "referenced",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Minimum purchase quantities in Attachment A."
+  },
+  {
+   "contract": "1367083/000168316825004546/sonoma_ex1031.htm",
+   "field": "sell_off_period",
+   "value_type": "duration",
+   "status": "present",
+   "value": "up to 365 days",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Supplier may allow sell-off for agreed period up to 365 days."
+  },
+  {
+   "contract": "1367083/000168316825004546/sonoma_ex1031.htm",
+   "field": "consequential_damages_exclusion",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "consequential_and_lost_profits_excluded",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Mutual exclusion of consequential damages and lost profits."
+  },
+  {
+   "contract": "1367083/000168316825004546/sonoma_ex1031.htm",
+   "field": "currency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "USD",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Invoices payable in US dollars."
+  },
+  {
+   "contract": "1396814/000162828026012297/ex1037.htm",
+   "field": "governance_committee",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Steering committee from co-production agreement plus project managers."
+  },
+  {
+   "contract": "1396814/000162828026012297/ex1037.htm",
+   "field": "consequential_damages_exclusion",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "consequential_and_lost_profits_excluded",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Mutual exclusion of lost profits and consequential damages."
+  },
+  {
+   "contract": "1396814/000162828026012297/ex1037.htm",
+   "field": "payment_terms_days",
+   "value_type": "number",
+   "status": "referenced",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Payment per Article IV of the manufacturing and supply agreement."
+  },
+  {
+   "contract": "1396814/000162828026012297/ex1037.htm",
+   "field": "force_majeure_termination_threshold_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "90 days",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "FM termination after 90 days' suspension."
+  },
+  {
+   "contract": "1396814/000162828026012297/ex1037.htm",
+   "field": "change_request_process",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "mutual_written_change_order",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Modifications agreed in writing with cost consequences."
+  },
+  {
+   "contract": "1396814/000162828026012297/ex1037.htm",
+   "field": "breach_cure_period_days",
+   "value_type": "number",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Cure period [**] redacted."
+  },
+  {
+   "contract": "1065059/000106505922000012/exhibit_10-30x20211231.htm",
+   "field": "delivery_terms",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "DAP",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "DAP covers buyer's empty cylinders sent to TENEX, not the supplier's product delivery."
+  },
+  {
+   "contract": "1065059/000106505922000012/exhibit_10-30x20211231.htm",
+   "field": "confidentiality_survival_period",
+   "value_type": "duration",
+   "status": "present",
+   "value": "indefinitely; Article 18 survives expiration or termination",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Article 18 survives with no end date."
+  },
+  {
+   "contract": "1757499/000149315224032218/ex10-1.htm",
+   "field": "order_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "statements_of_work_or_task_orders",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Work order under the MSA."
+  },
+  {
+   "contract": "1757499/000149315224032218/ex10-1.htm",
+   "field": "tax_allocation",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "buyer_bears",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "VAT and other taxes are Shuttle's responsibility."
+  },
+  {
+   "contract": "1757499/000149315224032218/ex10-1.htm",
+   "field": "payment_terms_days",
+   "value_type": "number",
+   "status": "referenced",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Payment per MSA terms."
+  },
+  {
+   "contract": "1757499/000149315224032218/ex10-1.htm",
+   "field": "term_end_trigger",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "fixed_duration_or_date",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Term defined as through 31 July 2028 (estimated)."
+  },
+  {
+   "contract": "1757499/000149315224032218/ex10-1.htm",
+   "field": "currency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "USD",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Budget stated in US dollars."
+  },
+  {
+   "contract": "1757499/000149315224032218/ex10-1.htm",
+   "field": "invoicing_frequency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "milestone_or_staged",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Milestone billing schedule."
+  },
+  {
+   "contract": "1093557/000109355723000118/dxcm3312023exhibit1001.htm",
+   "field": "data_protection",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "data_processing_terms",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Data protection addendum added as Exhibit D."
+  },
+  {
+   "contract": "1093557/000109355723000118/dxcm3312023exhibit1001.htm",
+   "field": "audit_right",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "financial_and_quality",
+   "holder": "buyer",
+   "verdict": "wrong_holder",
+   "note": "DexCom (supplier) audits wholesaler; holder should be supplier. Scope is quality and record-keeping."
+  },
+  {
+   "contract": "1093557/000109355723000118/dxcm3312023exhibit1001.htm",
+   "field": "exclusivity",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "non_exclusive",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Non-exclusive wholesale distribution agreement."
+  },
+  {
+   "contract": "1005757/000095017022001463/csgs-ex10_274.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Fee figures redacted."
+  },
+  {
+   "contract": "1862935/000149315223012654/ex10-22.htm",
+   "field": "dispute_resolution",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "escalation_or_mediation_then_courts",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "30 days deliberation then South Jakarta District Court."
+  },
+  {
+   "contract": "1862935/000149315223012654/ex10-22.htm",
+   "field": "acceptance_testing",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "acceptance_tests_or_criteria",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "UAT required before new features go live."
+  },
+  {
+   "contract": "1862935/000149315223012654/ex10-22.htm",
+   "field": "breach_cure_period_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "7",
+   "holder": "not_applicable",
+   "verdict": "unclear",
+   "note": "Three warnings with 7-day grace, then claims; not a clear cure-then-terminate period."
+  },
+  {
+   "contract": "1862935/000149315223012654/ex10-22.htm",
+   "field": "non_renewal_notice_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "30",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Notice 30 days before term end stops auto extension."
+  },
+  {
+   "contract": "1862935/000149315223012654/ex10-22.htm",
+   "field": "ip_ownership",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "each_retains_existing_ip_only",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Each party keeps own IP; no transfer."
+  },
+  {
+   "contract": "1862935/000149315223012654/ex10-22.htm",
+   "field": "termination_for_insolvency",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "E2Pay may terminate if Walletku files for bankruptcy."
+  },
+  {
+   "contract": "1070494/000095017024021473/acad-ex10_37.htm",
+   "field": "volume_commitment_type",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "minimum_quantity",
+   "holder": "not_applicable",
+   "verdict": "unclear",
+   "note": "Minimum % of client's projected volume; closer to partial requirements than fixed quantity."
+  },
+  {
+   "contract": "1070494/000095017024021473/acad-ex10_37.htm",
+   "field": "term_end_trigger",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "fixed_duration_or_date",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Initial product term through May 1, 2027."
+  },
+  {
+   "contract": "1070494/000095017024021473/acad-ex10_37.htm",
+   "field": "minimum_commitment_amount",
+   "value_type": "number",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Minimum percentage redacted."
+  },
+  {
+   "contract": "1070494/000095017024021473/acad-ex10_37.htm",
+   "field": "currency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "USD",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Currency: USD."
+  },
+  {
+   "contract": "1070494/000095017024021473/acad-ex10_37.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Pricing tables redacted."
+  },
+  {
+   "contract": "1070494/000095017024021473/acad-ex10_37.htm",
+   "field": "performance_site",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "Patheon Whitby, 111 Consumers Drive, Whitby, Ontario L1N 5Z5",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Address given instead of allowed category single_named_site."
+  },
+  {
+   "contract": "1878848/000187884826000015/exhibit103-partnerstatem.htm",
+   "field": "customer_supplied_materials",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Microsoft materials provided to supplier to perform services."
+  },
+  {
+   "contract": "1878848/000187884826000015/exhibit103-partnerstatem.htm",
+   "field": "ip_ownership",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "each_retains_existing_ip_only",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Each party retains own IP; no joint development."
+  },
+  {
+   "contract": "1878848/000187884826000015/exhibit103-partnerstatem.htm",
+   "field": "inspection_rejection_period",
+   "value_type": "duration",
+   "status": "present",
+   "value": "5 days after Delivery Notice",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "5-day acceptance period after delivery notice."
+  },
+  {
+   "contract": "1878848/000187884826000015/exhibit103-partnerstatem.htm",
+   "field": "post_production_support",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "service_and_technical_support",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Support services in Exhibit A section 7."
+  },
+  {
+   "contract": "1878848/000187884826000015/exhibit103-partnerstatem.htm",
+   "field": "wind_down_period",
+   "value_type": "duration",
+   "status": "present",
+   "value": "60 days",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "60 days of continued service for migration after termination."
+  },
+  {
+   "contract": "1878848/000187884826000015/exhibit103-partnerstatem.htm",
+   "field": "anti_corruption",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Covenant to comply with anti-corruption laws."
+  },
+  {
+   "contract": "1811063/000119312526085584/nuvb-ex10_28.htm",
+   "field": "governing_law",
+   "value_type": "categorical",
+   "status": "referenced",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Governing law by reference to Article 17 of the agreement."
+  },
+  {
+   "contract": "1811063/000119312526085584/nuvb-ex10_28.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Schedule D-4 supply price fully redacted."
+  },
+  {
+   "contract": "1307579/000143774922027586/ex_448395.htm",
+   "field": "specifications_reference",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "in_exhibit_or_sow",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Only 'required technical specifications' mentioned; no exhibit location given."
+  },
+  {
+   "contract": "1307579/000143774922027586/ex_448395.htm",
+   "field": "exclusivity",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "exclusive_appointment_in_territory_or_field",
+   "holder": "buyer",
+   "verdict": "correct",
+   "note": "NESR (distributor) gets exclusive rights in territories and field."
+  },
+  {
+   "contract": "1307579/000143774922027586/ex_448395.htm",
+   "field": "breach_cure_period_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "15",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "15 days to start remedying material breach."
+  },
+  {
+   "contract": "1307579/000143774922027586/ex_448395.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "3 years",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Three-year term with optional one-year extensions."
+  },
+  {
+   "contract": "1307579/000143774922027586/ex_448395.htm",
+   "field": "ip_ownership",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "joint_ownership",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Project IP from NESR investment jointly owned."
+  },
+  {
+   "contract": "1307579/000143774922027586/ex_448395.htm",
+   "field": "marketing_promotion_obligation",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "minimum_marketing_spend_or_activities",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Exhibit D targets are minimum purchase orders, not marketing spend or activities."
+  },
+  {
+   "contract": "1005757/000156459022018177/csgs-ex10_276.htm",
+   "field": "order_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "statements_of_work_or_task_orders",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Services and fees set in statement of work."
+  },
+  {
+   "contract": "1005757/000156459022018177/csgs-ex10_276.htm",
+   "field": "currency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "USD",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Fees in dollars."
+  },
+  {
+   "contract": "1005757/000156459022018177/csgs-ex10_276.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Redacted figure is one service's minimum commitment period, not the agreement's initial term."
+  },
+  {
+   "contract": "1005757/000156459022018177/csgs-ex10_276.htm",
+   "field": "pricing_basis",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "tiered_or_segmented_price",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Tier I-VII fee tiers."
+  },
+  {
+   "contract": "1005757/000156459022018177/csgs-ex10_276.htm",
+   "field": "renewal_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "automatic_renewal",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Service period auto-renews unless customer gives notice."
+  },
+  {
+   "contract": "1005757/000156459022018177/csgs-ex10_276.htm",
+   "field": "renewal_term_length",
+   "value_type": "duration",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Renewal length redacted."
+  },
+  {
+   "contract": "1104506/000110450624000026/insm029240630ex1051.htm",
+   "field": "pricing_basis",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "tiered_or_segmented_price",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Price per unit set by annual volume tiers."
+  },
+  {
+   "contract": "1104506/000110450624000026/insm029240630ex1051.htm",
+   "field": "forecast_binding_type",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "rolling_forecast_with_firm_window",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "First [***] months binding, rest non-binding."
+  },
+  {
+   "contract": "1104506/000110450624000026/insm029240630ex1051.htm",
+   "field": "forecast_horizon",
+   "value_type": "duration",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Forecast horizon figures redacted."
+  },
+  {
+   "contract": "1104506/000110450624000026/insm029240630ex1051.htm",
+   "field": "binding_forecast_period",
+   "value_type": "duration",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Binding portion length redacted."
+  },
+  {
+   "contract": "1415404/000110465922121208/tm2231124d1_ex10-1.htm",
+   "field": "liquidated_damages",
+   "value_type": "currency_amount",
+   "status": "present",
+   "value": "$8,000,000 per month for July-September 2023; $10,000,000 per month for October-November 2023; $10,000,000 per month thereafter until Delivery",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Monthly delay LDs $8M then $10M until satellite delivery."
+  },
+  {
+   "contract": "1318568/000131856823000016/a202210kexhibit1070.htm",
+   "field": "termination_for_convenience",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "limited_to_specific_orders_or_services",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Either party may end DCC service on 15 days' notice."
+  },
+  {
+   "contract": "1318568/000131856823000016/a202210kexhibit1070.htm",
+   "field": "regulatory_responsibility",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "shared",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Prosperity registers with networks; Company ensures rule compliance."
+  },
+  {
+   "contract": "1318568/000131856823000016/a202210kexhibit1070.htm",
+   "field": "termination_notice_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "15",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "15 days' prior written notice."
+  },
+  {
+   "contract": "1337013/000162828022011154/exhibit101gehealthcaremast.htm",
+   "field": "force_majeure",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "silent_on_payment",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "FM clause does not mention payment obligations."
+  },
+  {
+   "contract": "1337013/000162828022011154/exhibit101gehealthcaremast.htm",
+   "field": "volume_commitment_type",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "none",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "No minimum commitment to supplier."
+  },
+  {
+   "contract": "1337013/000162828022011154/exhibit101gehealthcaremast.htm",
+   "field": "termination_notice_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "60",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Convenience termination on 60 days' notice."
+  },
+  {
+   "contract": "1337013/000162828022011154/exhibit101gehealthcaremast.htm",
+   "field": "expense_reimbursement",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "reimbursable_with_preapproval",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "T&L reimbursed only with GE written pre-approval."
+  },
+  {
+   "contract": "1337013/000162828022011154/exhibit101gehealthcaremast.htm",
+   "field": "implied_warranties_disclaimed",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Implied merchantability and fitness warranties excluded."
+  },
+  {
+   "contract": "1337013/000162828022011154/exhibit101gehealthcaremast.htm",
+   "field": "force_majeure_termination_threshold_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "60 days",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Terminate after 60 consecutive days of FM delay."
+  },
+  {
+   "contract": "1070494/000095017024021473/acad-ex10_18.htm",
+   "field": "pricing_basis",
+   "value_type": "categorical",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Pricing tables in Exhibit 1 redacted."
+  },
+  {
+   "contract": "1070494/000095017024021473/acad-ex10_18.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Updated pricing tables redacted."
+  },
+  {
+   "contract": "1995574/000114036126024659/ef20075725_ex10-1.htm",
+   "field": "currency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "USD",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Currency references are US dollars."
+  },
+  {
+   "contract": "1995574/000114036126024659/ef20075725_ex10-1.htm",
+   "field": "export_control_sanctions",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Mutual sanctions warranties."
+  },
+  {
+   "contract": "1995574/000114036126024659/ef20075725_ex10-1.htm",
+   "field": "revenue_share_royalty_or_commission_rate",
+   "value_type": "percentage",
+   "status": "present",
+   "value": "1.00% of gross capital raised; 1.00% annual of NAV of Passive Investments; 15% of Net Profit",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "1% capital raised, 1% NAV, 15% net profit on passive investments."
+  },
+  {
+   "contract": "1995574/000114036126024659/ef20075725_ex10-1.htm",
+   "field": "indemnification",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "broad_third_party_claims",
+   "holder": "buyer",
+   "verdict": "correct",
+   "note": "Group (buyer) broadly indemnifies manager."
+  },
+  {
+   "contract": "1995574/000114036126024659/ef20075725_ex10-1.htm",
+   "field": "termination_payment_basis",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "remaining_commitment_or_fees",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Termination fee = quarterly flat fee times remaining quarters."
+  },
+  {
+   "contract": "1995574/000114036126024659/ef20075725_ex10-1.htm",
+   "field": "confidentiality_obligation",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Confidentiality binds both sides."
+  },
+  {
+   "contract": "1952853/000164117225000763/ex10-10.htm",
+   "field": "force_majeure",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "silent_on_payment",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "FM excuses delays; nothing on payment."
+  },
+  {
+   "contract": "1952853/000164117225000763/ex10-10.htm",
+   "field": "governing_law",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "Texas",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Texas law."
+  },
+  {
+   "contract": "1952853/000164117225000763/ex10-10.htm",
+   "field": "payment_terms_days",
+   "value_type": "number",
+   "status": "present",
+   "value": "60 days",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Invoices payable within 60 days."
+  },
+  {
+   "contract": "1952853/000164117225000763/ex10-10.htm",
+   "field": "ip_ownership",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "other",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Massimo keeps product design and brand rights; no new-IP rule; 'other' acceptable."
+  },
+  {
+   "contract": "1952853/000164117225000763/ex10-10.htm",
+   "field": "confidentiality_obligation",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "true",
+   "holder": "mutual",
+   "verdict": "correct",
+   "note": "Both parties protect each other's data."
+  },
+  {
+   "contract": "1952853/000164117225000763/ex10-10.htm",
+   "field": "supplier_data_use_rights",
+   "value_type": "boolean",
+   "status": "present",
+   "value": "false",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "No supplier right to use buyer data."
+  },
+  {
+   "contract": "1666071/000166607124000130/cdlx_form10-qx2024q2xex101.htm",
+   "field": "pricing_basis",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "revenue_share_royalty_or_commission",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Payments run off a revenue share amount."
+  },
+  {
+   "contract": "1666071/000166607124000130/cdlx_form10-qx2024q2xex101.htm",
+   "field": "invoicing_frequency",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "monthly",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Fees settled monthly against revenue share."
+  },
+  {
+   "contract": "1666071/000166607124000130/cdlx_form10-qx2024q2xex101.htm",
+   "field": "revenue_share_royalty_or_commission_rate",
+   "value_type": "percentage",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Percentage of advertising fees redacted."
+  },
+  {
+   "contract": "1666071/000166607124000130/cdlx_form10-qx2024q2xex101.htm",
+   "field": "unit_price_or_rate",
+   "value_type": "currency_amount",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Fee figures redacted."
+  },
+  {
+   "contract": "1666071/000166607124000130/cdlx_form10-qx2024q2xex101.htm",
+   "field": "termination_for_convenience",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "unconditional",
+   "holder": "buyer",
+   "verdict": "correct",
+   "note": "Bank may terminate this change order at any time in its sole discretion."
+  },
+  {
+   "contract": "1490054/000109690622001353/vbhi_ex10z1.htm",
+   "field": "equity_consideration",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "shares",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "13M restricted shares as part of compensation."
+  },
+  {
+   "contract": "1490054/000109690622001353/vbhi_ex10z1.htm",
+   "field": "attorneys_fees_allocation",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "prevailing_party_recovers",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Prevailing party's fees reimbursed."
+  },
+  {
+   "contract": "1490054/000109690622001353/vbhi_ex10z1.htm",
+   "field": "milestone_payments",
+   "value_type": "currency_amount",
+   "status": "present",
+   "value": "$10,000 monthly before each interview, six payments total",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Six monthly $10,000 fees are recurring payments, not milestone payments."
+  },
+  {
+   "contract": "1490054/000109690622001353/vbhi_ex10z1.htm",
+   "field": "term_end_trigger",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "fixed_duration_or_date",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Six-month fixed term."
+  },
+  {
+   "contract": "1490054/000109690622001353/vbhi_ex10z1.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "6 months",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Six months from effective date."
+  },
+  {
+   "contract": "1490054/000109690622001353/vbhi_ex10z1.htm",
+   "field": "renewal_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "none",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Expressly does not auto-renew."
+  },
+  {
+   "contract": "873860/000162828024007261/a20231231ex1021.htm",
+   "field": "governing_law",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "New York",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "New York law."
+  },
+  {
+   "contract": "873860/000162828024007261/a20231231ex1021.htm",
+   "field": "service_level_terms",
+   "value_type": "categorical",
+   "status": "redacted",
+   "value": "",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "SLA terms redacted."
+  },
+  {
+   "contract": "1232524/000123252422000046/jazzq32022ex104.htm",
+   "field": "dispute_resolution",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "other: good-faith representative meeting before action",
+   "holder": "not_applicable",
+   "verdict": "wrong_value",
+   "note": "Representative meeting before court action fits escalation_or_mediation_then_courts, not 'other'."
+  },
+  {
+   "contract": "1232524/000123252422000046/jazzq32022ex104.htm",
+   "field": "governing_law",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "Delaware",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Delaware law."
+  },
+  {
+   "contract": "1232524/000123252422000046/jazzq32022ex104.htm",
+   "field": "initial_term_length",
+   "value_type": "duration",
+   "status": "present",
+   "value": "until September 30, 2022",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Term ends September 30, 2022."
+  },
+  {
+   "contract": "1232524/000123252422000046/jazzq32022ex104.htm",
+   "field": "renewal_mechanism",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "none",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Replaced term clause contains no renewal."
+  },
+  {
+   "contract": "1232524/000123252422000046/jazzq32022ex104.htm",
+   "field": "term_end_trigger",
+   "value_type": "categorical",
+   "status": "present",
+   "value": "fixed_duration_or_date",
+   "holder": "not_applicable",
+   "verdict": "correct",
+   "note": "Fixed end date."
+  }
+ ]
+}

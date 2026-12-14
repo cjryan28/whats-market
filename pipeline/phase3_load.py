@@ -89,7 +89,7 @@ def to_money(s):
 
 
 def to_bool(s):
-    s = (s or "").strip().lower()
+    s = re.sub(r"[^a-z0-9]", "", (s or "").lower())  # tolerate '.true', ':true', '>true' (hand check)
     if s in ("true", "yes", "y", "1"):
         return "yes"
     if s in ("false", "no", "n", "0", "none"):
@@ -169,7 +169,8 @@ def main():
     shards = defaultdict(dict)  # quotes in files of 100 contracts each
     (WEB / "data").mkdir(parents=True, exist_ok=True)
     have.sort(key=lambda r: r["date_filed"] or "", reverse=True)
-    for i, r in enumerate(have):
+    i = -1
+    for r in have:
         d = out[r["archive_name"]]
         vals, quotes = {}, {}
         for v in d["values"]:
@@ -190,10 +191,14 @@ def main():
             vals[f] = [bucket, num, None if holder == "not_applicable" else holder, raw]
             if v.get("quote"):
                 quotes[f] = v["quote"][:400]
+        if not vals:  # nothing extracted (often a non-contract or blank template): keep out of denominators
+            stats["contracts_without_values"] += 1
+            continue
         changes = [{k: c.get(k) for k in ("field", "direction", "change_category", "after")}
                    for c in d.get("changes", []) if c.get("quote_ok")]
         stats["changes"] += len(d.get("changes", []))
         stats["changes_kept"] += len(changes)
+        i += 1
         compact.append({
             "id": i, "company": r["company_name"], "filed": r["date_filed"], "year": int(r["year"]),
             "link": r["contract_link"], "title": (r["title"] or "")[:120],
