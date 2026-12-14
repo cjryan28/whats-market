@@ -24,11 +24,11 @@ export async function POST(req: Request) {
       type: { type: "string", enum: types.map((t) => t.name) },
       industry: { type: "string", enum: [...industries, "any"] },
       stage: { type: "string", enum: stages },
-      summary: { type: "string", description: "One sentence restating the deal in plain words." },
+      summary: { type: "string", description: "One short sentence restating the deal in plain words a non-lawyer understands." },
       principal_side: { type: "string", enum: ["buyer", "supplier", "unclear"] },
       watch_terms: {
         type: "array",
-        items: { type: "string", description: "A term this deal should pay special attention to, max 12 words. Give at most 4." },
+        items: { type: "string", description: "A term this deal should pay special attention to, in plain words a non-lawyer understands, no acronyms, max 10 words. Give at most 4." },
       },
     },
   };

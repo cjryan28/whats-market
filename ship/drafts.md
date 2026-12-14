@@ -6,9 +6,11 @@ Links:
 
 ## X post (one post plus the demo video)
 
-> What's "market" for a supply contract? I built a tool that shows how 3,500+ real, signed commercial contracts filed with the SEC handled each term. Describe your deal and get a draft term sheet where every term shows its sample size and links to its sources.
+> Know what's normal before you sign a material commercial agreement.
 >
-> SubQ Savant read 300 whole contracts in a single 4M-token request to decide what to measure. It then extracted every in-scope contract, ~105M tokens in total.
+> Pick the kind of agreement and the industry, and get a term sheet drawn from 3,516 real agreements filed with the SEC. Every term shows how many agreements include it, and you can read the clauses behind it.
+>
+> SubQ Savant read 300 whole contracts in a single 4M-token request to decide what to measure, then read every contract: ~105M tokens in total.
 >
 > https://whats-market-five.vercel.app
 > Code: https://github.com/cjryan28/whats-market
@@ -17,7 +19,7 @@ Links:
 
 This runs over 280 characters, so it needs X Premium's long posts. A short version:
 
-> How did 3,500 signed supply contracts handle each term? Describe your deal and get a term sheet built from them, every figure with its sample size and source.
+> Know what's normal before you sign a supplier contract: a term sheet drawn from 3,516 real agreements filed with the SEC, with the clauses behind every number.
 >
 > Savant read 300 contracts in one 4M-token window to decide what to measure.
 >
@@ -30,7 +32,7 @@ This runs over 280 characters, so it needs X Premium's long posts. A short versi
 
 **Project name:** What's Market?
 
-**One-liner:** See what is market for material commercial contracts: how 3,500+ signed supply, manufacturing, services and licensing contracts handled each term, plus a draft term sheet for your deal built from the comparable contracts.
+**One-liner:** Know what's normal before you sign a material commercial agreement: a term sheet drawn from 3,516 real supply, manufacturing, services and licensing agreements filed with the SEC, with the clauses behind every number.
 
 **Track:** Document intelligence
 
@@ -55,10 +57,16 @@ Total: about 105M input tokens across 880 requests.
 **Demo:** https://whats-market-five.vercel.app
 **Post:** (link after posting)
 
-## Demo script (60–90 seconds, screen recording on a phone or narrow window)
+## Demo script (60–90 seconds, screen recording at laptop width)
 
-1. **0:00** Landing page: "See what is market for material commercial contracts." Open the "Read before relying on this" notice briefly.
-2. **0:10** Explore: set Deal type to Supply and manufacturing and Industry to Pharma and biotech. Point at "198 contracts match", one distribution and its n, then expand "See 6 contracts behind this" to show the quote and the SEC link.
-3. **0:30** Generate: click the medical device example. Show "Read as…", the comparable set, and the term sheet rows with their typical value, % and n. Expand one row's example contracts.
-4. **0:55** Findings: scroll past two Measured findings and one Not borne out.
-5. **1:10** Method: show the long-context vs batch table. Close on "Savant read 300 contracts in one 4M-token request."
+1. **0:00** Home page. Read the headline: "Know what's normal before you sign a material commercial agreement." Point at the term sheet on the right.
+2. **0:10** On the sheet, set Agreement to Supply and manufacturing and Industry to Pharma and biotech. Draft turns dark; press it. The sheet redraws from 184 first agreements and the strokes slide to their new lengths.
+3. **0:25** Point at one line, e.g. "Time to fix a breach · 30 days · 82%". The stroke length is the share of agreements that include the term.
+4. **0:35** Click "Delivery terms". The clauses open with links to the filed contracts, plus the note to check the clauses yourself.
+5. **0:50** Scroll to Insights and click through two or three cards.
+6. **1:05** About page: scroll to "How we read them". Close on "Savant read 300 contracts in one 4M-token request."
+7. **1:15** Show the footer: data from the Material Contracts Corpus (Stanford Law School), CC BY-NC-SA 4.0, not legal advice.
+
+## Data credit to include where there's room
+
+Data: Material Contracts Corpus, Stanford Law School (Adelson & Nyarko, 2025, arXiv:2504.02864), CC BY-NC-SA 4.0.

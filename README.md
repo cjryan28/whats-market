@@ -1,10 +1,10 @@
 # What's Market?
 
-**See what is market for material commercial contracts.** Pick a segment, or describe a deal in plain language, and see how real signed contracts handled each term. You also get a draft term sheet built from the comparable contracts, with every term's sample size and links to its sources.
+**Know what's normal before you sign a material commercial agreement.** Pick the kind of agreement and the industry, and the site drafts a term sheet from real filed agreements. Each term shows what most of them say and how many include it, and you can click it to read the clauses behind it.
 
 Built for the Subquadratic **ContextMaxxing** contest with **SubQ Savant** (`subq-savant-1.4`, 4M-token window) and **Claude**.
 
-- **Data:** the [Stanford Material Contracts Corpus](https://mcc.law.stanford.edu/), contracts filed with the SEC 2022–2026. No outside data.
+- **Data:** the [Material Contracts Corpus](https://mcc.law.stanford.edu/) (Stanford Law School), contracts filed with the SEC 2022–2026. No outside data. See [Data, citation and license](#data-citation-and-license).
 - **Target user:** a principal (procurement, operations, a founder) developing a commercial relationship with a new supplier.
 - **Not legal advice.**
 
@@ -12,10 +12,10 @@ Built for the Subquadratic **ContextMaxxing** contest with **SubQ Savant** (`sub
 
 | Page | What it does | Model at request time |
 |---|---|---|
-| **Explore** | Filters by deal type, industry (read from the contract text), relationship stage and year. Every term shows its distribution, sample size, redaction count, who holds the right, and the contracts behind it with quotes. Defaults to first agreements with a new counterparty. | none |
-| **Generate** | Describe the deal. Claude Opus 5.5 maps the description to filters (one structured-output call). The app pulls the comparable contracts and sets each term to what is typical in that set. If fewer than 30 contracts match, it widens the filters and says so. | Claude |
-| **Findings** | Savant's answers to seven questions a principal asks about a new supplier, each tested against the full extraction and given an evidence tier. | none |
-| **Method** | How it was built, the long-context vs. batch comparison, and what's missing and skewed. | none |
+| **Home** | A term sheet drawn as a sheet of paper. Pick the kind of agreement and the industry and press Draft. It shows the three most common terms in each of four sections (scope and supply, term and exit, economics, rights and protections). Each line gives the typical value, and a coloured stroke shows the share of agreements that include the term. Click a term to read quotes from real agreements, with links to the filed contracts. It uses first agreements with a new supplier, or every stage when there are fewer than 30. Below it, a carousel of 16 findings that held up when counted across every agreement. | none |
+| **About** | Plain-language explanation: who it's for, how to use it, where the contracts come from, how they were read, how accurate it is, what it can't tell you, and the source, citation and license. The full technical write-ups are folded at the bottom. | none |
+
+No model runs when someone uses the site. A fuller detail page (every term, a description box read by Claude, and all findings) is kept in `web/app/_deal` but not published.
 
 ## How Savant was used
 
@@ -53,7 +53,6 @@ Each question went to two disjoint ~3M-token samples, so a finding counts only i
 - **Comparison and judging (Opus 5.5):** extracted the held-out contracts with both schemas, judged them blind, and checked every quote.
 - **Schema v1 (Opus 5.5):** wrote the final 134-field schema.
 - **Replication matching (Opus 5.5):** matched the A and B findings for each insight pass.
-- **The app's Generate step (Opus 5.5).**
 - **Claude Code wrote the code.**
 
 ## Coverage and quality
@@ -66,8 +65,8 @@ Each question went to two disjoint ~3M-token samples, so a finding counts only i
 - **Hand check:** 196 values in 42 randomly chosen contracts were checked against the contract text ([`reports/hand-check-50.md`](reports/hand-check-50.md)). 174 were right (88.8%), or 91.1% leaving out 5 unclear cases.
   - Categorical 89%, duration 94%, number 94%, boolean 82%, currency 80%.
   - The main error: a real quote from a nearby clause that answers a different question. The quote check can't catch that.
-  - Formatting errors (for example `.true` as a yes/no value) are now normalised. The weakest fields carry a "check the source" flag in the app: specifications reference, unit price, delivery terms, expense reimbursement, pricing basis and performance site.
-- **Stages:** 1,811 first agreements, 270 later agreements, 1,489 amendments, 158 orders and statements of work.
+  - Formatting errors (for example `.true` as a yes/no value) are now normalised. The weakest fields carry a "check the clauses yourself" note in the app: specifications reference, unit price, delivery terms, expense reimbursement, pricing basis and performance site.
+- **Stages (in the app):** 1,709 first agreements, 249 later agreements, 1,400 amendments, 158 orders and statements of work.
 - **Known limits.** Public-company filers only; deals material to the filer; heavy redaction of prices and volumes; industry mix skewed toward pharma, medical devices and oil and gas; many terms live in unfiled documents. See [`reports/limits-and-bias.md`](reports/limits-and-bias.md).
 
 ## Repo layout
@@ -88,9 +87,19 @@ No contract text and no API keys are in this repo. Contracts were stripped and r
 
 ```bash
 cd web && npm install && npm run build
-ANTHROPIC_API_KEY=... npm start   # the key is only needed for Generate
+npm start
 ```
 
 To rebuild the data, put the corpus in `~/Downloads/archive` and set `SUBQ_API_KEY` and `ANTHROPIC_API_KEY` in `.env`. Then run the phases in `pipeline/` in order. `BUILD_PLAN.md` has the run log.
+
+## Data, citation and license
+
+The contracts come from the **Material Contracts Corpus**, compiled by Peter Adelson, Pierce Kelaita and Prof. Julian Nyarko at Stanford Law School from public SEC EDGAR filings: https://mcc.law.stanford.edu/. Please cite:
+
+> Adelson, Peter, and Nyarko, Julian. *The Material Contract Corpus.* arXiv preprint arXiv:2504.02864, 2025. https://arxiv.org/abs/2504.02864
+
+The corpus is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The derived data in this repo (extracted values, quotes, schema outputs and findings under `web/data/`, `web/public/qs/`, `discovery/`, `insights/` and `reports/`) is shared under the same license: non-commercial use, with attribution, and share-alike. See [`DATA-LICENSE.md`](DATA-LICENSE.md). This project is not affiliated with or endorsed by Stanford University or the SEC.
+
+Not legal advice.
 
 #BuiltWithSavant

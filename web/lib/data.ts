@@ -76,13 +76,15 @@ export function label(s: string | null | undefined): string {
 }
 
 export function fmtDays(d: number): string {
-  if (d >= 330 && Math.abs(d / 365 - Math.round(d / 365)) < 0.1) {
-    const y = Math.round(d / 365);
-    return `${y} year${y === 1 ? "" : "s"}`;
+  if (d <= 0) return "Right away";
+  if (d >= 365) {
+    const y = d / 365, r = Math.round(y);
+    if (Math.abs(y - r) < 0.1) return `${r} year${r === 1 ? "" : "s"}`;
+    return `About ${Math.round(y * 2) / 2} years`;
   }
-  if (d >= 56 && Math.abs(d / 30.4 - Math.round(d / 30.4)) < 0.15) {
-    const m = Math.round(d / 30.4);
-    return `${m} month${m === 1 ? "" : "s"}`;
+  if (d >= 56) {
+    const m = d / 30.4, r = Math.round(m);
+    return `${Math.abs(m - r) < 0.15 ? "" : "About "}${r} month${r === 1 ? "" : "s"}`;
   }
   return `${Math.round(d)} day${Math.round(d) === 1 ? "" : "s"}`;
 }
@@ -105,13 +107,13 @@ export function fmtNum(field: Field, n: number): string {
 const GROUPS: [string, RegExp][] = [
   ["Pharma and biotech", /pharm|biotech|biolog|drug|clinical|life science|vaccine|cdmo|therapeut/],
   ["Medical devices and diagnostics", /medical|diagnos|health|dental|surgical|orthop/],
-  ["Oil, gas and LNG", /oil|gas|lng|petrol|pipeline|midstream|refin/],
+  ["Oil and gas", /oil|gas|lng|petrol|pipeline|midstream|refin/],
   ["Power, utilities and renewables", /power|electric util|utilit|solar|wind|nuclear|energy|renewable|hydrogen|battery|fuel/],
-  ["Software, cloud and IT", /software|cloud|saas|information tech|it services|data center|internet|cyber|computing/],
+  ["Software and cloud", /software|cloud|saas|information tech|it services|data center|internet|cyber|computing/],
   ["Semiconductors and electronics", /semicond|electronic|chip|optic|photon/],
   ["Crypto and digital assets", /crypto|bitcoin|digital asset|blockchain|mining host/],
   ["Aerospace, airline and defense", /aero|airline|aviation|defense|space|aircraft/],
-  ["Automotive and EV", /automot|vehicle|\bev\b|truck/],
+  ["Cars and electric vehicles", /automot|vehicle|\bev\b|truck/],
   ["Telecom and media", /telecom|wireless|media|broadcast|satellite|advertis|marketing/],
   ["Food, beverage and agriculture", /food|beverage|agri|cannabis|hemp|restaurant|tobacco|dairy/],
   ["Mining, metals and chemicals", /mining|metal|steel|chemical|lithium|copper|gold|material/],
@@ -256,7 +258,7 @@ export function termSheet(rows: Contract[]): Term[] {
       if (!named.length) continue;
       const [b, k] = named[0];
       const tot = s.buckets.reduce((a, x) => a + x[1], 0);
-      typical = label(b);
+      typical = plainValue(label(b));
       share = k / tot;
       key = b;
     } else continue;
@@ -276,3 +278,126 @@ export const MIN_N = 30;
 // Fields under 90% in the 50-contract hand check (reports/hand-check-50.md): shown with a caveat
 export const CHECK_SOURCE = new Set(["specifications_reference", "unit_price_or_rate", "delivery_terms",
   "expense_reimbursement", "pricing_basis", "performance_site"]);
+
+// ---------- plain-English names for filters ----------
+
+export const TYPE_PLAIN: Record<string, string> = {
+  supply_and_manufacturing: "Supply and manufacturing",
+  management_and_professional_services: "Professional services",
+  distribution_and_reseller: "Distribution and resale",
+  none_fit: "Other deals",
+  facility_and_hosting_services: "Facilities and hosting",
+  construction_epc_services: "Construction and engineering",
+  ip_license_and_co_development: "Licensing and joint development",
+  raw_material_supply: "Raw material supply",
+  financial_processing_services: "Payment and financial processing",
+  equipment_purchase: "Equipment purchase",
+  power_and_energy_supply: "Power and energy supply",
+  strategic_alliance_joint_development: "Strategic alliances",
+  transition_services: "Transition services",
+  sales_agent_representation: "Sales agents",
+};
+export const typePlain = (t?: string) => (t ? TYPE_PLAIN[t] || label(t) : "All deals");
+
+export const STAGE_PLAIN: Record<string, string> = {
+  "first agreement": "First deal with this supplier",
+  "later agreement": "New deal with an existing supplier",
+  amendment: "Change to an existing deal",
+  "order or SOW": "Order under a master deal",
+};
+export const stagePlain = (s?: string) => (s ? STAGE_PLAIN[s] || label(s) : "Any stage");
+
+// Plain names for findings' evidence levels
+export const TIER_PLAIN: Record<string, [string, string]> = {
+  Measured: ["Holds up", "yes"],
+  Observed: ["Seen, not counted", ""],
+  Lead: ["Unconfirmed", ""],
+  "Not borne out": ["Doesn't hold up", "no"],
+};
+
+// Plain names for the terms people see most; other fields fall back to label()
+const TERM_PLAIN: Record<string, string> = {
+  volume_commitment_type: "Minimum purchase commitment", order_mechanism: "How orders are placed",
+  forecast_horizon: "How far ahead you forecast", binding_forecast_period: "Binding part of the forecast",
+  title_and_risk_transfer: "When ownership and risk pass", inspection_rejection_period: "Time to inspect and reject",
+  deemed_acceptance: "Silence counts as acceptance", initial_term_length: "Length of the first term",
+  renewal_mechanism: "How it renews", renewal_term_length: "Length of each renewal",
+  non_renewal_notice_days: "Notice to stop a renewal", termination_for_convenience: "Right to leave without a reason",
+  termination_notice_days: "Notice to leave", breach_cure_period_days: "Time to fix a breach",
+  termination_payment_basis: "What you pay when you leave", pricing_basis: "How the price is set",
+  price_adjustment_mechanism: "How prices change", price_increase_cap: "Cap on price increases",
+  payment_terms_days: "Days to pay an invoice", late_payment_interest: "Interest on late payments",
+  invoicing_frequency: "How often you're billed", most_favoured_customer: "Best-price promise",
+  warranty_scope: "What the warranty covers", warranty_period: "How long the warranty lasts",
+  warranty_remedy: "What the supplier must do if it fails", liability_cap_basis: "Limit on damages",
+  consequential_damages_exclusion: "No claims for indirect losses", indemnification: "Who covers claims from others",
+  ip_ownership: "Who owns new inventions", audit_right: "Right to check the books",
+  insurance_requirement: "Insurance each side must carry", confidentiality_survival_period: "How long secrets stay secret",
+  assignment_restriction: "Limits on handing the contract to someone else", change_of_control: "What happens if a company is sold",
+  force_majeure: "Events outside anyone's control", governing_law: "Which state's or country's law applies",
+  dispute_resolution: "How disputes are settled",
+};
+export const termName = (f: string) => TERM_PLAIN[f] || label(f);
+
+// ---------- the home page's paper term sheet ----------
+
+export type SheetTerm = { name: string; label: string; typical: string; prevalence: number; share: number | null; check: boolean;
+  cites: { id: number; company: string; filed: string; link: string; raw: string }[] };
+export type Sheet = { type: string; industry: string; n: number; stage: string; widened: string[];
+  sections: { key: string; label: string; terms: SheetTerm[] }[] };
+
+// The most common terms per section for one deal type and industry, from first deals where there are enough.
+export function sheetFor(type?: string, industry?: string, perSection = 3): Sheet {
+  const f: Filters = { type: type || undefined, industry: industry || undefined, stage: "first agreement" };
+  const widened: string[] = [];
+  let rows = applyFilters(f);
+  if (rows.length < MIN_N) { widened.push("every stage"); f.stage = undefined; rows = applyFilters(f); }
+  const terms = termSheet(rows);
+  const sections = Object.keys(SECTION_LABEL).map((key) => ({
+    key, label: SECTION_LABEL[key],
+    terms: terms.filter((t) => t.field.section === key).sort((a, b) => b.prevalence - a.prevalence).slice(0, perSection)
+      .map((t) => ({ name: t.field.name, label: termName(t.field.name), typical: t.typical, prevalence: t.prevalence, share: t.share, check: CHECK_SOURCE.has(t.field.name), cites: t.cites })),
+  }));
+  return { type: type || "", industry: industry || "", n: rows.length, stage: f.stage || "", widened, sections };
+}
+
+// Plain words for values that are codes, acronyms or contract jargon
+const VALUE_PLAIN: Record<string, string> = {
+  "DDP": "Supplier delivers, duties paid", "EXW": "Buyer collects from the supplier", "FCA": "Supplier hands goods to the buyer's carrier",
+  "FOB": "Supplier loads the goods for shipping", "Named delivery point without incoterm": "Delivered to a named place",
+  "Buyer owns new IP": "Buyer owns new inventions", "Supplier owns new IP": "Supplier owns new inventions",
+  "Each retains existing IP only": "Each keeps what it already owned", "Joint ownership": "Owned jointly",
+  "IP infringement only": "Only claims of copying", "Product liability and IP": "Harm from the product, and copying",
+  "Breach negligence or misconduct": "Breach, carelessness or misconduct", "Broad third party claims": "Most claims from others",
+  "Buyer election": "Buyer chooses", "Buyer retains title throughout": "Buyer owns the goods throughout",
+  "Conformance and free from defects": "Matches the specifications, no defects",
+  "Consent required": "Needs the other side's consent", "Consent required except affiliates or successors": "Needs consent, except within the company group",
+  "Assignment permitted on change of control": "Allowed if a company is sold",
+  "Consequential and lost profits excluded": "No indirect losses or lost profits", "Consequential excluded lost profits not mentioned": "No indirect losses",
+  "Contract or order value": "The contract or order value", "Cost pass through": "Supplier passes on its cost changes",
+  "Cost plus": "Cost plus a markup", "Courts": "In court", "Arbitration": "Private arbitration",
+  "Escalation or mediation then arbitration": "Talks first, then private arbitration", "Escalation or mediation then courts": "Talks first, then court",
+  "Exchange rate adjustment": "Moves with exchange rates", "Exclusive appointment in territory or field": "Exclusive in a region or market",
+  "Exclusive purchase from supplier": "Buyer buys only from this supplier", "Exclusive supply to buyer": "Supplier sells only to this buyer",
+  "Fees paid in period": "Fees paid over a set period", "Multiple of fees": "A multiple of the fees",
+  "Financial and quality": "Financial and quality records", "Fixed amount": "A fixed dollar amount", "Fixed no adjustment": "Fixed, no changes",
+  "Good faith renegotiation": "Renegotiated in good faith", "Index linked": "Tied to a price index", "Index or market linked": "Tied to an index or market price",
+  "Limited to specific orders or services": "Only certain orders or services", "Milestone based": "Paid at milestones", "Milestone or staged": "Paid in stages",
+  "Mutual written extension": "Both agree in writing", "No cap": "No limit", "No warranty as is": "No warranty, sold as is",
+  "Non cancellable costs and work done": "Work done and costs already committed", "Non exclusive": "Not exclusive",
+  "Notice only": "Just give notice", "Only after initial period": "Only after the first term",
+  "Payment obligations excused": "Payment pauses too", "Payment obligations not excused": "Payment is still due", "Silent on payment": "Says nothing about payment",
+  "People's Republic of China": "China", "Republic of Korea": "South Korea",
+  "Periodic review or renegotiation": "Reviewed from time to time", "Quality or facility": "Quality or site visits",
+  "Regulated tariff": "A regulated rate", "Remaining commitment or fees": "The rest of the commitment",
+  "Reperformance": "Redo the work", "Requirements": "Buyer buys what it needs", "Revenue share royalty or commission": "A share of revenue",
+  "Split by category": "Depends on the kind of claim", "Statements of work or task orders": "Statements of work",
+  "Subject to fee or wind down": "With a fee or wind-down", "Supplier price list on notice": "Supplier's price list, with notice",
+  "Take or pay": "Pay even if you don't take delivery", "Termination right": "Right to end the contract", "Tiered or segmented price": "Price tiers",
+  "Time and materials": "Hourly rates plus materials", "Title and non infringement only": "Only clean ownership, no copying",
+  "Title and risk pass at different points": "Ownership and risk pass at different times", "Unconditional": "Any time, no conditions",
+  "Workmanlike performance of services": "Work done to a professional standard", "Automatic renewal": "Renews automatically",
+  "At delivery to destination": "On delivery", "At shipment or origin": "When shipped", "Accrued amounts only": "Only what's already owed",
+  "Minimum quantity": "A minimum quantity", "Sole or preferred supplier": "Sole or preferred supplier",
+};
+export const plainValue = (s: string) => VALUE_PLAIN[s] || s;
